@@ -1,0 +1,3 @@
+# §121. Report of seizure.
+
+If the person making a seizure under this Part is not the Secretary of Transportation and Communications, he shall immediately report the seizure to the Secretary of Transportation and Communications who authorized him so to act. It shall be the duty of the Secretary of Transportation and Communications, whenever a seizure has been made by his authority under this Part, to report it promptly to the Attorney-General of the Republic, including in such report a statement of the names of any witnesses thereto. [7 TTC 1966, §883(b); 19 TTC 1970, §152; 19 TTC 1980, §152. modified.]
