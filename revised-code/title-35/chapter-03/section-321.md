@@ -1,0 +1,3 @@
+# §321. Powers of entry.
+
+Subject to any other law and with the consent of the owners or occupiers of the land affected, it shall be lawful for the Director or any officer generally or specially authorized by him in writing, at any reasonable time to enter upon any land within the Coastal Zone and then do such acts as may be reasonably necessary for the purpose of executing any scheme of work or of ascertaining whether the conditions attached to any permit issued under this Chapter are being or have been complied with or of making any survey, examination or investigation, preliminary or incidental to the exercise of any power or the discharge of any function under this Chapter, or any regulations made thereunder. [P.L. 1988-13, §21.]

@@ -1,0 +1,5 @@
+# §318. Transitional provisions.
+
+(1) Notwithstanding anything in Section 309 of this Chapter, where any person who was engaged, on the day immediately preceding the date of coming into operation of this law, in any development activity within the Coastal Zone, being an activity which was lawful according to the law in force on that date makes, within thirty (30) days of the date of coming into operation of this law, an application for a permit under Section 409 of this Chapter with respect to that activity, it shall be lawful for such person to engage in that activity until the determination of that application.
+
+(2) Where an application made by a person referred to in Subsection (1) for a permit under Section 309 of this Chapter, is refused by the Director and such person is compelled, in consequence of such refusal, to abandon any equipment or fixtures used for, or in connection with, the development activity with respect to which that application was made, such person shall be entitled to reasonable compensation for the equipment or fixtures so abandoned. [P.L. 1988-13, §18.]

@@ -1,0 +1,9 @@
+# §323. Contravention of the provisions of Section 409 and offense under this Act.
+
+(1) Any person who acts in contravention of the provisions of Section 309 of this Chapter . shall be guilty of an offense and subject to a fine of not less than five hundred dollars (US $500) and not exceeding five thousand dollars (US $5,000) or to imprisonment for a term not exceeding one year, or both, and in the case of a second or subsequent offense, a fine of not less than one thousand dollars (US $1,000) and not exceeding ten thousand dollars (US $10,000) or imprisonment for a term not exceeding two years, or both.
+
+(2) Upon the conviction of any person for an offense under Subsection (1) of this Section, the Court may make an order declaring that any vessel, craft, boat, vehicle, equipment or machinery used in, or in connection with, the commission of that offense together with any article or substance found on board such vessel, craft, boat or vehicle shall be forfeited. Upon such order, the property referred to in the order shall vest absolutely in the Republic. Such vesting shall take effect:
+
+(a) after the expiration of the period within which an appeal may be referred to a higher court against the order of forfeiture; or
+
+(b) where an appeal has been referred to the Court against the order of forfeiture, upon the determination of the appeal confirming or upholding the order of forfeiture. Provided, however, that the Court may make an order releasing any vessel, craft, boat, vehicle, equipment, machinery, article or substance if it is proved that such vessel, craft, boat, vehicle, equipment, machinery, article or substance belongs to a person other than the person convicted of the offense and that other person satisfies the court that he had no knowledge that it would be used in, or in connection with, the commission of the offense. [P.L. 1988-13, §23.]
