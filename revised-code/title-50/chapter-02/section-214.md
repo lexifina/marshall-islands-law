@@ -1,0 +1,3 @@
+# §214. Transacting trust business without a license.
+
+If the Commissioner has reasonable ground to believe that any person is transacting trust business without a license he may examine, or authorize an officer in writing to examine, the books, accounts and records of such person for the purpose of ascertaining whether such person has contravened or is contravening any of the provisions of this Chapter. Any refusal by such person to submit such books, accounts or records to the Commissioner or authorized officer shall be prima facie evidence that such person is transacting trust business without a license. [P.L. 1994-110, §14.]
