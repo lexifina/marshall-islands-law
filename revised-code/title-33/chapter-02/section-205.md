@@ -1,0 +1,3 @@
+# §205. International program.
+
+Persons who have obtained vessel operating permits pursuant to Section 204 of this Chapter (hereinafter, “the permittees”) shall participate in an international program designated by the Government of the Marshall Islands for protecting marine mammals, providing facilities so that observers and scientific researchers can carry out data collection, monitoring, and research responsibilities on board the tuna vessels. Such participation in the international program is necessary to monitor the effectiveness of marine mammal rescue gear and procedures and to record the incidental mortality of marine mammals associated with fishing. [P.L. 1990-84, §5.]
