@@ -1,0 +1,3 @@
+# §304. Baggage and effects of officers and employees.
+
+Pursuant to regulations prescribed by the Cabinet, the baggage and effects of alien officers and employees of international organizations, or of aliens designated by foreign governments to serve as their representatives in or to such organizations, or of the families, suites, and servants of such officers, employees, or representatives shall be admitted, when imported in connection with the arrival of the owner, free of customs duties and free of internal revenue taxes imposed upon or by reason of importation.[COM P.L. 5- 55, §4(1974); 53 TTC 1980, §254, modified.]
