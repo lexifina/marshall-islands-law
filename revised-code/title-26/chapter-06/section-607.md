@@ -1,0 +1,7 @@
+# §607. Same; investigations of circumstances.
+
+(1) Before making the demand upon the executive of another state for the surrender of a person charged criminally in the Republic with the failure to abide by an order of a court ordering him to provide for the support of a person, the President of the Republic may require the Attorney-General of the Republic to satisfy him that at least sixty (60) days prior thereto the obligee initiated proceedings for support under this Chapter or that any such proceeding would be of no avail.
+
+(2) If, under a substantially similar act, the executive of another state requests the President of the Republic for the surrender of a person charged criminally in that state with failure to provide for the support of a person, the President may require the Attorney-General to investigate the demand and to report to him whether proceedings for support have been initiated or would be effective. If it appears to the President that a proceeding would be effective but has not been initiated, he may delay honoring the demand for a reasonable time to permit the initiation of a proceeding.
+
+(3) If proceedings have been initiated, and the person demanded has prevailed therein, the President may decline to honor the demand. If the obligee prevailed and the person demanded is subject to a support order, the President may decline to honor the demand if the person demanded is complying with the support order. [COM P.L. 4C- 37, §1 (1972); 39 TTC 1980, §352, modified.]

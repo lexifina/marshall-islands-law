@@ -1,0 +1,5 @@
+# §625. Orders of support; authorized; enforcement.
+
+(1) If the responding court finds a duty of support, it may order the obligor to furnish support or reimbursement therefor and subject the property of the obligor to the order. Support orders made pursuant to this Chapter shall require that payments be made to the Clerk of the Court of the responding state.
+
+(2) The Court and Attorney-General of any state in which the obligor is present or has property shall have the same powers and duties to enforce the order as have those of the state in which it was first issued. If enforcement is impossible or cannot be completed in the state in which the order was issued, the Attorney-General shall send a certified copy of the order to the Attorney-General of any state in which it appears that proceedings to enforce the order would be effective. The Attorney-General to whom the certified copy of the order is forwarded shall proceed with enforcement and report the results of the proceedings to the Court first issuing the order. [COM P.L. 4C-37, §1 (1972); 39 TTC 1980, §418, modified.]

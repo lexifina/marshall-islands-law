@@ -1,0 +1,3 @@
+# §632. Application of payments made under orders of another court.
+
+A support order made by a court of the Republic pursuant to this Chapter does not nullify and is not nullified by a support order made by a court of another state pursuant to a substantially similar act or any other law, regardless of priority of issuance, unless otherwise specifically provided by the Court. Amounts paid for a particular period pursuant to any support order made by a court of another state shall be credited against the amounts accruing or accrued for the same period under any support order made by a court of the Republic. [COM P.L. 4C-37, §1 (1972); 39 TTC 1980, §425, modified.]
