@@ -1,0 +1,3 @@
+# §317. Certificate of discharge required.
+
+When any mortgage has been satisfied, the mortgagee shall execute, acknowledge, and deliver to the mortgagor a certificate of discharge of the mortgage. If the mortgagee fails or refuses to do so for a period of one (1) month after demand from the mortgagor, the mortgagee shall be liable for all damages which the mortgagor may sustain by reason of such failure or refusal and shall also forfeit to the mortgagor the sum of $300. Upon satisfaction of the mortgage, the mortgagee shall also deliver to the mortgagor the mortgage and the note or other instrument secured by the mortgage with, if requested, satisfaction of the mortgage and note or other instrument acknowledged on the margin thereof. [P.L 2003-97, §17]
