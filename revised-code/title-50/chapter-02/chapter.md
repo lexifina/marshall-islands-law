@@ -1,0 +1,20 @@
+# Trust Companies Act 1994
+
+TITLE 50 – TRUSTS
+
+CHAPTER 2 - TRUST COMPANIES
+
+AN ACT to govern the establishment, operation and licensing of trust companies in the Republic of the Marshall Islands.
+
+Commencement: October 10, 1994 Source: P.L. 1994-110
+
+PART I - PRELIMINARY
+
+## Parts
+
+- PART II- TRUST COMPANY LICENSES
+- PART III - CAPITAL REQUIREMENTS AND TRANSFERABILITY
+- PART IV - FINANCIAL STATEMENTS, AUDIT, INFORMATION
+- PART V - DIRECTORS AND OFFICERS
+- PART VI- GENERAL
+- PART VII- PENALTIES AND EXCEPTIONS
