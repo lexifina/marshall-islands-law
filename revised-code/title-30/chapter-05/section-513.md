@@ -1,0 +1,7 @@
+# §513. Filing of claim; form; consideration; notice and hearing; interest; “Owner”
+
+(1) Any Person, who claims an interest in Property paid or delivered to the Secretary of Finance under this Chapter may file a claim to the Property or to the net proceeds from its sale. The claim shall be on a form prescribed by the Registrar of Corporations and filed with the Office of the Attorney General and signed by the claimant.
+
+(2) The Registrar of Corporations shall consider each claim within 90 days after it is filed. He may hold a hearing and receive evidence. He shall give written notice to the claimant if he denies the claim in whole or in part. Such notice may be given by mailing it to the address, if any, stated in the claim as the address to which notices are to be sent. If no such address is stated in the claim, the notice may be mailed to the address, if any, of the claimant as stated in the claim. No notice of denial need be given if the claim fails to state either an address to which notices are to be sent or an address of the claimant. If the Registrar of Corporations accepts the claim, he shall within seven (7) days notify the claimant and the Secretary of Finance of such acceptance and the value of the accepted claim.
+
+(3) For purposes of this section, “Owner” means the Person who had legal right to the Property prior to its Escheat, his heirs, or his legal representative. [P.L. 1999-89, §13.][Subsections re-numbered.]

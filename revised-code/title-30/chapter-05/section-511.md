@@ -1,0 +1,7 @@
+# §511. Payment or delivery of Escheated Property.
+
+(1) Every Person filing a report as provided for and shall pay or deliver to the Secretary of Finance all Escheated Property specified in the report at the same time the report is filed.
+
+(2) The Holder of any interest shall deliver to the Secretary of Finance a duplicate certificate, or in the case of uncertificated business interests, a duplicate of such record or memorandum kept on file with the Business Association as evidence of such interest. Upon delivery of a duplicate certificate or such other evidence to the Secretary of Finance, the Holder and any transfer agent, registrar or other Person acting for or on behalf of the Holder in executing or delivering the duplicate shall be relieved from all liability of every kind to any Person including, but not limited to, any Person acquiring an original certificate or other original evidence of the interest, or any duplicate issued to the Secretary of Finance, for any losses or damages resulting to that Person by issuance and delivery to the Secretary of Finance of such duplicate.
+
+(3) Except as otherwise agreed by the Secretary of Finance and the Holder, payment of any Property under this section shall be made to the Secretary of Finance at the office of the Secretary of Finance in the RMI or at such other location as the Secretary of Finance by regulation may designate. [P.L. 1999-89, §11.][Subsections re-numbered to conform with the style of the Code]
