@@ -1,0 +1,3 @@
+# §705. Withdrawal of diplomatic privileges and immunities.
+
+Where the Minister is satisfied that the privileges and immunities accorded in relation to a mission of the Republic in any State, or to persons connected with that mission, are less than those conferred by or by virtue of this Chapter in relation to the mission of that State or to persons connected with that mission, he may, by order, withdraw, modify or restrict, in relation to that mission or to persons connected with that mission, such of the privileges and immunities so conferred to such extent as appears to him to be proper. [P.L. 1988-31, §5.]
