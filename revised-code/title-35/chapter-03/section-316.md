@@ -1,0 +1,3 @@
+# §316. Appeals.
+
+Any person aggrieved by an order of the Director refusing to issue a permit under Section 309 of this Chapter, or an order under Section 313(3) of this Chapter, refusing to permit the transfer of any such permit or an order under Section 314 of this Chapter, varying the conditions attached to any such permit, or revoking any such permit or requirement imposed by the Director under Section 315(1) may, within thirty (30) days of the date of the notice imposing such requirement or such order, as the case may be, appeal therefrom to the Authority. The decision of the Authority on any such appeal shall be final. [P.L. 1988-13, §16.]
