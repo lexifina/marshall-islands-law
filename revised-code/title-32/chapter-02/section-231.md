@@ -1,0 +1,3 @@
+# §231. Procedures of Chapter not deemed waiver of Republic’s rights.
+
+Nothing in this Chapter shall be deemed to constitute a waiver by the Republic of its right, power or privilege to try such requested person for crime committed within the Republic, or of its right, power or privilege to regain custody of such person by extradition proceedings or otherwise for the purpose of trial, sentence or punishment for any crime committed within the Republic; nor shall any proceedings had under this Chapter which result in, or fail to result in, extradition be deemed a waiver by the Republic of any of its rights, privileges, or jurisdiction in any way whatsoever. [12 TTC 1970, §480; 12 TTC 1980 §480, modified.]

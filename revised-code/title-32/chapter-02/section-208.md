@@ -1,0 +1,3 @@
+# §208. Extradition of persons not present in requesting foreign country at time of commission of crime.
+
+The Cabinet may also surrender, on request of the executive authority of any foreign country, any person in the Republic charged in such state, in the manner provided in Section 204 of this Chapter, with committing an act in the Republic, or in a third state, intentionally resulting in a crime in the foreign country whose executive authority is making the request. The provisions of this Chapter not otherwise inconsistent shall apply to such cases, even though the accused was not in that foreign country at the time of the commission of the crime, and has not fled therefrom. [12 TTC 1970, §457; 12 TTC 1980, §457, modified.]

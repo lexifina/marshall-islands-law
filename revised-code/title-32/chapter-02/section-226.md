@@ -1,0 +1,3 @@
+# §226. Same; same; escaped convict.
+
+When the return to the Republic is required of a person who has been convicted of a crime in the Republic and who has escaped from confinement or broken the terms of his bail, probation or parole, the Attorney-General shall present to the Cabinet a written application for a requisition for the return of such person, in which application shall be stated the name of the person, the crime of which he was convicted, the circumstances of his escape from confinement or of the breach of the terms of his bail, probation or parole, and the foreign country in which he is believed to be, including the location of the person therein at the time application is made. [12 TTC 1970, §475; 12 TTC 1980, §475, modified.]

@@ -1,0 +1,3 @@
+# §216. Same; without a warrant.
+
+The arrest of a person may also be lawfully made by any policeman or private citizen without a warrant upon reasonable information that the accused stands charged in the courts of a foreign country with a crime punishable by death or imprisonment for a term exceeding one year. When so arrested the accused must be taken before the High Court with all practicable speed and complaint must be made against him under oath setting forth the ground for the arrest as in the preceding Section and thereafter his answer shall be heard as if he had been arrested on a warrant. [12 TTC 1970, §465; 12 TTC 1980, §465, modified.]
