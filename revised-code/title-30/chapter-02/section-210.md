@@ -1,0 +1,3 @@
+# §210. Appeals.
+
+In a habeas corpus proceeding in which the final order is made by the High Court or a judge thereof, the final order shall be subject to appeal to the Supreme Court, provided notice of appeal is filed within thirty (30) days after entry of the final order. The court or judge issuing the final orders may in its or his discretion stay execution of the order, admit the person imprisoned or restrained to bail pending action by the Supreme Court, or direct that the final order take effect pending such action or without waiting for the time for filing such notice of appeal to expire. [TTC 1966, §307; 9TTC 1970, §108; 9TTC 1980, §108.]
