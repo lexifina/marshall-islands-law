@@ -1,0 +1,3 @@
+# §303. Required.
+
+In addition to any other requirements contained in this Chapter or the Citizenship, Immigration and Emigration Act 1986, every person admitted to the Republic for employment under the provisions of the Protection of Resident Workers Act and every person admitted to the Republic as a member of the family of such person shall have in his possession, and thereafter shall keep in his possession, a certificate of freedom from communicable diseases. Such certification shall be executed and validated not more than thirty (30) days preceding the date of entry of such person into the Republic by a physician licensed to practice medicine in the country of origin of that person. [COM P.L. 5-45, §2 (1973); 49 TTC 1980, §52, modified.]

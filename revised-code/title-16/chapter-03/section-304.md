@@ -1,0 +1,5 @@
+# §304. Physical examination required.
+
+(1) Within ten (10) days after his entry into the Republic, each holder of an entry permit which authorizes such person to enter the Republic for the purpose of employment and each member of the family of such person shall be subject to a physical examination to be conducted by or under the auspices of the Ministry of Health. The cost of such physical examination shall be borne by the entry permit holder.
+
+(2) Each person who is within the Republic on the effective date of this Chapter and who is the holder of an entry permit which authorizes such person to enter the Republic for the purpose of employment or who is a member of the family of such person shall be subject to a physical examination to be conducted by or under the auspices of the Ministry of Health within three (3) months after the effective date of this Chapter. The cost of such physical examination shall be borne by the entry permit holder. [COM P.L. 5-45, §3 (1973); 49 TTC 1980, §53, modified]
