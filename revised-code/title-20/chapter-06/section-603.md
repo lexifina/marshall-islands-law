@@ -1,0 +1,3 @@
+# §603. Posting of price lists.
+
+Before any ship sails from Majuro, every person shipping food or merchandise for sale in the outer islands shall give the Secretary of Transportation two (2) copies of a list of the prices to be charged by the supercargo on that ship for each item of food or merchandise available for sale. The Secretary of Transportation shall sign both copies of this list and shall post one copy on the ship’s bulletin board, and he shall deliver the second copy to the Majuro Communication Station for its reference in answering inquiries it receives from the outer islands. The Secretary of Transportation may adopt a seal to be affixed to each price list he receives. [DL. 23-8, §3(1976).]
