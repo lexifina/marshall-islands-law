@@ -1,0 +1,3 @@
+# §213. Resignation of guardian.
+
+A guardian may resign and be relieved of his guardianship after the notice that the Court may require. Before entering an order relieving the guardian, the Court shall require him to file a true and correct account of his guardianship and to deliver to the successor guardian all property of the ward, all records concerning the property of the ward or of the guardianship, and all money due to the ward from him. Before entering the order, the Court shall be satisfied that the interest of the ward will not be placed in jeopardy by the resignation. The acceptance of the resignation shall not exonerate the guardian from any liability previously incurred. [P.L. 1984-11, §13.]
