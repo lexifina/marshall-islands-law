@@ -1,0 +1,3 @@
+# §227. Revolt or mutiny of seamen.
+
+Whoever, being of the crew of a Marshall Islands vessel, unlawfully and with force, or by fraud or intimidation, usurps the command of such vessel from the master or other lawful officer in command thereof, or deprives him of authority and command on board, or resists or prevents him in the free and lawful exercise thereof, or transfers such authority and command to another not lawfully entitled thereto, shall be guilty of revolt and mutiny and shall upon conviction be liable to a fine not exceeding $2,000 or to a term of imprisonment not exceeding ten (10) years, or both. [19 TTC 1970, §227; 19 TTC 1980, §227, modified.]
