@@ -1,0 +1,5 @@
+# §310. Interference with service of process.
+
+(1) Whoever knowingly and willfully obstructs, resists, or opposes any Chief of Police, or other person duly authorized, in serving or executing, or attempting to serve or execute any process issued pursuant to this Chapter, or whoever assaults, wounds or beats any Chief of Police, deputy, or other person duly authorized in serving or executing any such process, shall be guilty of obstructing justice and shall upon conviction be liable to a fine not exceeding $1,000 or to a term of imprisonment not exceeding one year, or both.
+
+(2) Whoever willfully and knowingly conceals, removes, destroys, alters, or in any other manner with intent to do so does any other act with the intention of preventing the Nitijela from examining such records, papers, books, or documents under subpoena or subpoena duces tecum shall be guilty of a misdemeanor and shall upon conviction be liable to a fine not exceeding $1,000 or to a term of imprisonment not exceeding one year, or both. [D.L. 15-38 (1968); M. I. Code (1975), §1.909.]
