@@ -1,0 +1,3 @@
+# §303. Saving of Old Rules.
+
+Notwithstanding 18 MIRC 1, §218, a nonprofit corporation may be formed in accordance with existing rules and regulations promulgated by the Register of Corporations in accordance with Section 9 of the Corporations, Partnerships, and Associations Act (formerly Title 18, Chapter 1 of the Marshall Island Revised Code) until such time as the Register of Corporations promulgates new rules and regulation in accordance with Section 304 of this Chapter governing the creation, registration, governance, and dissolution of non-profit corporations, which shall supersede the former rules and regulations. [P.L. 1991-129, §2(15. 1)(2).]
