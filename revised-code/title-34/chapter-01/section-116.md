@@ -1,0 +1,3 @@
+# §116. Examination of un-licensed vessels.
+
+The Secretary of Transportation and Communications or his duly authorized representative may at any time go on board any un-licensed vessel found within the territorial waters of the Republic and, if there is reason to suspect that such vessel is violating any laws or regulations of the Republic, may examine the manifest and other documents and papers, and inspect and search the vessel and every part thereof and any person, trunk, package, or cargo on board, and to this end may hail and stop such vessel, and use all necessary force to compel compliance. [TTC 1966, §877; 19 TTC 1970, §104; 19 TTC 1980, §104, modified.]

@@ -1,0 +1,3 @@
+# §129. Compromise of claims.
+
+Any claim for forfeiture under this Part may be compromised by the Secretary of Transportation and Communications in consultation with the Attorney-General at any time on such terms and conditions as it deems reasonable and just. The Secretary of Transportation and Communications in consultation with the Attorney-General may, in connection therewith, remit or mitigate the forfeiture or any part thereof, or order discontinuance of any prosecution relating thereto; provided, that nothing in this Section shall be construed to deprive any person without his consent of an award made before such compromise. [TTC 1966, §8830, 19 TTC 1970, §160; 19 TTC 1980, §160, modified.]

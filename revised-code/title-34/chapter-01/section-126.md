@@ -1,0 +1,3 @@
+# §126. Forfeiture and sale; retention of vessel.
+
+If, after due process of law, the court finds in favor of the libelant, the court shall condemn and declare the vessel forfeited, together with its tackle, apparel, furniture and equipment and shall order the sale thereof at public auction or shall order the vessel forfeited to the Republic for the use of the Republic, subject in either case to such provisions as the court deems justice requires for the protection of liens which have been determined in accordance with Section 125 of this Part. [TTC 1966 §883(g); 19 TTC 1970, §157; 19 77C 1980, §157, modified.]
