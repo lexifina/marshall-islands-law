@@ -1,0 +1,7 @@
+# §903. Duties and functions.
+
+(1) The Auditor-General shall transmit to each member of the Nitijela at its January and August regular session of each year a semi-annual report as required by Article VIII, Section 15(4) of the Constitution of the Marshall Islands. The report shall consist of a financial audit of the Marshall Islands General Fund, trust funds, other funds of any agency whether or not appropriated, each contract to which any agency is a party, and each grant made or received by any agency. The audit shall cover the receipt, possession, and disbursement of public funds including all liabilities, receivables, and accruals of any agency, all taxes, fees, receipts, and other revenues of any agency, and all other financial statements issued or prepared by any agency. Personal service contracts and prime contracts with employees of any agency shall be audited as part of the regular operations and activities of the agency.
+
+(2) The Auditor-General shall from time to time make such other audits of the government agencies, activities, contracts, or grants as are possible within the budget provided for him and as he deems to be in the public interest and consistent with this Chapter.
+
+(3) Upon request of a government agency the Auditor-General shall provide his opinion as to whether or not any practices are in accord with generally accepted accounting principles. [P.L. 1986-25, §3.]

@@ -1,0 +1,13 @@
+# §915. Access to agency information.
+
+(1) The Auditor-General in carrying out the provisions of this Chapter shall, pursuant to Article VIII, Section 15(3) of the Constitution of the Marshall Islands, have access to all records, reports, audits, reviews, papers, books, documents, recommendations, correspondence, and any other data and material that is maintained by or available to any agency which in any way is related to the activities with respect to which the Auditor-General has duties and responsibilities. The Auditor-General shall request such information, cooperation, and assistance from any agency as may be necessary for carrying out his duties and responsibilities. Upon receipt of a request, each person in charge shall furnish to the Auditor-General or his nominee the information, cooperation, and assistance requested. The Auditor- General may make such investigations, audits, and reports relating to the activities of the agencies audited as are necessary. The Auditor- General shall have direct and prompt access to the head of any agency when necessary for any purpose pertaining to the performance of his duties.
+
+(2) The Auditor-General may request the production, on a voluntary basis, of testimony or documents from any individual, firm, or non-governmental entity which relate to his duties.
+
+(3) The Auditor-General may require by subpoena, the production of all records, reports, audits, reviews, papers, books, documents, recommendations, correspondence, and any other data and material relevant to any matter under audit or investigation. The subpoena shall be served in the same manner as the summons for the production of documents in civil cases issued on behalf of the Government of the Marshall Islands, and all provisions of law relative to such summons shall apply to subpoenas issued under this Chapter .
+
+(4) A judge of any court of competent jurisdiction may, upon application by the Auditor-General, issue an order to compel the production of records, audits, reviews, papers, books, documents, recommendations, correspondence, and any other data and material relevant to any matter under audit or investigation. Any failure to obey a court order made under this Subsection shall be punishable by the court as contempt.
+
+(5) Any subpoena issued under this Section shall not be made public by the Auditor-General, or any officer or employee of his office, nor shall any documents provided under this Section be made public until such time as it is necessary for the Auditor-General to do so in the performance of his duties.
+
+(6) The provisions of Subsections (3), (4) and (5) of this Section shall apply to Sections 916, 917 and 918 of this Chapter . [P.L. 1986-25, §15.]
