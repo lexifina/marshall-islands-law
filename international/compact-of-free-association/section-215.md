@@ -1,0 +1,3 @@
+# Section 215 - Annual Report
+
+The <<NOTE: Reports.>> Government of the Republic of the Marshall Islands shall report annually to the President of the United States on the use of United States sector grant assistance and other assistance and progress in meeting mutually agreed program and economic goals. The Joint Economic Management and Financial Accountability Committee shall review and comment on the report and make appropriate recommendations based thereon.

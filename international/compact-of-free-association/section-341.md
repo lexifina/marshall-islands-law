@@ -1,0 +1,4 @@
+# Section 341
+## Article IV: Service in Armed Forces of the United States
+
+Any person entitled to the privileges set forth in Section 141 (with the exception of any person described in section 141(a)(5) who is not a citizen of the Republic of the Marshall Islands) shall be eligible to volunteer for service in the Armed Forces of the United States, but shall not be subject to involuntary induction into military service of the United States as long as such person has resided in the United States for a period of less than one year, provided that no time shall count towards this one year while a person admitted to the United States under the Compact, or the Compact, as amended, is engaged in full-time study in the United States. Any person described in section 141(a)(5) who is not a citizen of the Republic of the Marshall Islands shall be subject to United States laws relating to selective service.

@@ -1,0 +1,4 @@
+# Section 421
+## Article II: Conference and Dispute Resolution
+
+The Government of the United States shall confer promptly at the request of the Government of the Republic of the Marshall Islands and that Government shall confer promptly at the request of the Government of the United States on matters relating to the provisions of this Compact, as amended, or of its related agreements.

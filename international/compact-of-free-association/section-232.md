@@ -1,0 +1,3 @@
+# Section 232
+
+The Government of the United States, in consultation with the Government of the Republic of the Marshall Islands, shall determine and implement procedures for the periodic audit of all grants and other assistance made under Article I of this Title and of all funds expended for the services and programs provided under Article II of this Title. Further, in accordance with the Fiscal Procedures Agreement described in subsection (a) of section 211, the Comptroller General of the United States shall have such powers and authorities as described in sections 103(m) and 110(c) of Public Law 99-239, 99 Stat. 1777-78, and 99 Stat. 1799 (January 14, 1986).
