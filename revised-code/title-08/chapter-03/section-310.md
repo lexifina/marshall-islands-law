@@ -1,0 +1,3 @@
+# §310. Importation of exotic plants and animals.
+
+Since exotic plants and animals not already established in the Republic can cause ecological upsets, compete with, prey upon, and introduce serious or devastating diseases which could further endanger indigenous plants and animals or drive them to extinction, it is prohibited to import such exotic plants and animals or parts thereof into the Republic except under permit by the Secretary as defined in the regulations authorized by this Chapter, except that beneficial insects and biological control microorganisms may be imported in accordance with the plant and animal quarantine laws of the Republic. [COM P.L. 6-55, §10 (1975); 45 TTC 1980, §110, modified.]
