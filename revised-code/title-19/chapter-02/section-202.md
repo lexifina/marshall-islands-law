@@ -1,0 +1,3 @@
+# §202. Purpose.
+
+The Nitijela of the Republic of the Marshall Islands finds that the practice of nursing by competent persons is necessary for the protection of the public health, safety and welfare and that the various levels of practice within the nursing profession should be regulated and controlled, in the public interest. Therefore, it is the legislative purpose of this Chapter to promote, preserve, and protect the public health, safety, and welfare by and through the effective control and regulation of the practice of nursing and of the educational preparation of this practice. [P.L. 1995-116, §2.]
