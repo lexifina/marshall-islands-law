@@ -1,0 +1,11 @@
+# §222. Seizure and condemnation.
+
+(1) Any carcass, part of a carcass, meat, or meat food product of cattle, sheep, swine or goats or any dead, dying, disabled, or diseased cattle, sheep, swine or goat, that is being transported in export commerce, and that:
+
+(a) is being or has been prepared, sold, transported, or otherwise distributed or offered or received for distribution in violation of this Chapter, or
+
+(b) is capable of use as human food and is adulterated or misbranded, or
+
+(c) in any other way is in violation of this Chapter, shall be liable to be proceeded against and seized and condemned, at any time, on a libel of information in the High Court as provided in Section 223 of this Chapter . If the article or animal is condemned, it shall, after entry of the decree, be disposed of by destruction or sale as the court may direct and the proceeds, if sold, less the court costs and fees, and storage and other proper expenses, shall be paid into the appropriate public fund of the Republic; provided, that such articles or animals shall not be sold contrary to the provisions of this Chapter; and provided further, that upon the execution and delivery of a good and sufficient bond, conditioned that the article or animal shall not be sold or otherwise disposed of contrary to the provisions of this Chapter, or the laws of the Republic, the court may direct that such article or animal be delivered to the owner thereof subject to such supervision by authorized representatives of the Chief of Agriculture as is necessary to ensure compliance with the applicable laws. When a decree of condemnation is entered against the article or animal and it is released under bond, or destroyed, court costs, fees, storage and other proper expenses shall be awarded against the person, if any, intervening as claimant of the article or animal. The proceedings in such libel cases shall conform, as nearly as may be, to the proceedings in admiralty, and all such proceedings shall be at the suit of and in the name of the Republic.
+
+(2) The provisions of this Section shall in no way derogate from authority for condemnation or seizure conferred by other provisions of this Chapter, or other laws of the Republic. [25 TTC 1970, §71; 25 TTC 1980, §71, modified.]

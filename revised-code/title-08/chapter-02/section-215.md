@@ -1,0 +1,3 @@
+# §215. Control of handling and storage.
+
+The Chief of Agriculture may, by regulations, prescribe conditions under which carcasses, parts of carcasses, meat, and meat food products of cattle, sheep, swine or goats, capable of use as human food, shall be stored or otherwise handled by any person, firm or corporation engaged in the business of buying, selling, freezing, storing, or transporting, in or for export commerce, such articles, whenever the Chief of Agriculture deems such action necessary to assure that such articles will not be adulterated or misbranded when delivered to the consumer. The violation of any such regulations promulgated by the Chief of Agriculture under the authority of this Section is prohibited. [25 TTC 1970, §64; 25 TTC 1980, §64.]
