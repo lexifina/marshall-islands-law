@@ -1,0 +1,3 @@
+# §611. Applicability of comparable jurisdiction.
+
+Where in any proceedings instituted under this Chapter, any matter or question or procedure arises with respect to which no provision has been made by or under this Chapter or any other enactment or any rule or regulation, the Court shall have power to make such orders and to give such directions which a court exercising admiralty jurisdiction in any other comparable jurisdiction according to international practice, would have the power to make and give in like circumstances, insofar as such orders and directions shall not conflict or be inconsistent with any provisions made by or under this Chapter or any other enactment or any rule or regulation. [P.L. 1986-26, §11.]
