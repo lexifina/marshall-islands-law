@@ -1,0 +1,3 @@
+# §311. Confiscation of plants, equipment, etc., for violations.
+
+Any endangered species of plant or animal or parts thereof, held by any person in contravention of any of the other Sections of this Chapter, may be confiscated by the Government of the Marshall Islands and disposed of in accordance with the regulations applying to this Chapter, and further, any gun, weapon, spear, knife, trap, net, fishing gear, boat, engine, or vehicle used for the purpose of violating any of the provisions or regulations of this Chapter may be confiscated and disposed of by the Government of the Marshall Islands in accordance with the regulations applying to this Chapter. [COM P.L. 6-55, §11(1975); 45 TTC 1980, §111, modified.]

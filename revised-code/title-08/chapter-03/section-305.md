@@ -1,0 +1,3 @@
+# §305. Administration of Chapter.
+
+The provisions of this Chapter will be administered by the Secretary of Resources and Development. This administration of the Chapter will include the authority to set up conservation programs aimed at conserving endangered and threatened species. including research programs to adequately define which species are in fact endangered or threatened, and including, when necessary, the acquisition of land or aquatic habitat or interest therein for the conservation of resident endangered or threatened species. [COM P.L. 6-55, §4 (1975); 45 TTC 1980, §104, modified.]
