@@ -1,0 +1,3 @@
+# §209. Preference in appointment.
+
+In the appointment of a guardian the judge shall give due consideration to the appointment of one of the next of kin of said incompetent who is a fit and proper person and qualified to act, and likewise to any person designated as guardian in any will in which the incompetent is a beneficiary. The judge may in his discretion appoint any person who is qualified to act as guardian, whether related to the ward or not and whether a resident of the Republic, and shall designate some resident of the Republic as his agent or attorney for the service of process, whose name and address shall be recorded in the office of the judge. [P.L. 1984-11, §9.]
