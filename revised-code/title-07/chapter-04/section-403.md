@@ -1,0 +1,3 @@
+# §403. Immunization prior to attending school.
+
+Except as provided in Section 404 of this Chapter, any child or student attending any school in the Republic on or after July 1, 1982, shall be required to possess or have in his medical records, a certificate of immunization against communicable diseases as specified by the Minister of Health, or in lieu of the above, a written request by one parent or guardian directing school officials to administer to the child the required inoculation or the first of the next required of a series of inoculations within thirty (30) days of the date of submission of the written request. [P.L. 1981-14, §3.]
