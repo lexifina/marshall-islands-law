@@ -1,0 +1,3 @@
+# §602. Bulletin board.
+
+The owner of every ship from which food or merchandise is sold at retail in the Republic shall install and maintain in good repair on the ship a bulletin board. This board shall be located on the ship in a place convenient for public inspection; it shall be large enough to accommodate the papers required to be posted by this Chapter; and it shall be so constructed that those papers are easily readable, and to prevent their removal or alteration, shall be secured under plastic or glass by a lock, the keys to which shall be the property and in the exclusive possession of the Secretary of Transportation. [D. L. 23-8, §2 (1976).]
