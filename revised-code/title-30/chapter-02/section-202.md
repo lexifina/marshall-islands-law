@@ -1,0 +1,3 @@
+# §202. Authority of courts to render.
+
+In a case of actual controversy within its jurisdiction, the High Court or a District Court, upon the filing of an appropriate pleading, may declare the rights and other legal relations of any interested party seeking such declaration, whether or not further relief is or could be sought. Any such declaration shall have the force and effect of a final judgment or decree and shall be reviewable as such. Further necessary or proper relief based on a declaratory judgment or decree may be granted, after reasonable notice and hearing, against any adverse party whose rights have been determined by such judgment. [TTC 1966, §118; 9TTC 1970, §1; 9TTC 1980, §1, modified.]

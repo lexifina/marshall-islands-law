@@ -1,0 +1,3 @@
+# §204. Application for writ.
+
+Application for the writ of habeas corpus shall be made to the High Court or a judge authorized to issue the same, or to a judge of a District Court or the Clerk of Courts, by a written statement under oath signed by the party for whose relief it is intended, or by some person in his behalf. It shall set forth the facts concerning the imprisonment or restraint of the person for whose relief it is intended, and, if known, the name of the person who has custody over him, and by virtue of what claim or authority the restraint or imprisonment is being practiced. [TTC 1966, §301; 9TTC 1970, §102; 9TTC 1980, §102, modified.]
