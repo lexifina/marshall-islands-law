@@ -1,0 +1,3 @@
+# §206. Extradition of person imprisoned or awaiting trial in another country.
+
+When it is desired to have returned to the Republic a person charged in the Republic with a crime and such person is imprisoned or is held under criminal proceedings then pending against him in a foreign country, the Cabinet may agree with the executive authority of such foreign country for the extradition of such person before the conclusion of such proceedings or his term of sentence in such foreign country, upon condition that such person be returned to such foreign country at the expense of the Republic as soon as the prosecution in the Republic is terminated. [12 TTC 1970, §455; 12 TTC 1980, §455, modified.]

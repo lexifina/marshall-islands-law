@@ -1,0 +1,7 @@
+# §215. Arrest prior to requisition; by warrant.
+
+A justice or court shall issue a warrant directed to the Attorney-General or Chief of Police commanding him to apprehend the person named therein wherever he may be found in the Republic and to bring him before the High Court to answer the charge or complaint and affidavit. A certified copy of the sworn charge or complaint and affidavit upon which the warrant is issued shall be attached to the warrant whenever:
+
+(a) any person within the Republic shall be charged on the oath of any credible person before any judge or magistrate of the Republic with the commission of a crime in any foreign country; and, except in cases arising under Section 208 of this Chapter, with having fled from justice, with having been convicted of a crime in that foreign country and with having escaped from confinement, or with having broken the terms of his bail, probation, or parole; or
+
+(b) complaint shall have been made before the High Court setting forth on the affidavit of any credible person in a foreign country that a crime has been committed in such other foreign country and that the accused has been charged in such foreign country with the commission of the crime, and, except in cases arising under Section 208 of this Chapter, has fled from justice, or that the accused has been convicted of a crime in that foreign country and has escaped from confinement, or has broken the terms of his bail, probation or parole, and that the accused is believed to be in the Republic. [12 TTC 1970, §464; 12 TTC 1980, §464, modified.]
