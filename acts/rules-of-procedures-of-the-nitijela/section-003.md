@@ -1,0 +1,3 @@
+# §3. Adaptation of Rules to meet constitutional requirements.
+
+If in the opinion of the Speaker the strict application of these Rules would, in a particular case, be inconsistent with the intent of the Constitution, the Speaker may vary their application in such manner as he thinks desirable to conform to that intent and in particular to ensure (as required by Article IV, Section 15(2) of the Constitution) that, in the conduct of the official business of the Nitijela, there is an opportunity for all points of view represented in the Nitijela to be fairly heard, and (as required by Article IV, Section 8(2) of the Constitution) that the official business of the Nitijela is conducted in accordance with the Constitution.
