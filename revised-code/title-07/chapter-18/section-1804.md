@@ -1,0 +1,3 @@
+# §1804. Compliance to the program.
+
+Each health care facility, namely the Leroij Atama Medical Center in Majuro and the Leroij Kitlang Memorail Hospital on Ebeye, and health care provider diagnosing or providing treatment to cancer patients shall comply with procedures and guidelines stipulated under Section 1803. Within 120 days of the effective date of this Chapter, the Secretary, IRC of the MOH shall jointly promulgate a plan to set forth the format, content and timing of the report required by this section, including remedies and for non-compliance. Any cancer patient whose diagnosis or treatment has been confirmed shall be registered into the Registry.
