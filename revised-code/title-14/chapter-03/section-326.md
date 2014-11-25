@@ -1,0 +1,3 @@
+# §326. School Transportation
+
+The Public School System may provide suitable transportation to and from school for Special Education, preschool, elementary and secondary students as resources permit. The Public School System shall adopt rules as it deems necessary to provide such transportation. In developing such rules, the Public School System shall consider the school attendance area in which a child normally resides; the distance the child lives from the school; the availability of public carriers of other means of transportation; the frequency, regularity and availability of public transportation; the grade level, physically disabled or special learning disability of a child; any such other conditions or circumstances unique to an area, island, atoll or community.
