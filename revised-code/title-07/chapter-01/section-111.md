@@ -1,0 +1,3 @@
+# §111. Standards for and inspection of service establishments.
+
+The Secretary of Health shall establish standards of sanitation to be maintained by all owners, operators, and employees of and in bakeries, restaurants, food stores, barber shops, beauty parlors, and similar establishments. All such establishments shall be inspected at reasonable intervals during business hours by a representative of the Ministry of Health for the purpose of determining whether such standards are being maintained. Failure to correct any substandard conditions after due notice thereof in writing by such representative shall be deemed a violation of this Section. [TTC 1966, §618(c); 63 TTC 1970, §203; 63 TTC 1980, §203, modified.]

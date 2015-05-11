@@ -1,0 +1,3 @@
+# §102. Duties of Secretary of Health generally.
+
+The Secretary of Health shall either personally or by his duly authorized representatives maintain and improve health and sanitary conditions, minimize and control communicable disease, establish standards of medical and dental care and practice, encourage scientific investigation in the field of health, supervise and administer all government-owned hospitals, sanitariums, clinics, dispensaries and such other medical and dental facilities as are or may be established throughout the Republic. [TTC 1966, §611; 63 TTC 1970, §2; 63 TTC 1980, §2, modified.][This section was formerly numbered as §103, re-numbered here as §102. Former section 102 was “Reserved”. All succeeding sections re-numbered accordingly.[Rev2003]
