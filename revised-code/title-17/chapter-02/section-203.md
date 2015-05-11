@@ -1,0 +1,7 @@
+# §203. Obligation to declare.
+
+(1) A person who enters or leaves the Republic of the Marshall Islands with currency amounting to $10,000 or more, or its equivalent in any other currency, shall make a declaration to an authorised officer in the form prescribed in Schedule 1 of this Chapter.
+
+(2) Any person failing to declare currency in the prescribed sum to an authorised officer, shall commit an offence under this Chapter and shall be liable on conviction to a fine not exceeding $50,000 and or forfeiture of the currency under section 210.
+
+DETAIN
