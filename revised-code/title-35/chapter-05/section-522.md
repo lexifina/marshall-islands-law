@@ -1,0 +1,3 @@
+# §522. Rules and Regulations.
+
+The Ministry of Resources and Development may make regulations pursuant to the Administrative Procedures Act, governing the recognition of the areas nominated by the LRC or local community as protected areas and the operation of the Protected Areas Network, provided that no rule or regulation which relates to the permitted use of any area shall be applied to a protected area unless such rule or regulation shall also have been specifically agreed to by the appropriate LRC under a protected area management plan or local government officials pursuant to and in accordance with all applicable laws.
