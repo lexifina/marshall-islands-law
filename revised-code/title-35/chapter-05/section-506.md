@@ -1,0 +1,3 @@
+# §506. Cancellation (Revocation) of Protected Areas
+
+A Protected Area may only be revoked after a process of consultation and negotiation with the PAN Office and cannot occur until at least six months after a written request is received by the PAN Office. A range of alternative options to revocation such as changing the boundaries or the type of protected area must be considered by the LRC. A notice of revocation must be published on the National Government’s website. The notice shall be read on the radio broadcasting from Majuro and copies of the notice shall be distributed or made available to the persons of the area or atoll where the revoked protected area is located.
