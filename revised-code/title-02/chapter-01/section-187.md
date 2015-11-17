@@ -1,0 +1,3 @@
+# §187. Registration papers filed at elections.
+
+Applications in the form set forth in Schedule 1, or in substantially the same form that are completed as required under Section 173(2)(b) of this Chapter and that have not been rejected in the course of the election shall, immediately after the end of the period of six (6) months referred to in Section 186(1) of this Chapter, be treated by the Chief Electoral Officer as though they have been approved by a member of a Board of Elections, and by the Chief Electoral Officer, under Section 133 of this Chapter. [P.L. 1980-20, §79, this Section has been renumbered]
