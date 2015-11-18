@@ -1,0 +1,5 @@
+# §1622. The operation of Immigration and Emigration Act and Citizenship Act.
+
+(1) The provisions of the Immigration and Emigration Act 1986 (43 MIRC 1), shall prevail notwithstanding the provisions of this Chapter, and accordingly the fact that a person has applied for registration or is registered in the Register of Persons or is the holder of an identity card shall not, if that person has entered or is remaining in the Republic of the Marshall Islands in contravention of the processions of the Immigration and Emigration Act 1986 (43 MIRC I) be deemed or construed to make lawful his entry or residence in the Republic of the Marshall Islands.
+
+(2) The provisions of the Citizenship Act 1984 (43 MIRC 4), shall prevail notwithstanding the provisions of this Chapter, and accordingly the fact that a person has applied for registration or is registered in the Register of Persons or is the holder of an identity card shall not in any manner be held to be proof that such person is or was entitled to citizenship of the Republic of the Marshall Islands. [P.L. 1989-41, §22.]
