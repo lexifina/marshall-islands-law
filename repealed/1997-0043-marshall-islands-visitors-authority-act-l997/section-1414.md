@@ -1,0 +1,3 @@
+# §1414. Legal proceedings.
+
+The Authority may sue and be sued in its corporate name, provided that it shall be subject to suit only in the manner provided for suits against the Republic of the Marshall Islands; and provided further that any liability incurred by the Authority shall not be a liability of the Republic or any subdivision thereof. The Chairman of the Board, or the General Manager, or their designees, may accept service of process on behalf of the Authority. The Attorney-General shall represent the Authority in legal proceedings to the extent that such representation does not represent an actual or potential conflict of interest. [P.L. 1997-43, §14.]
