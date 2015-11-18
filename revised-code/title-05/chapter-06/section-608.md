@@ -1,0 +1,3 @@
+# §608. Representation of Statutory Authorities and Corporations, Ministries and Departments.
+
+Any corporation in which the government of the Marshall Islands is the sole owner of the issued voting stock, or any statutory authority or corporation may, provided no conflict situation arises, request the legal services of the Office of the Attorney-General, or may, at its own expense and with the prior consent of the Attorney-General, employ the legal services of private counsel. Any other Ministry or department of the government shall utilize the legal services of the Office of the Attorney-General unless such office authorizes the use of private counsel in particular matters. [P.L. 2002-53, §8.]
