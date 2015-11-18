@@ -1,0 +1,7 @@
+# §116. Licenses.
+
+(1) When the grant, denial or renewal of a license is required to be preceded by notice and opportunity for hearing, the provisions of this Chapter concerning contested cases shall apply.
+
+(2) When a licensee has made timely and sufficient application for the renewal of a license or a new license for an activity of a continuing nature, the existing license shall not expire until the application has been finally determined by the agency, and, in case the application is denied or the terms of the new license limited, the existing license shall not expire until the last day for seeking review of the agency order or a later date fixed by order of the receiving court.
+
+(3) No revocation, suspension, annulment, or withdrawal of any license is lawful unless, prior to the institution of agency proceedings, the agency gave due notice to the licensee of facts or conduct which warrant the intended action, and the licensee was given an opportunity to show compliance with all lawful requirements for the retention of the license. If the agency finds that the public health, safety, or welfare is clearly, imminently and substantially endangered, requiring emergency action, and incorporates a finding to that effect in its order, with a statement of the nature of the danger, summary suspension of a license may be ordered pending proceedings for revocation or other action. These proceedings shall be promptly instituted and determined. [M.I. Code (1975), §2.415; P.L. 1979-23, §2.]
