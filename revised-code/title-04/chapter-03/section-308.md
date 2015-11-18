@@ -1,0 +1,3 @@
+# §308. Partial Repeat; Additional Local Options.
+
+This Chapter is hereby repealed for those Local Governments who choose not to participate pursuant to the rules and procedures of their council. Before passing an ordinance whether to participate or not in the Copra Tax Act, a local government council shall conduct a public hearing and shall report the decision whether to participate or not in the Copra Tax Act to Tobolar and the Ministry of Internal and Social Welfare no later than March 31, 1998. If a local government fails to report the decision whether to participate or not in the Copra Tax Act to Tobolar and the Ministry of Internal and Social Welfare by March 31, 1998, then the Copra Tax Act is repealed as to that local government.
