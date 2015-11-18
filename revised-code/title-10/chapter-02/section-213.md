@@ -1,0 +1,3 @@
+# §213. Building permits.
+
+After the publication of ordinances by the local government Councils or promulgation of regulations by the Government Chief Planner under Section 207 of this Chapter for the requirement of building permits, no person shall construct any house, building or any structure, whether temporary or permanent; and no person shall make any alteration, addition or extension to any existing house, building or structure without having obtained a permit from the required authority of the local government Council or the Government Chief Planner for such construction, alteration, addition or extension of the house, building or structure. [P.L. 1987-8, §13.]

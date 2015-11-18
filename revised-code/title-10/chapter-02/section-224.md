@@ -1,0 +1,7 @@
+# §224. Application.
+
+(1) The Building Code shall be applicable to the construction of all buildings and other structures, and the installation of appurtenances thereto, including those which are funded by the Republic or supported with Republic funds. This includes, without limitation, such projects directly funded or financed by the Republic, projects wherein the monies are administered or managed by the Republic and projects built with monies loaned by the Republic; provided, however, that when monies for construction are made available to the Republic on condition that a different building standard shall apply, and such standard is more stringent or restrictive, then such alternate standard shall apply to that particular project.
+
+(2) The Building Code shall also apply to such other buildings or other structures to be constructed with funds from the Republic or any foreign government or governmental agency unless specifically modified or waived by the Building Officer, provided written notification of any such modification or waiver is provided to the appropriate governing body.
+
+(3) The application of the Building Code may be limited to specified classes or types of buildings, according to use or other distinctions, and may differentiate, so long as not in a substantially less stringent manner, among different areas of the Republic depending on special conditions therein. [added by P.L. 1994-105, §3(3).]
