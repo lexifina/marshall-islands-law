@@ -1,0 +1,3 @@
+# §540. Restrictions in joining Associations.
+
+Regulations may be made, in accordance with Article II, Section 1(2) of the Constitution of the Marshall Islands, restricting the time, plate or manner of conduct of any Association or Union by Police Officers. [P.L. 1988-17, §40.]
