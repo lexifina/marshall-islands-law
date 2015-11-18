@@ -1,0 +1,3 @@
+# §109. Declaratory judgment on validity or applicability of rules.
+
+The validity or applicability of any rule may be determined in an action for declaratory judgment in the High Court, if it is alleged that the rule, or its threatened application, interferes with or impairs, or threatens to interfere with or impair, the legal rights or privileges of the plaintiff. The agency shall be made a party to the action. A declaratory judgment may be rendered whether or not the plaintiff has requested the agency to pass upon the validity or applicability of any statutory provision or any rule or order of the agency. Proceedings on petitions for declaratory ruling shall be conducted as in contested cases. [M.I. Code (1975), §2.408; P.L. 1979-23, §2.]

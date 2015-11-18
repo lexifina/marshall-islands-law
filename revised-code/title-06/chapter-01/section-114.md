@@ -1,0 +1,3 @@
+# §114. Decisions and orders.
+
+A final decision, or order adverse to a party in a contested case, shall be in writing or stated in the record. A final decision shall include findings of fact and conclusions of law, separately stated. Findings of fact, if set forth in statutory language, shall be accompanied by a concise and explicit statement of the underlying facts supporting the findings. If, in accordance with agency rules, a party submitted proposed findings of fact, the decision shall include a ruling upon each proposed finding. A copy of the decision or order shall be delivered or mailed forthwith to each party and to his attorney of record. [M.I. Code (1975), §2.413; P.L. 1979-23, §2.]
