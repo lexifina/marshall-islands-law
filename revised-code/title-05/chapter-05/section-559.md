@@ -1,0 +1,5 @@
+# §559. Return of state property upon ceasing to be a member of the Division.
+
+(1) Upon ceasing to be a member of the Division, an Undercover Officer shall immediately deliver up to the Director or Chief Detective all equipment and materials which have been supplied to him or her which are the property of the Republic.
+
+(2) Any person who, having ceased to belong to the Division, without justifiable reason fails to deliver up any all equipment and materials referred to in this section including, but not limited to firearms, ammunition and surveillance equipment or supplies shall, in addition to any other remedies or penalties under law, be guilty of an offense and upon conviction be liable to a fine not exceeding $500 or a term of imprisonment not exceeding six (6) months. In addition, such person hereby irrevocably agrees to a reasonable search for and seizure of all such equipment and materials which have not been delivered at those places the Director reasonably believes such items may be located. [P.L. 1993-75, §3(59).]
