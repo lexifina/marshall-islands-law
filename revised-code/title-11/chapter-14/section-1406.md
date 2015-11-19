@@ -1,0 +1,3 @@
+# §1406. Funding of Agricultural Supplies Account.
+
+Initial funding of the Agricultural Supplies Account shall be from funds transferred out of the Marshall Islands General Fund by appropriation, thereafter, all revenues received from the sale of agricultural supplies purchased pursuant to Section 1404 of this Chapter, shall be credited or deposited to the Agricultural Supplies Account. Further expenditures may be made out of the Agricultural Supplies Account without appropriation. The Agricultural Supplies Account shall be a revolving fund for the purposes for which it was established. [Ml. Code (1975), §8.309; recodified by P.L. 1979-1 8, §5]
