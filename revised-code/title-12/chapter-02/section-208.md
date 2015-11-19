@@ -1,0 +1,3 @@
+# §208. United States aid.
+
+The Ministry may accept, receive, disburse, and expend monies from the United States government and other monies, public or private, made available by grant or loan to accomplish, in whole or in part, any of the purposes of this Chapter. All monies from the United States government accepted under and pursuant to this Chapter shall be accepted and expended by the Ministry upon such terms and conditions as are prescribed by the United States government, and the Ministry may enter into any contracts which may be required in connection therewith. [COM P.L 7-35, §7 (1977); 21 TTC, 1980, §7]
