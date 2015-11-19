@@ -1,0 +1,3 @@
+# §273. Books - Auditing.
+
+To record its business operation, every association shall keep a set of books, which shall be audited at the end of each fiscal year by an experienced bookkeeper or accountant, who shall not be an officer or director, and which shall be subject to audit by the Office of Auditor-General. Where the gross sales amount to less than ten thousand dollars ($10,000), the audit may be performed by an auditing committee of three, who shall not be directors, officers, or employees. A written report of the audit, including a statement of the amount of business transacted with members, and the amount transacted with non-members, the balance sheet, and the income and expenses, shall be submitted to the annual meeting of the association. [P.L. 1993-67, §9.1]

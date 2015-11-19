@@ -1,0 +1,3 @@
+# §264. Agreements With Cooperatives or Other Cooperatives.
+
+Any cooperative association may, upon resolution adopted by its board of directors, enter into all necessary and proper contracts and agreements and make all necessary and proper stipulations, agreements and contracts and arrangements with any other cooperative or other corporation, association, or associations, formed in this or other country, for the cooperative and more economical carrying on of its business or any part or parts thereof. Any two or more cooperatives may, by agreement between them, unite in employing and using or may separately employ and use the same personnel, methods, means, and agencies for carrying on and conducting their respective business. [P.L. 1993-67, §6.11.]

@@ -1,0 +1,3 @@
+# §226. Representatives and Advisers From Districts.
+
+The by-laws may provide that the territory in which the operative association has members shall be divided into districts, and that the directors shall be elected by representatives or advisers who themselves have been elected by the members from the several territorial districts. In such case, the bylaws shall specify the number of representatives or advisers to be elected by each district, manner and method of reapportioning the representatives or advisers and of redistricting the territory covered by the cooperative association. [P.L. 1993-67, §2.15, amended by P.L. 1994-84, §2.]

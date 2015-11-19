@@ -1,0 +1,3 @@
+# §268. Breach of Contract by Member-Provisions for Liquidated Damages and Costs.
+
+The marketing contract may fix, as liquidated damages, specific sums to be paid by the member to the cooperative association upon the breach by him of any provision of the marketing contract regarding the sale or delivery or withholding of cooperative products; and may further provide that the member will pay all costs, premiums for bonds, expenses and fees, in case any action is brought upon the contract by the cooperative association; and any such provisions shall be valid and enforceable in the courts of the Republic; and such clauses providing for liquidated damages shall be enforceable as such and shall not be regarded as penalties. [ P.L. 1993-67, §7.4.]

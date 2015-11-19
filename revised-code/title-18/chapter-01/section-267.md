@@ -1,0 +1,3 @@
+# §267. Sale or Resale by Cooperative Association - Payment to Members After Deductions.
+
+The contract may provide that the cooperative association may sell or resell the cooperative products delivered by its members, with or without taking title thereto; and pay over to its members the resale price, after deducting all necessary selling, overhead, and other costs and expenses, including interest on preferred stock, not exceeding eight percent (8%) per annum, and reserves for retiring the stock, if any; and other proper reserves; and interest not exceeding eight percent (8%) per annum upon common stock. [P.L. 1993-67, §7.3.]
