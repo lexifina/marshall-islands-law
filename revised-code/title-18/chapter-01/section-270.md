@@ -1,0 +1,3 @@
+# §270. Presumption as to Landlord and Lessors.
+
+In any action upon such marketing agreements, it shall be conclusively presumed that a landlord or lessor is able to control (the delivery of cooperative products produced by his equipment by) tenants, or others, whose tenancy or possession or work on such equipment or the terms of whose tenancy or possession or labor thereon were created or changed after execution by the landlord or lessor, of such a marketing agreement; and is such actions, the foregoing remedies for non-delivery or breach shall lie and be enforceable against such landlord or lessor. [P.L. 1993-67, §7.6.]

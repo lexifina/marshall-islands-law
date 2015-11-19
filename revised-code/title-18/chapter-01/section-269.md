@@ -1,0 +1,3 @@
+# §269. Breach of Contract by Member Cooperative Association’s Right to Injunctive Relief and Specific Performance.
+
+In the event of any such breach or threatened breach of such marketing contract by a member, the cooperative association shall be entitled to an injunction to prevent the further breach of the contract and to a decree of specific performance thereof. Pending the adjudication of such an action and upon filing a verified complaint showing the breach or threatened breach, and upon filing sufficient bond, the cooperative association shall be entitled to a temporary restraining order and preliminary injunction against the member. [P.L. 1993-67, §7.5.]

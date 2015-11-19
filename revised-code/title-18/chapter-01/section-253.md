@@ -1,0 +1,3 @@
+# §253. Purchases by Cooperative Association with Preferred Shares of Stock.
+
+Whenever a cooperative association, organized with preferred shares of stock, purchases the stock or any property, or any interest in any property of any person, it may discharge the obligations so incurred, wholly or in part, by exchanging for the acquired interest, shares of its preferred stock to an amount which at par value would equal the fair market value of the stock or interest so purchased, as determined by the board of directors. In that case, the transfer to the cooperative association of the stock or interest purchased shall be equivalent to payment in cash for the shares of stock issued. [P L. 199367, §5.6.]
