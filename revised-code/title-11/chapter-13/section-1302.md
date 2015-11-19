@@ -1,0 +1,5 @@
+# §1302. The Kwajalein Atoll Trust Fund.
+
+(1) A Kwajalein Atoll Trust Fund is hereby established for the specific purpose of dealing with those amounts paid by the United States to the Government of the Republic of the Marshall Islands for the use of Kwajalein Atoll by the United States, which are required to be distributed to or on behalf of owners of the lands, waters and air space of Kwajalein Atoll in accordance with the provisions of agreements executed or to be executed between the Government of the United States or a department or agency of that Government and the Government of the Republic of the Marshall Islands, on the one hand, and between the Government of the Republic of the Marshall Islands and the owners of rights in the lands, waters and air space of Kwajalein Atoll, on the other.
+
+(2) The Kwajalein Atoll Trust Fund is a [trust and agency] fund within the National Treasury and under the control and supervision of the Ministry of Finance, which shall provide for its administration in accordance with the Financial Management Act of 1990, as amended, 11 MIRC 1. [P.L 1980-11, §2, amended by P.L. 1984-23, §3. amended by P.L. 1994-99, §3(11).]
