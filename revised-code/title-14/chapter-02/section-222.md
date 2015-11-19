@@ -1,0 +1,3 @@
+# §222. Property.
+
+The College may acquire in any lawful manner any property, real, personal or mixed, tangible or intangible, or any interest therein for purposes of the College; hold, maintain, use, and operate the same for purposes of the College; and sell, lease, transfer, exchange, or otherwise dispose of the same at such time, in such manner, and to the extent deemed necessary by the Board to carry out the purposes of the College; provided, however, that any real property and improvements thereon granted to or otherwise made available to the College shall revert to the grantor upon the cessation of the grant of the its active use by the College. [P L. 1992-13, §22]
