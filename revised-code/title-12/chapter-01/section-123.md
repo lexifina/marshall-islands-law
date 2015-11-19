@@ -1,0 +1,9 @@
+# §123. Accident investigation.
+
+(1) Except as provided in Subsection (4) of this Section, the Director shall have the power and shall investigate or arrange by contract or otherwise for the investigation of accidents involving civil aircraft occurring in the Marshall Islands and civil aircraft registered in the Marshall Islands occurring outside the territory of any foreign country for the purpose of determining the facts, conditions, and circumstances relating to each accident and the probable cause thereof.
+
+(2) The Director shall take any corrective actions which, on the basis of the findings of the accident investigations authorized under this Section, in his judgment will tend to prevent similar accidents in the future.
+
+(3) The Director shall have the authority to participate in the investigation of accidents involving aircraft registered in the Marshall Islands, occurring in the territory of a foreign country. consistent with any treaty, convention, agreement or other arrangement between the Marshall Islands and the country in whose territory the accident occurred.
+
+(4) Notwithstanding any other provision of this Section, and unless otherwise agreed to by the Government of the Marshall Islands and the Government of the United States, the investigation of an accident involving aircraft occurring within defense sites in the Marshall Islands or an accident involving solely an aircraft of the Armed forces of any foreign country occurring in the Marshall Islands shall be the responsibility of the Government of the United States. For the purposes of this Subsection, the term “defense sites” means those areas within the Marshall Islands having the status of defense sites as agreed upon between the Government of the Marshall Islands and the Government of the United States. [P.L. 1988-11, §23.]
