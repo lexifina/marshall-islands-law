@@ -1,0 +1,3 @@
+# §506. Transition.
+
+All contracts and agreements entered into and all rights, liabilities and obligations assumed or incurred between a lawyer or a trial assistant who does not comply with the requirements of this Chapter and any rules adopted hereunder, except as provided for in Section 504 of this Chapter, and a client with respect to the provision of legal services for a fee, and which subsists on the effective date of this Chapter, are null and void as of that date. A lawyer or a trial assistant who is a party to any such contract or agreement shall be entitled to be paid the value of all legal services actually performed on a quantum merit basis. [P.L. 1991-117, §6; amended by P.L. 1992-1 7, §4.]
