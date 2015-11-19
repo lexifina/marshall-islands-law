@@ -1,0 +1,3 @@
+# §156. Regulations.
+
+Notwithstanding the provisions of the Administrative Procedure Act 1979, 6 MIRC 1, the Commissioner may make regulations with respect to any matter affecting, or connected with, or incidental to, the proper carrying out of the provisions of this Chapter including, but not limited to, capital and liquidity adequacy, loan concentrations or other risk exposures and provisioning against doubtful credits, provided, however, the Commissioner shall, before the regulations are made, give adequate opportunity to the licensed banks to make representations on the intended regulations. [P.L. 1987-9, §56; amended by P.L. 1995-128, §2.]

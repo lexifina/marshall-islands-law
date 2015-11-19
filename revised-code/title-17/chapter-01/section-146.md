@@ -1,0 +1,9 @@
+# §146. Business restrictions.
+
+(1) Notwithstanding anything contained in any other written law or in any contract, no licensed domestic bank shall directly or indirectly deal in the buying or selling or bartering of goods, except in connection with the realization of security given to or held by it, or engage in any trade, or buy, sell or barter goods for others otherwise than in connection with bills of exchange received for collection or negotiation. This Subsection shall not apply to any such business as aforesaid which was in the course of being transacted at the commencement of this Chapter, provided that the said business shall be completed before the expiration of one year from such commencement.
+
+(2) No licensed domestic bank may issue bearer certificates of deposit.
+
+(3) Without the prior written approval of the Commissioner, no licensed bank incorporated in the Republic holding a domestic license may pledge any of its assets as security for or guarantee any obligations of others except for the issuance of its letters of credit in connection with the shipment of goods or letters of guarantee, bid bonds, performance bonds, or collateralization of deposits.
+
+(4) No licensed bank incorporated in the Republic holding a domestic license shall purchase, acquire or lease real estate, except, as may be necessary for the purpose of conducting its business or housing its staff or providing amenities for its staff having regard to any reasonable requirements for future expansion of its business or staff; but in the event of a bank acquiring real estate in full or part satisfaction of a debt owing to it, the property shall be sold at the earliest suitable opportunity within a maximum period of one year or within such longer period as the Commissioner may allow in any particular case. [P.L. 1987-9, §46.]
