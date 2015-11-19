@@ -1,0 +1,3 @@
+# §332. Required; contents; prima facie evidence of status.
+
+The Surveyor General shall record in a book to be kept for the purpose and to be known as the register of land surveyors the names and addresses of all registered land surveyors, together with the details and dates of the qualifications in respect of which they are registered by the Board of Land Surveying Examiners. Every entry in the register shall be signed by the Surveyor General. A copy of an entry in the register, purporting to be certified by the Surveyor General as a true copy, is prima facie evidence that the person named therein is a registered land surveyor. [31 TTC 1970, §151, 31 TTC 1980, §115, modified]
