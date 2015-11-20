@@ -1,0 +1,3 @@
+# §109. Persons licensed on effective date.
+
+A person who is the designated licensee and holder of a currently valid license to engage in the business of the sale or production of alcoholic beverages by the municipality on the effective date of this Chapter shall be exempt from the payment of the license fees fixed herein for the remainder of the period for which such current license was issued and fees paid; provided, however, that such licenses shall be subject to the requirements and conditions provided herein, including administrative suspension and fines, and all other applicable laws of the Republic, including criminal penalties. [P.L. 1980-18, §9]
