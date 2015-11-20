@@ -1,0 +1,17 @@
+# Arbitration Act 1980
+
+TITLE 30 – CIVIL REMEDIES AND SPECIAL PROCEEDINGS
+
+CHAPTER 3 - ARBITRATION
+
+AN ACT to provide for a system of arbitration of controversies.
+
+Commencement: December 30, 1980 Source: P.L. 1980-21
+
+PART I - PRELIMINARY
+
+## Parts
+
+- PART II- ENFORCEMENT OF ARBITRATION AGREEMENT
+- PART III - CONDUCT OF ARBITRATIONS
+- PART IV - MISCELLANEOUS
