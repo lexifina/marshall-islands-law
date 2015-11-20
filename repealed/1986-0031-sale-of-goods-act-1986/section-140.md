@@ -1,0 +1,13 @@
+# §140. Unpaid seller’s rights.
+
+(1) Subject to the provisions of this Chapter and of any enactment in that behalf, notwithstanding that the title in the goods may have passed to the buyer, the unpaid seller of goods, as such, has by implication of law:
+
+(a) a lien on the goods or right to retain them for the price while he is in possession of them;
+
+(b) in case of the insolvency of the buyer, a right of stopping the goods in transitu after he has parted with the possession of them; and
+
+(c) a right of resale as limited by this Chapter .
+
+(2) Where the title in goods has not passed to the buyer, the unpaid seller has, in addition to his other remedies, a right of withholding delivery similar to and coextensive with his rights of lien and stoppage in transitu where the property has passed to the buyer. [P.L.1986-31, §40.]
+
+DIVISION 2 - UNPAID SELLER’S LIEN

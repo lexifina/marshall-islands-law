@@ -1,0 +1,3 @@
+# §137. Buyer not bound to return rejected goods.
+
+Unless otherwise agreed, when goods are delivered to the buyer and he refuses to accept them, having the right to do so, he is not bound to return them to the seller, but it is sufficient if he intimates to the seller that he refuses to accept them. [P.L. 1986-31, §37.]
