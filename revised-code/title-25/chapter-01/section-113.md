@@ -1,0 +1,7 @@
+# §113. Order of transfer; procedure if transfer withheld.
+
+Upon the filing of such compliant if it appears to the court that the ends of justice will be served, the court may issue an order, either without notice or after such notice as it deems proper, directing the transfer of the personal property to the complainant, or to such other person as the court deems proper, directing that the transferee pay, as far as the assets of the estate permit, the debts of the decedent, or see that they are paid, and then distribute the balance, if any, to the person or persons entitled thereto.
+
+Whoever transfers money or other property to the complainant, or to any other person appointed by the court as set forth above, shall incur no liability thereby, nor shall such person thereafter be held to account for the same to any person. Any person upon whom demand is made to transfer money or other property under the terms of such order who denies the right of the complainant or other transferee to receive the same shall, within ten
+
+(10) days of the demand being made upon him to transfer such money or other property, file his answer in the same court that issued the order, setting forth the grounds that entitle him to retain possession thereto. Upon the filing of such answer, the court shall, after notice to the complainant or other transferee, set the matter down for hearing and make such finding and enter such further order as the ends of justice require. [TTC 1966, §343(c); 13 TTC 1970, §53; 13 TTC 1980, §53 modified.]
