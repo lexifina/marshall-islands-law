@@ -1,0 +1,3 @@
+# §117. Copies; indexes.
+
+The Clerk of Court, upon payment of such fees, if any, as the High Court may fix, shall make and keep in a permanent record a copy of all documents submitted to him for recording which relate to title to real estate and shall comply with regulations issued by the High Court and any law applicable thereto. He shall also keep an index or indexes of such records in such manner as the High Court may direct. [TTC 1966, §1023 (a); 57 TTC 1970, §11201; 57 TTC 1980, §301.][Repealed by P.L. 2003-92 but this section to remain in force until the transfer of records anticipated under section 19 of the P.L. 2003-92 is complete ]

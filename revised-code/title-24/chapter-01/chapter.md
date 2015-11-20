@@ -1,0 +1,19 @@
+# Real Property Act
+
+TITLE 24 – PROPERTY
+
+CHAPTER 1 - REAL PROPERTY
+
+AN ACT to establish real and personal property in the Republic, and for related purposes.
+
+Commencement: Not Specified Source: TTC 1966 Amended By: 57TTC 1970 COM P.L. 5-29 (1973) 57 TTC 1980 P. L. 1996-26 P. L. 1997-57 P. L. 2003-92 P. L. 2007-77
+
+PART I - HOUSES ON LAND NOT OWNED
+
+DIVISION 1- GENERAL PROVISIONS
+
+## Parts
+
+- PART II- LAND OWNERSHIP GENERALLY
+- PART III - LAND MEASUREMENT SYSTEM
+- PART IV - RECORDING OF LAND TRANSFERS
