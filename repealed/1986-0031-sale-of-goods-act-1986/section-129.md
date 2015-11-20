@@ -1,0 +1,3 @@
+# §129. Payment and delivery are concurrent conditions.
+
+Unless otherwise agreed, delivery of the goods and payment of the price are concurrent conditions in which the seller must be ready and willing to give possession of the goods to the buyer in exchange for the price, and the buyer must be ready and willing to pay the price in exchange for the goods. [P.L. 1986-31, §29]
