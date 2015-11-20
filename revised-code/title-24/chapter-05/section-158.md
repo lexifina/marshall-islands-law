@@ -1,0 +1,3 @@
+# §158. Lien for Contributions.
+
+All contributions, including penalties, interest accrued, and attorney’s fees imposed or authorized under this Chapter, shall be a lien upon any property of any delinquent employer, including a self-employed worker, having priority over all other claims to and liens in the real property of the delinquent employer, including liens for other taxes, and may be collected by levy upon such property in the same manner as the levy of an execution. The priority of a lien in the personal (movable) property of the delinquent employer shall have priority as provided by section 516 of Title 24 MIRC.

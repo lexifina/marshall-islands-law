@@ -1,0 +1,3 @@
+# §517. Priority continues in proceeds.
+
+The priority of a security interest in proceeds is the same as the priority of the security interest in the original collateral.
