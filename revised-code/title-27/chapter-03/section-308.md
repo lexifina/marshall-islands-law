@@ -1,0 +1,3 @@
+# §308. High Court judge or presiding judge of the District Court to preside.
+
+At the request of the presiding judge of a panel, acting on his own motion or on the motion of a party to the proceedings before such panel, the Chief Justice of the High Court shall assign a judge of the High Court or the Presiding Judge of the District Court to preside over hearings of the Court, guide the Court generally, and rule on evidence and procedure; provided, however, that a judge so assigned shall not in any way participate in deliberations of the Court to arrive at its answer to or opinion on any certified question referred to it. [P.L. 1986-1, §8, amended by P.L. 1995-135, §4.]
