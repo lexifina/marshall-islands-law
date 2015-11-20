@@ -1,0 +1,3 @@
+# §106. Procedure if creditor falls to comply with Chapter.
+
+If the creditor fails to comply with this Chapter, disposition of the property may be ordered or restrained in a civil action in court on such terms and conditions as the court deems best. If the property has been taken or disposed of by the creditor other than in accordance with this Chapter, the debtor may recover his actual damages, if any, and in no event less than one fourth (1/4) of the sum of all payments which have been made under the Agreement. with interest at six percent (6%) a year. [TTC 1966, §279(f); 57 TTC 1970, §5; 5 TTC 1980, §5.]
