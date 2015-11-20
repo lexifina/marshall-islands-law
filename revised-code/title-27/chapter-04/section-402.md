@@ -1,0 +1,21 @@
+# §402. Compensation otherwise than in the Community Courts.
+
+(1) The annual salaries of judges, other than judges of the Community Courts, are as follows:
+
+Chief Justice of the Supreme Court $30,000
+
+Associate Judge of the Supreme Court $25,000
+
+Chief Justice of the High Court $70,000
+
+Associate Justice of the High Court $60,000
+
+Presiding Judge of the District Court $33,000
+
+Associate Judge of the District Court $30,000
+
+Chief Judge of the Traditional Rights Court $33,000 Associate Judge of the Traditional Rights Court $30,000
+
+(2) The judges are also entitled to other allowances and other benefits as provided for contract officers of the Public Service.
+
+(3) In each case the compensation is subject to the usual deductions from salary. [P.L. 1983-3, §2, amended by P.L. 1984-16, §2, including a compensation rate for an Associate Judge of the Supreme Court; P.L.1984-20, §2; P.L. 1985-7, §2; amended by P.L. 1995-135, §6.][salaries adjusted upwards by P.L. 2001-23[P.L. 2003-78 raised salary levels of Presiding judge and Assoc. judges of D.C to $33,000 and $30,000 respectively][Amended by P.L. 2007-94]; [Subsection (2) amended by P.L. 2011-65 to eliminate the Cost of Living adjustment (COLA).]
