@@ -1,0 +1,3 @@
+# §408. Assurances of voluntary compliance.
+
+In the administration of this Chapter, the Attorney-General may accept an assurance of voluntary compliance with respect to any method, act or practice deemed to be violative of the Chapter from any person who has engaged in or is about to engage in such method, act or practice. Any such assurances shall be in writing and shall be filed with and subject to the approval of the High Court. Such assurance of voluntary compliance shall not be considered an admission of violation for any purpose. Matters thus closed may at any time be reopened by the Attorney-General for further proceedings in the public interest, pursuant to Section 405 of this Chapter. [33 TTC 1970, §358; 33 TTC 1980, §358, modified]
