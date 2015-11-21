@@ -1,0 +1,3 @@
+# §224.6. Bad Checks.
+
+A person who issues or passes a check or similar sight order for the payment of money, knowing that it will not be honored by the drawee, commits a misdemeanor. For the purposes of this Section as well as in any prosecution for theft committed by means of a bad check, an issuer is presumed to know that the check or order (other than a post-dated check or order) would not be paid if the issuer had no account with the drawee at the time the check or order was issued. It is an affirmative defense under this Section that the issuer made full payment within 15 days after notice of refusal of payment by the drawee for lack of funds.

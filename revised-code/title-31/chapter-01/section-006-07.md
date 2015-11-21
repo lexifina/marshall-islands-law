@@ -1,0 +1,5 @@
+# §6.07. Termination of Public Employment for Felony Conviction.
+
+(1) Any person adjudged guilty of a felony is prohibited from being a government employee for a period of two years from the date of judgment, except for persons adjudged guilty of a felony in relation to Section 240: Offenses Against Public Administration, in which case the person is prohibited from being a government employee for a period of 10 years from the date of judgment, unless this Section is specifically waived by the Cabinet by resolution.
+
+(2) Any elected public official who is adjudged guilty of a felony shall thereupon be disqualified from being a public official and shall immediately resign from office. In addition, such public official shall be prohibited from being a government employee for a period of two years from the date of judgment, except for elected public officials adjudged guilty of a felony in relation to Section 240: Offenses Against Public Administration, in which case the elected public official is prohibited from being a government employee for a period of 10 years from the date of judgment, unless this Section is specifically waived by the Cabinet by resolution.
