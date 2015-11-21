@@ -1,0 +1,3 @@
+# §240. Service of restraining order.
+
+A copy of a restraining order shall be served on a person affected by the order in such manner as the High Court directs or as may be prescribed by rules of court. [P.L. 2002-68, §40]
