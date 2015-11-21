@@ -1,0 +1,3 @@
+# §111. Vesting of real, personal, and mixed property.
+
+As of April 27, 1987, all real, personal, and mixed property of the telecommunication service of the Republic of the Marshall Islands, including without limitation all monies lying in the Telecommunications Fund created under the Telecommunications Act 1983, vest absolutely in the Authority; and all assets and liabilities, rights, duties, and obligations, and all contracts and agreements of the Republic relating to telecommunication service and existing on March 25, 1987, including the telecommunications grant made available under Section 215(b) of the Compact of Free Association, shall stand transferred to and vest in the Authority as of said date. [P.L. 1990-105, §11.]
