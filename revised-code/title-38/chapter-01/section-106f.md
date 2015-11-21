@@ -1,0 +1,3 @@
+# §106F. Vesting of real, personal and mixed property.
+
+As of the effective date of this Chapter, all real, personal and mixed property of the Marshall Islands Postal Service, including without limitation all monies lying in the Postal Service Fund created under Section 202 of the Postal Service Act, 1985, vest absolutely in the Authority; and all assets and liabilities, rights, duties, obligations and all contracts and agreements of the Republic relating to the Postal Service as of the effective date of this Chapter shall stand, and shall be transferred and vested in the Authority. [New section added by P.L. 2007-85.]
