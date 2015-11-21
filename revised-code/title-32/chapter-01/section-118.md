@@ -1,0 +1,3 @@
+# §118. Disposition of Persons Arrested by Private Persons.
+
+Any private person making an arrest shall deliver the arrested person to a police officer or a judge without unnecessary delay and shall explain the cause of the arrest. Except where transportation difficulties are involved, or neither a police officer or a judge can be located promptly, such delay should not extend beyond a few hours during the daytime or early evening nor beyond ten o’clock on the following morning in the case of persons arrested during the night time. [TTC 1966, §462; 12 TTC 1970, §66; 12 TTC 1980, §66][amended by P.L. 2005-33.]

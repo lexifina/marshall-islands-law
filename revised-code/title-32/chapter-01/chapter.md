@@ -1,0 +1,19 @@
+# Criminal Procedure Act
+
+TITLE 32 – CRIMINAL PROCEDURES
+
+CHAPTER 1 - CRIMINAL PROCEDURES ACT
+
+AN ACT to establish criminal procedure in the Republic and for matters connected therewith.
+
+Commencement: Not Specified Source: TTC 1966 Amended By: 12 TTC 1970 COM P.L. 7-4 (1977) 12 TTC 1980 P.L. 1995-129 P.L. 2005-33
+
+PART I - GENERAL PROVISIONS
+
+## Parts
+
+- PART II- PROCESS; WARRANTS AND ARREST
+- PART III - SEARCHES AND SEIZURES
+- PART IV - RIGHTS OF DEFENDANTS
+- PART V - PRELIMINARY MATTERS
+- PART VI – RESERVED
