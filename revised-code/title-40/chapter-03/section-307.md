@@ -1,0 +1,3 @@
+# §307. War Emergency Provisions; Penalty.
+
+An individual who is convicted of willfully doing or causing another to do anything prohibited, or of willfully failing or causing another to fail to do anything required, by the Cabinet pursuant to Section 306 shall be liable to pay a fine not exceeding $1,000, or to spend up to 1 year in jail, or both; if it a corporation that is convicted by a fine not exceeding $5,000. A person who is convicted of committing such an offense with intent to injure the Republic or to secure advantage to any foreign nation shall be liable to pay a fine not exceeding $20,000, or to spend up to 20 years in jail, or both. [P.L. 1993-42, §7.]

@@ -1,0 +1,7 @@
+# §306. War Emergency Provisions.
+
+(1) Priority. When the Republic is engaged in war the Cabinet is authorized, if it finds it necessary for national defense and security, to direct that communications which it judges are essential to the national defense and security shall have priority over any licensee. The Cabinet determines when to issue a direction, and it may modify, change. or annul its direction.
+
+(2) Orders of Priority. The Cabinet is authorized to issue orders of priority, directly or through others, for purposes of this Section. Anyone complying with such an order is exempt from all civil and criminal penalties, obligations, or liabilities arising from their compliance.
+
+(3) Suspension of Regulations. When the President and or the Cabinet proclaims that war, threat of war, public peril, disaster, or other national peril exists, or in order to preserve the neutrality of the Republic, the Cabinet may suspend or amend any rules or regulations covering stations or devices capable of emitting electromagnetic radiation between 10 kilocycles and 100,000 megacycles which are suitable for use as a navigational aid beyond 5 miles. The Cabinet may authorize removal of such equipment, or use or control of a station or device or its equipment by any department of the Government under regulations as it may prescribe, provided just compensation is paid to the owner. [P.L. 1993-42, §6.]

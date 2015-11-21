@@ -1,0 +1,3 @@
+# §309. Impoundment of Unauthorized Equipment.
+
+No person has a right to possess or use radio transmission equipment that does not comply with Sections 303 to 306 or with the Regulations. If the Ministry finds such equipment, it or a duly authorized law enforcement authority of the Republic may impound the equipment and safely hold it until the Ministry finds the equipment in compliance. Notification shall be sent by the impounding authority to the Ministry within five working days, specifying the custodian, location, identification, and basis for impoundment of the equipment, or the equipment must be returned to the person from whom it was seized. An impoundment made under this Section does not constitute forfeiture of the equipment. [P.L. 1993-42, §9.]
