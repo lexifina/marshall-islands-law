@@ -1,0 +1,3 @@
+# §303. Civil action of enforcement.
+
+Any taxes or license fees imposed or authorized under this Chapter or under any law may also be collected by a civil suit brought either in the name of the taxing unit concerned or in the name of the person authorized to collect the same. In such civil suit a written statement of the treasurer of the unit concerned, as to the amount of tax due, the fact that it is unpaid, and who is authorized to collect it, shall be sufficient evidence of these matters unless the contrary is expressly shown. [TTC 1966, §1147; 77 TTC 1970, §152; 77 TTC 1980, §152, modified.]
