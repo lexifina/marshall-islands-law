@@ -1,0 +1,3 @@
+# §709. Marine casualties and incidents.
+
+In the event of any casualty or incident involving a vessel of the Republic where there is personal injury or loss of life or there is loss of or damage to property or the vessel, the Master shall immediately forward a report thereon to the Maritime Administrator in accordance with such Rules and Regulations as the Maritime Administrator may make from time to time. Where there is a failure to execute and file a report as required hereunder, the Master shall each be subject to a fine of not more than two thousand US dollars (US$2,000). [P.L. 1990-92, §148.][Modified by P.L. 2001-27][Amended by P.L.2009-16][Amended by P.L.2013-7].
