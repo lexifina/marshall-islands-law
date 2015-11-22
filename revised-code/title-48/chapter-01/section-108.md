@@ -1,0 +1,9 @@
+# §108. Individual to file return of earned income.
+
+(1) Any individual who is paid or credited wages or salaries from any employer who does not have a place of business in the Republic and does not have an agent within the Republic responsible for making returns, withholdings and payments of taxes on compensation required by this Chapter, shall file a return with and pay the tax due under this Chapter to the Secretary of Finance. Any individual who is paid or credited wages from the United States of America or an instrumentality thereof shall be under the same duty as an individual who is paid or credited wages or salaries from an employer who does not have a place of business in the Republic of the Marshall Islands, unless the tax has been withheld from such salaries and wages as provided in this Chapter.
+
+(2) All such returns shall be filed, and the payment thereon shall be made, at the times and in the manner prescribed in Sections 104 and 105(1) of this Chapter and each return shall state the name of the individual filing the same; the name, residence and address of his employer; the total of all compensation received for the preceding three (3) months and the tax due thereon; and shall include such other information and be upon such forms as the Secretary of Finance shall require.
+
+(3) The Secretary of Finance, upon request of a taxpayer required by this Section to make returns, may permit semiannual returns and payment of tax with respect to salaries and wages, and in granting such permission shall fix the date or dates for such filing of returns and payment of taxes. The Secretary of Finance, for good cause, may extend the time of making returns and payments, but not beyond the twentieth day of the second month succeeding the regular due date thereof.
+
+(4) A person who fails to file returns or pay the taxes imposed under this Section shall be guilty of an offense. [P.L. 1989-50, §8.]
