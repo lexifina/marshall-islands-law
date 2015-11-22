@@ -1,0 +1,3 @@
+# §606. Certificates of Insurance.
+
+With respect to vessels registered under the provisions of this Title, certificates attesting that insurance or other financial security is in force as required under Article VII (2) of the Convention on Civil Liability, shall be issued by the Maritime Administrator in the form prescribed in such Article, and such certificates shall be issued by the Maritime Administrator upon proof of financial responsibility, to ships flying the flag of a State not party to the Convention on Civil Liability that leave a port in the territory of the Republic. The Maritime Administrator shall determine the procedure for the issue of certificates of insurance or other financial security. [P.L. 1993-76, §3(209)].
