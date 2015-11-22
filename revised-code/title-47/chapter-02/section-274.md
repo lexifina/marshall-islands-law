@@ -1,0 +1,5 @@
+# §274. Restricted Certificate of Registry.
+
+(1) Once a Certificate of Permission has been issued under Section 272 of this Part, the owner of the vessel shall surrender her current Certificate of Registry, and a new Provisional Certificate of Registry shall be issued to the vessel, boldly endorsed to show that the right to fly the Flag of the Republic has been withdrawn. The endorsed Provisional Certificate of Registry, together with all other documents and certificates issued by the Republic to the vessel, shall be surrendered to and retained by the Maritime Administrator.
+
+(2) Prior to the expiration of the current Provisional Certificate of Registry, the owner may obtain a new Provisional Certificate of Registry valid for a further period not exceeding two (2) years. In no case may a Provisional Certificate of Registry issued under this Subsection bear an expiration date later than or remain valid beyond the date of termination of the bareboat charter. [P.L. 1990-92, §64; P.L. 2001-27, §274.]

@@ -1,0 +1,3 @@
+# §233. Inspection of document.
+
+Any officer designated by the Maritime Administrator, the Commissioner or a Deputy Commissioner, or who within the Republic is concerned in the collection of government revenue, may at all times inspect the Certificate of Registry and tonnage tax receipt of a vessel of the Republic. A Master who fails to exhibit the same, when required by such officer, shall be subject to a penalty of one thousand US dollars (US$1,000), and if his failure is willful shall be liable to a penalty of not more than ten thousand US dollars (US$10,000) or imprisonment for a term not exceeding one (1) year, or both. [P.L. 1990-92, §48.][Amended by P.L.2013-7]
