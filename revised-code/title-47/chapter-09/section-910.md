@@ -1,0 +1,3 @@
+# §910. Transition and effective date.
+
+This Chapter shall be applicable to those vessels described in Section 902 on and after the effective date of this Chapter, which shall be the date of certification pursuant to Article IV, Section 21 of the Constitution (the “Effective Date”) [30 September 1992]. As of the Effective Date, any vessel duly numbered or documented under current law shall be deemed to be duly enrolled under this Chapter. Every license, certificate, number or document issued, and every act taken, after the Effective Date with respect to a vessel described in Section 902 of this Chapter shall be in accordance with the terms and provisions of this Chapter and any regulations made pursuant to this Chapter. [P.L. 2001-27, §909.]

@@ -1,0 +1,3 @@
+# §902. Purpose.
+
+The Nitijela believes that it is in the best interest of the Republic to encourage and promote the safe operation of commercial and pleasure watercraft operated within the Republic; to preserve and protect the marine environment of the Republic affected by the operation of commercial and pleasure watercraft within its waters; and to regulate the orderly growth and development of a uniform national program of maritime safety, inspection and documentation of vessels operated within the territorial waters and exclusive economic zone of the Republic. [P.L. 2001-27, §901. New domestic watercraft chapter.]
