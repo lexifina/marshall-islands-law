@@ -1,0 +1,3 @@
+# §202. General provisions.
+
+No vessel engaged in foreign trade shall be documented under the laws of the Republic or be accorded the rights and privileges of a vessel of the Republic unless such vessel shall be registered in accordance with the provisions of this Part. The home port of every vessel so registered shall be Majuro, with the exception of fishing vessels, which shall have a home port of Jaluit, and yachts which shall have the home port of Jaluit or Bikini, and the name of the home port shall be shown on the Certificate of Registry. [P.L. 1990-92, §19; P.L. 2001-27, §202; P.L. 2003-81, §202.]

@@ -1,0 +1,5 @@
+# §273. Right to fly the flag of the Republic withdrawn.
+
+(1) The Certificate of Permission for bareboat charter registration in a foreign State shall declare that the right to fly the Flag of the Republic and to show the home port of Majuro is withdrawn while the vessel is subject to the bareboat charter identified in the Certificate. The Certificate shall also state that the Republic recognizes the named foreign State as the competent authority to exercise exclusive jurisdiction and control over the vessel in accordance with the applicable international conventions and agreements.
+
+(2) Notwithstanding that the right to fly the Flag of the Republic shall have been withdrawn during the period of bareboat charter registration in the foreign State, in the event that the vessel remains subject to one or more Preferred Ship Mortgages recorded under this Title, such mortgage shall, unless satisfied, released or discharged of record, remain in full force and effect and be governed solely and exclusively by the laws of the Republic of the Marshall Islands. [P.L. 1990-92, §63.]

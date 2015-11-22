@@ -1,0 +1,5 @@
+# §263. Penalty for flying foreign flag; termination of Marshall Islands registration.
+
+(1) If the bareboat charterer breaches the undertaking given under Section 261 of this Chapter, or if a vessel while registered under any provisions of this Chapter shall be found flying or pretending entitlement to fly the flag of a foreign State without first complying with Sections 270 and 271 of this Chapter, the owner and/or bareboat charterer shall be liable to pay an administrative penalty not to exceed fifty thousand dollars (US$50,000), which shall until paid constitute a maritime lien upon the vessel. Such penalty may be imposed without regard to any other penalties for perjury or fraud.
+
+(1) The bona-fide grant by a foreign State of the right to fly the flag of that State shall, from the time of such grant, terminate provisional registration of a vessel in the Republic under Section 262 of this Part, but shall not terminate registration of a vessel of the Republic under any other Section of this Chapter. [P.L. 1990-92, §58.]
