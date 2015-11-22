@@ -1,0 +1,3 @@
+# §428. Unit of Account.
+
+The Unit of Account mentioned in this Part is the Special Drawing Right as defined by the International Monetary Fund. The amounts mentioned in Sections 426 and 427 of this Chapter shall be converted into the U.S. Dollar on the basis of the value of the U.S. Dollar on the date of the judgment or the date agreed upon by the Parties. The value of the U.S. Dollar, in terms of the Special Drawing Right, shall be calculated in accordance with the method of valuation applied by the International Monetary Fund in effect at the date in question for its operations and transactions. [P.L. 1990-92, §106. Reference to “Dollar” has been clarified as relating to the United States Dollar.]
