@@ -1,0 +1,3 @@
+# §109. Employer trusts.
+
+A trust created by an employer as part of a stock bonus, pension, disability, death benefit or profit sharing plan for the benefit of some or all of his employees, to which contributions are made by the employer or employees, or both, for the purpose of distributing to the employees the earnings or the principal, or both earnings and principal, of the fund held in trust, shall be exempted from the application of Section 108 paragraph (1), and may continue in perpetuity or for such time as may be necessary to accomplish the purpose for which it is created. [P.L. 1994-109, §9.]
