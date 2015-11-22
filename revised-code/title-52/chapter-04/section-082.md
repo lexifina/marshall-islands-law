@@ -1,0 +1,3 @@
+# §82. Directors’ right of inspection.
+
+Every director shall have the absolute right at any reasonable time to inspect all books, records, documents of every kind, and the physical properties of the corporation, domestic or foreign, of which he is a director, and also of its subsidiary corporations, domestic or foreign. Such inspection by a director may be made in person or by agent or attorney, and the right of inspection includes the right to make extracts. In the case of authorized foreign corporations this right extends only to such books, records, documents and properties of such corporation as are kept or located in the Republic. [P.L. 1990-91, §8.3.]

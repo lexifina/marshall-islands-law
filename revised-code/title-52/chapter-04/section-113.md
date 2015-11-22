@@ -1,0 +1,5 @@
+# §113. Rights and liabilities of unauthorized foreign entity doing business.
+
+(1) Actions or special proceedings by entity. A foreign entity doing business in the Republic without authority shall not maintain any action or special proceeding in the Republic unless and until such entity has been authorized to do business in the Republic and it has paid to the Government all fees, penalties and taxes for the years or parts thereof during which it did business in the Republic without authority. This prohibition shall apply to any successor in interest of such foreign entity.
+
+(2) Validity of contracts or acts by unauthorized entity; defending action. The failure of a foreign entity to obtain authority to do business in the Republic shall not impair the validity of any contract or act of such foreign entity or the right of any other party to the contract to maintain any action or special proceeding thereon, and shall not prevent such foreign entity from defending any action or special proceeding in the Republic. [P.L. 1990-91, §12.7.]
