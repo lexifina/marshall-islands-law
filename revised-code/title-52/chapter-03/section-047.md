@@ -1,0 +1,3 @@
+# §47. Withdrawal of limited partner.
+
+A limited partner may withdraw from a limited partnership only at the time or upon the happening of events specified in the partnership agreement and in accordance with the partnership agreement. Notwithstanding anything to the contrary under applicable law, unless a partnership agreement provides otherwise, a limited partner may not withdraw from a limited partnership prior to the dissolution and winding up of the limited partnership. Notwithstanding anything to the contrary under applicable law, a partnership agreement may provide that a partnership interest may not be assigned prior to the dissolution and winding up of the limited partnership. [P.L. 2005-26, §2(uu).]
