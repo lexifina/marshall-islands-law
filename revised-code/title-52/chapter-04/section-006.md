@@ -1,0 +1,3 @@
+# §6. Certificates or certified copies as evidence (non-resident entities).
+
+All certificates issued by the Registrar or Deputy Registrar of Corporations responsible for non-resident domestic and foreign corporations, foreign maritime entities, and other non-resident entities in accordance with the provisions of this Act and all copies of documents filed in his office in accordance with the provisions of this Act shall, when certified by him, be taken and received in all courts, public offices and official bodies as prima facie evidence of the facts therein stated and of the execution of such instruments. [P.L. 1990-91, §1.6.]

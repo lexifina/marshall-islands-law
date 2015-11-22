@@ -1,0 +1,3 @@
+# §67. Action by shareholders without a meeting.
+
+Any action required by this Act to be taken by a meeting of shareholders of a corporation, or any action which may be taken at a meeting of the shareholders, may be taken without a meeting if a consent in writing, setting forth the action so taken, is signed by all the shareholders entitled to vote with respect to the subject matter thereof. Such consent shall have the same effect as a unanimous vote of shareholders, and may be stated as such in any articles or documents filed with a Registrar of Corporations under this Act. [P.L. 1990-91, §7.4.]

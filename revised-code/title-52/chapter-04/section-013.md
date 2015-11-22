@@ -1,0 +1,3 @@
+# §13. Construction; adoption of United States corporation law.
+
+This Act shall be applied and construed to make the laws of the Republic, with respect to the subject matter hereof, uniform with the laws of the State of Delaware and other states of the United States of America with substantially similar legislative provisions. Insofar as it does not conflict with any other provision of this Act, the non-statutory law of the State of Delaware and of those other states of the United States of America with substantially similar legislative provisions is hereby declared to be and is hereby adopted as the law of the Republic, provided however, that this section shall not apply to resident domestic corporations. [P.L. 1990-91, §1.13,amended by P.L. 2000-18, §13.]
