@@ -1,0 +1,3 @@
+# §858. Provisions prohibited in labor contracts.
+
+It shall be unlawful for any employer or employer organization or employee or labor organization to attempt to bargain for, or to enter into, any labor contract containing any provision which attempts to set aside the application of or is inconsistent with or is violative of the laws of the Republic or which prescribes terms or conditions of employment less favorable to seafarers than those set forth in this Chapter, or which discriminates as to terms and conditions of employment on the basis of race, color, gender or creed; and any such prohibited provisions shall be deemed null and void. [P.L. 1990-92, §198; P.L. 2001-27, §858.]

@@ -1,0 +1,3 @@
+# §850. Revolt or mutiny of seafarer.
+
+Whoever, being of the crew of a vessel of the Republic, unlawfully and with force, or by fraud or intimidation, usurps the command of such vessel from the Master or other lawful officer in command thereof, or deprives him of authority and command on board, or resists or prevents him in the free and lawful exercise thereof, or transfers such authority and command to another not lawfully entitled thereto, is guilty of a revolt and mutiny and shall subject to monetary penalty and/or imprisonment as prescribed under section 115(2) of this Title. [P.L. 1990-92, §190][Amended P.L.2013-7].

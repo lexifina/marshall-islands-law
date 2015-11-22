@@ -1,0 +1,3 @@
+# §837. Benefit of compensation for loss of life.
+
+In addition to wages, maintenance and cure under Section 836 of this Chapter, and in addition to any liability for wrongful death under Section 836 of this Chapter, a seafarer on board a vessel under signed Shipping Articles or off the vessel pursuant to an actual mission assigned to him by, or by the authority of the Master, shall be entitled as provided by Regulation to the benefit of a direct compensation for loss of life, payable to his designated beneficiary or beneficiaries. It shall be the shipowner’s obligation to provide such benefit free of any charge to the seafarer. [P.L. 1990-92, §177.]
