@@ -1,0 +1,3 @@
+# §121. Temporary transfer of records.
+
+Except as herein provided, public and private records deposited for permanent preservation shall not be removed from the National Archives to any other place for any other purpose whatsoever; provided, however, where any public office which transmitted to the National Archives any record, document, manuscript or other thing requires the same for inspection by such office, such record, document, manuscript, or other thing may be forwarded to such officer by the Archivist for inspection and return within such period as may be specified by him. [P.L. 1989-47, §21.]
