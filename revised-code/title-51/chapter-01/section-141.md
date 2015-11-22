@@ -1,0 +1,3 @@
+# §141. Immunities.
+
+No civil or criminal action shall lie against any member of the Board, the Director, any employee of the Authority, any authorized officer or authorized observer or any other person appointed pursuant to this Title with respect to anything done or omitted to be done by him or her in pursuance or intended pursuance of the powers or functions conferred on him or her by or under this Title, whether on the ground of want of jurisdiction, mistake of law or fact, or on any other ground, unless he or she has acted, or omitted to act, in bad faith without reasonable cause. [P.L. 1997-60, §121.]
