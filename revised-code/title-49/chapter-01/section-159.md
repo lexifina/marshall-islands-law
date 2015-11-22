@@ -1,0 +1,3 @@
+# §159. Retroactive benefit payments.
+
+Notwithstanding any other provisions of this Chapter, in the event that a worker or a self-employed worker, or his survivors, are eligible for disability or survivor’s insurance benefits, but do not apply for those benefits or otherwise inform the Administrator that they are eligible for those benefits, the maximum period for which such benefits shall be paid retroactively preceding the date of application for those benefits shall be eighteen (18) months during the first two (2) years subsequent to the effective date of this Chapter and shall be twelve (12) months thereafter. In no event shall old age insurance benefits be paid retroactively prior to the date of application for those benefits. [P.L. 1990-75, §59.]
