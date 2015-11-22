@@ -1,0 +1,3 @@
+# §24. Admission without contribution or partnership interest.
+
+Each person to be admitted as a partner to a partnership formed under section 21 of this division may be admitted as a partner and may receive a partnership interest in the partnership without making a contribution or being obligated to make a contribution to the partnership. Each person to be admitted as a partner to a partnership formed under section 21 of this division may be admitted as a partner without acquiring an economic interest in the partnership. Nothing contained in this section shall affect a partner’s liability under section 32 of this Act. [P.L. 2005-28, §24.]
