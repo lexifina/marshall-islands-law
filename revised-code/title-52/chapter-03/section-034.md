@@ -1,0 +1,7 @@
+# §34. Admission of general partners.
+
+(1) A person may be admitted to a limited partnership as a general partner of the limited partnership and may receive a partnership interest in the limited partnership without making a contribution or being obligated to make a contribution to the limited partnership. Unless otherwise provided in a partnership agreement, a person may be admitted to a limited partnership as a general partner of the limited partnership without acquiring a partnership interest in the limited partnership. Unless otherwise provided in a partnership agreement, a person may be admitted as the sole general partner of a limited partnership without making a contribution or being obligated to make a contribution to the limited partnership or without acquiring a partnership interest in the limited partnership. Nothing contained in this subsection shall affect the first sentence of section 36(2) of this division.
+
+(2) After the filing of a limited partnership’s initial certificate of limited partnership, unless otherwise provided in the partnership agreement, additional general partners may be admitted only with the written consent of each partner.
+
+(3) Unless otherwise provided in a partnership agreement or another agreement, a general partner shall have no preemptive right to subscribe to any additional issue of partnership interests or another interest in a limited partnership. [P.L. 2005-26, §2(hh).]

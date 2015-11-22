@@ -1,0 +1,5 @@
+# §14. Execution, amendment or cancellation by judicial order.
+
+(1) If a person required by section 13 of this division to execute any certificate fails or refuses to do so, any other person who is adversely affected by the failure or refusal may petition the High Court to direct the execution of the certificate. If the Court finds that the execution of the certificate is proper and that any person so designated has failed or refused to execute the certificate, it shall order the Registrar of Corporations to record an appropriate certificate.
+
+(2) If a person required to execute a partnership agreement or amendment thereof fails or refuses to do so, any other person who is adversely affected by the failure or refusal may petition the High Court to direct the execution of the partnership agreement or amendment thereof. If the Court finds that the partnership agreement or amendment thereof should be executed and that any person so designated has failed or refused to do so, it shall enter an order granting appropriate relief. [P.L. 2005-26, §2(n).]
