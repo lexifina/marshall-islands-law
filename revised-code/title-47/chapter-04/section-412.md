@@ -1,0 +1,3 @@
+# §412. Bulk cargo-weights ascertained by third parties.
+
+Where under the customs of any trade the weight of any bulk cargo inserted in the bill of lading is a weight ascertained or accepted by a third party other than the carrier or the shipper, and the fact that the weight is so ascertained or accepted is stated in the bill of lading, then, notwithstanding anything in this Chapter, the bill of lading shall not be deemed to be prima facie evidence against the carrier on the receipt of goods of the weight so inserted in the bill of lading, and the accuracy thereof at the time of shipment shall not be deemed to have been guaranteed by the shipper. [P.L. 1990-92, §95.]
