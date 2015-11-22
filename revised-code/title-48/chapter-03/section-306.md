@@ -1,0 +1,3 @@
+# §306. Records of transactions.
+
+Every person, firm, corporation or association engaging in any transaction subject to a tax, fee or charge levied or imposed under this Chapter shall keep a full and accurate record of each such transaction engaged in by him and such record shall be available for examination by the Cabinet or its authorized representative for at least three (3) years after the date of such transaction. Any person, firm, corporation or association willfully failing to keep or make available for examination such records shall be guilty of a misdemeanor, and, in addition, shall be subject to the immediate revocation of any relevant existing license to do business in the Republic. [TTC 1966, §1147; 77 TTC 1970, §155; 77 TTC 1980, §155, modified.]
