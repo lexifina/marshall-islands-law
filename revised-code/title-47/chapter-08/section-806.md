@@ -1,0 +1,5 @@
+# §806. Penalty for misuse of licenses or certificates.
+
+Any person who shall receive or shall have in his possession any Republic license, certificate or document issued to officers or crew by the Maritime Administrator, or any certificate or document issued pursuant to Chapter 9 of this Title, to which he is not lawfully entitled, or any false license, certificate or document, with intent to use the same unlawfully; or who without lawful authority shall alter or change any genuine license, certificate or document; or who shall in any manner transfer or arrange for the transfer of any such license, certificate or document; or who shall aid or abet the perpetration of any of the foregoing acts shall, for each offense, be liable to a fine of not more than ten thousand dollars (US$10,000), or imprisonment for not more than one (1) year, or both, and forfeit the right to continued possession of or any future seafarer certification and documentation for service aboard vessels of the Republic. [P.L. 1990-92, §154; P.L. 2001-27, §806.]
+
+§§807-809. Reserved.
