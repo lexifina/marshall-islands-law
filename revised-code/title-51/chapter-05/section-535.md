@@ -1,0 +1,3 @@
+# §535. Liability for non-payment of penalties.
+
+All pecuniary penalties not specifically designated as fines and all forfeitures incurred under or imposed pursuant to this Title, and the liability to forfeiture of any article seized under the authority thereof, and all rents, charges, expenses and duties and all other sums of money payable under this Title may be sued for, determined, enforced and recovered by suit or other appropriate civil proceedings in the name of the Director as the nominal plaintiff; and all such proceedings shall be deemed to be civil proceedings; and the fact that a bond or other security has been paid shall not be pleaded or made use of in answer to or in stay of any such proceedings. [P.L. 1997-60, §104.]
