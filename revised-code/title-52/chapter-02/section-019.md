@@ -1,0 +1,3 @@
+# §19. Interpretation and enforcement of partnership agreement.
+
+Any action to interpret, apply or enforce the provisions of a partnership agreement of a partnership which is formed under the laws of the Marshall Islands or doing business in the Marshall Islands, or the duties, obligations or liabilities of such partnership to the partners of the partnership, or the duties, obligations or liabilities among partners or of partners to such partnership, or the rights or powers of, or restrictions on, such partnership or partners, including actions authorized by section 39 of this Act, may be brought in the High Court. [P.L. 2005-28, §19.]

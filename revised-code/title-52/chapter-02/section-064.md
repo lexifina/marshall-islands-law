@@ -1,0 +1,9 @@
+# §64. Approval of conversion of a domestic partnership.
+
+(1) Upon compliance with this section, a partnership may convert to a domestic corporation or any other unincorporated business, including a limited partnership, or a limited liability company of the Marshall Islands.
+
+(2) If the partnership agreement specifies the manner of authorizing a conversion of the partnership, the conversion shall be authorized as specified in the partnership agreement. If the partnership agreement does not specify the manner of authorizing a conversion of the partnership and does not prohibit a conversion of the partnership, the conversion shall be authorized in the same manner as is specified in the partnership agreement for authorizing a merger or consolidation that involves the partnership as a constituent party to the merger or consolidation. If the partnership agreement does not specify the manner of authorizing a conversion of the partnership or a merger or consolidation that involves the partnership as a constituent party and does not prohibit a conversion of the partnership, the conversion shall be authorized by the approval by all the partners.
+
+(3) Unless otherwise agreed, the conversion of a domestic partnership to another business form pursuant to this section shall not require such partnership to wind up its affairs or pay its liabilities and distribute its assets under Division VIII of this Act.
+
+(4) In connection with a conversion of a domestic partnership to another business form pursuant to this section, rights or securities of or interests in the domestic partnership which is to be converted may be exchanged for or converted into cash, property, rights or securities of or interests in the business form into which the domestic partnership is being converted or, in addition to or in lieu thereof, may be exchanged for or converted into cash, property, rights or securities of or interests in another business form. [P.L. 2005-28, §64.]
