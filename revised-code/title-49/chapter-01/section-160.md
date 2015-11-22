@@ -1,0 +1,5 @@
+# §160. Information sharing with the Division of Revenue and Taxation.
+
+(1) Upon request of the Administrator, the Chief of the Division of Revenue and Taxation shall provide wage records and/or other documents and information to the Administrator for the use of determining compliance with the provisions of this Chapter. The Administrator shall maintain the strictest security with these records and/or other documents and information and shall not release them to anyone else other than to the employees of the Administration under any circumstances.
+
+(2) Upon request of the Chief of the Division of Revenue and Taxation, the Administrator shall provide wage records and/or other documents and information to the Chief of the Division of Revenue and Taxation for the use of determining compliance with the provisions of the Income Tax Act of 1989 (49 MIRC 1). The Chief of the Division of Revenue and Taxation shall maintain the strictest security of these records and/or documents and information and shall not release them to anyone else other than to the employees of the Division of Revenue and Taxation under any circumstances. [P.L. 1990-75, §60.]
