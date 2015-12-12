@@ -1,0 +1,7 @@
+# §236. Penalties and interests; attorney, and collection fees; and court costs.
+
+(1) If the contributions and/or the penalty imposed by this Chapter are not paid on or before the date prescribed for such payment, there shall be collected in addition to such contributions and penalties, interest levied on the unpaid balance of the contributions and/or penalties at the rate of twelve per cent (12 %) per annum from the due date until the date it is paid in full. In the event that the unpaid balance of contributions, penalty or interest due under this Chapter is referred to an attorney for collection, whether or not suit is brought for the collection thereof the employer shall additionally be liable for all reasonable attorney fees, costs of collection and court costs.
+
+(2) If a person takes any money of the Health Fund by false pretenses, in addition to the money taken, such person shall pay to the Health Fund interest on the unpaid balance of the money taken at the rate of twelve per cent (12%) per cent per annum from the date of taking until the date the money is repaid in full. In the event that any amount of money due under this Section is referred to an attorney for collection, whether or not suit is brought for the collection thereof, the person owing said amount shall additionally be liable for all reasonable attorney fees, costs of collection and court costs.
+
+(3) The interest, penalties, attorney fees or cost of collections due shall be paid into the Health Fund. [P.L. 2002-57, §36.]
