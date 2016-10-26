@@ -6,7 +6,7 @@ CHAPTER 4 - CONSTITUTIONAL CONVENTION
 
 AN ACT toprovide for a Constitutional Convention, prescribing its powers, duties and functions and for matters connected therewith
 
-Commencement: October 19, 2015 Source: P.L. 2015-46
+Commencement: October 19, 2015 Source: P.L. 2015-46 Amended by: P.L 2016-06 P.L. 2016-07 P.L 2016-08 P.L 2016-09 P.L 2016-19
 
 PART I - PRELIMINARY
 
