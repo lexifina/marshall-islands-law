@@ -2,7 +2,7 @@
 
 The Constitutional Convention shall consist of 45 members of who shall be elected as follows:
 
-(1) Thirty three (33) members to be elected from the electoral districts in the same manner as provided in Article IV Section 2 of the Constitution, as follows:
+(1) Thirty three (33) members to be elected from the electoral districts in the same manner as provided in Article IV Section 402 of the Constitution, as follows:
 
 (a) Majuro shall be represented by five (5) members;
 

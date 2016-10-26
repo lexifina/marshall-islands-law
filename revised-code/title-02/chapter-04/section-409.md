@@ -6,6 +6,6 @@
 
 (b) six (6) other members appointed by the Speaker.
 
-(2) The Pre-Convention Committee shall act as the Coordinating Committee and shall ensure accommodation, Convention administrative facilities and staff are organized for the proper commencement and functioning of the Convention.
+(2) The Pre-Convention Committee shall act as the Coordinating Committee and shall ensure accommodation, Convention administrative facilities and staffs are organized for the proper commencement and functioning of the Convention.
 
 (3) The Committee may be assisted by the staff of the Nitijela as and when the Chairman deems it necessary.

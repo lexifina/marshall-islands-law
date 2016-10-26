@@ -2,7 +2,7 @@
 
 (1) Members of the Convention who are employees of the Public Service Commission shall be entitled to leave with pay.
 
-(2) All members of the Convention shall be entitled to a sitting allowance at the Rates of seventy-five dollars ($75.00) per sitting day.
+(2) All members of the Convention shall be entitled to a sitting allowance at the Rates of one hundred dollars ($100.00) per sitting day.
 
 (3) Members of the Convention who are residents of Ebeye and other Outer islands shall be entitled to the necessary travel expenses and per diem at the standard government rate for Majuro Atoll, in addition to the sitting allowance.
 
