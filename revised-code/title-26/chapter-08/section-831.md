@@ -12,7 +12,7 @@
 
 (d) money paid to Government by any person or body, whether in or outside the Marshall Islands, for the work of the Central Adoption Authority.
 
-(3) If the sum available in the Fund is not sufficient to meet the purposes stated in Section 41(4): .]
+(3) If the sum available in the Fund is not sufficient to meet the purposes stated in Section 41(4).
 
 (a) the Minister of Internal Affairs may request the Nitijela to provide finance for the implementation of this Act in addition to the annual appropriation; and
 
