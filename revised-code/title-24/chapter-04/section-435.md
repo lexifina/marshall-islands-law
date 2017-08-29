@@ -1,0 +1,3 @@
+# §435. Correction of errors.
+
+Upon recommendation of the Registrar, the Authority is authorized to correct any errors which may be discovered with respect to a certificate of registration, including but not limited to errors with respect to land surveys, legal descriptions, overlooked prior recorded interests, and characterization of objections or other matters noted on the certificate. No such correction shall operate to invalidate a right to any claim under the guarantee which accrued before the correction, but from and after recording of the corrected certificate, no new rights shall arise because of the error. [P.L. 2003-92, §35].

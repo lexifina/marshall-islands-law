@@ -1,0 +1,5 @@
+# §420. What may be recorded.
+
+(1) Any document affecting any interest in land may be recorded by any person.
+
+(2) Documents affecting an interest in land may include but are not limited to deeds, bills of sale, leases, mortgagees, assignments, grants, and other forms of conveyance; surveys, plats, plans, and maps identifying or describing parcels of land; releases or discharges of charges or liens; court orders and arbitration awards; powers of attorney showing the authority of one person to sign a document affecting land on behalf of another person; wills, death certificates, probate determinations, and other documents showing successorship upon death of a person; certificates of registration under this Chapter; tax lien claims and other claims to an interest in land; and any and all other documents or instruments necessary or useful in establishing, creating, evidencing, transferring, extending, amending, claiming, resolving, or terminating an interest in land or the chain of title thereto. [P.L. 2003-92, §20].
