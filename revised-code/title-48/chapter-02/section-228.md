@@ -68,7 +68,7 @@ Non-carbonated and 10% artificially flavored beverages
 
 (a) “Foodstuffs” means all consumables including sugar and sugar confectionery, animals products, canned foods, snacks foods, bakery items, prepared cereals, condiments such as salt, pepper, spices, cooking oil and ketchup.
 
-(b) The following products shall be exempted from import duties under this Act: milk (fresh and evaporated); soy milk; rice; flour; fresh, frozen and canned vegetables; fruit; baby food products; poultry (excluding turkey tail); and canned fish products.
+(b) The following products shall be exempted from import duties under this Act: milk(fresh and evaporated); soy milk; rice; flour; fresh, frozen and canned vegetables; fruit; babyfood products; poultry (excluding turkey tail); and canned fish products.
 
 (c) “New Motor Vehicle” means a motor vehicle which (1) has not previously been sold to any person except a distributor, wholesaler, or dealer for resale, except where the vehicle has not left the dealer’s possession after the sale to a consumer, (2) has not been previously registered or titled in the name of a consumer except where the vehicle has not left the dealer’s possession after the sale to a consumer, and (3) has not been driven more than two thousand (2000) miles; provided that where a sale, registration, entitlement, or transfer of title of a motor vehicle, or the accrual of mileage thereon, is primarily for the purpose of evading this provision, the motor vehicle shall be deemed a new motor vehicle for the purpose of this Act.
 

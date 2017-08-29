@@ -7,5 +7,3 @@
 (3) Subsection (1) and (2) shall apply to the residential, commercial and government sectors.
 
 (4) Any person who is granted exemption under Subsections (1) and (2) shall sign a prescribed form that certifies the imported RE & EE equipment complies, and declares thereby on the certificate the right of government officers to inspect the equipment. The prescribed form is set out in Schedule 2 at the end of this Chapter. [P.L. 2011-52, §6A]
-
-§207. Reserved [“Exemptions for Industries and Hotels” repealed in entirety by P.L. 2002-52,]
