@@ -1,6 +1,6 @@
 # §217. Rules of Court of the Supreme Court.
 
-(1) Subject to any Act, the Chief Justice of the Supreme Court may adopt rules for :
+(1) Subject to any Act, the Chief Justice of the Supreme Court may adopt rules for:
 
 (a) regulating the practice and procedure of that court, prescribing the fees to be paid with respect to any proceedings and generally for making provisions for the proper and effectual exercise of the jurisdiction of the court; and
 

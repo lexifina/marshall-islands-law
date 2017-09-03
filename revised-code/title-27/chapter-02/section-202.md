@@ -10,7 +10,7 @@
 
 (iii) a judge of the Traditional Rights Court; or
 
-(iv) the presiding judge or an associate judge of a Community Court, as the case requires, and includes an acting, temporary or ad hoc judge;
+(iv) the presiding judge or an associate judge of a Community Court, as the case requires, and includes an acting, temporary or ad hoc judge; and
 
 (b) “Rules of Court” means as appropriate, rules made under a provision of Division 4 of Part II of this Chapter.
 

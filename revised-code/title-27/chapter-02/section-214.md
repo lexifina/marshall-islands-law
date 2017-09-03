@@ -1,6 +1,6 @@
 # §214. Assessors.
 
-(1) Subject to Subsection (2) of this Section, a judge presiding at the trial of any case in the High Court may select one or more assessors to sit with him at the trial to advise him in regard to any customary law or traditional practice that may be involved, but not to participate in the determination of the case.
+(1) Subject to Subsection (2) of this Section, a judge presiding at the trial of any case in the High Court may select one or more assessors to sit with him at the trial to advise him or her in regard to any customary law or traditional practice that may be involved, but not to participate in the determination of the case.
 
 (2) Subsection (1) of this Section does not apply:
 
