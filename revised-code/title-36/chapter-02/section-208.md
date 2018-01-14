@@ -1,6 +1,6 @@
 # §208. Modification, suspension, or revocation.
 
-(1) A foreign investment business license granted under this Chapter shall at all times be subject to modification, suspension, or revocation by the Registrar, in accordance with the Marshall Islands Administrative Procedure Act 1979 (6 MIRC 1), if:
+(1) A foreign investment business license granted under this Chapters hall at all times be subject to modification, suspension, or revocation by the Registrar, in accordance with the Marshall Islands Administrative Procedure Act 1979 (6 MIRC 1), if:
 
 (a) the application of the grantee is found to have contained false or fraudulent information;
 
