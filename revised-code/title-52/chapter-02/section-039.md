@@ -28,4 +28,4 @@
 
 (6) In a derivative action, the complaint shall set forth with particularity the effort, if any, of the plaintiff to secure initiation of the action by the partnership or the reason for not making the effort.
 
-(7) If a derivative action is successful, in whole or in part, as a result of a judgment, compromise or settlement of any such action, the court may award the plaintiff reasonable expenses, including reasonable attorney’s fees, from any recovery in any such action or from a partnership. [P.L. 2005-28, §39.]
+(7) If a derivative action is successful, in whole or in part, as a result of a judgment, compromise or settlement of any such action, the court may award the plaintiff reasonable expenses, including reasonable attorney’s fees, from any recovery in any such action or from a partnership.[P.L. 2005-28, §39.]

@@ -8,4 +8,4 @@
 
 (c) is not deemed to have had knowledge under section 29(3) of this Act or notice under section 53(3) of this division.
 
-(2) A dissociated partner is liable to the partnership for any damage caused to the partnership arising from an obligation incurred by the dissociated partner after dissociation for which the partnership is liable under subsection (1) of this section. [P.L. 2005-28, §51.]
+(2) A dissociated partner is liable to the partnership for any damage caused to the partnership arising from an obligation incurred by the dissociated partner after dissociation for which the partnership is liable under subsection (1) of this section.[P.L. 2005-28, §51.]

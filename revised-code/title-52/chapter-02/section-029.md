@@ -24,4 +24,4 @@
 
 (3) A person not a partner is deemed to know of a limitation on the authority of a partner to transfer real property held in the name of the partnership if a certified copy of the certificate containing the limitation on authority is of record in the office for recording transfers of that real property.
 
-(4) Except as otherwise provided in subsections (2) and (3) of this section and sections 53 and 59 of this Act, a person not a partner is not deemed to know of a limitation on the authority of a partner merely because the limitation is contained in a certificate. [P.L. 2005-28, §29.]
+(4) Except as otherwise provided in subsections (2) and (3) of this section and sections 53 and 59 of this Act, a person not a partner is not deemed to know of a limitation on the authority of a partner merely because the limitation is contained in a certificate.[P.L. 2005-28, §29.]

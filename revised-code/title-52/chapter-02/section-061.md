@@ -12,6 +12,6 @@
 
 (6) The estate of a deceased partner is liable for the partner’s obligation to contribute to the partnership.
 
-(7) An assignee for the benefit of creditors of a partnership or a partner, or a person appointed by a court to represent creditors of a partnership or a partner, may enforce a partner’s obligation to contribute to the partnership. [P.L. 2005-28, §61.]
+(7) An assignee for the benefit of creditors of a partnership or a partner, or a person appointed by a court to represent creditors of a partnership or a partner, may enforce a partner’s obligation to contribute to the partnership.[P.L. 2005-28, §61.]
 
 TRANSFER

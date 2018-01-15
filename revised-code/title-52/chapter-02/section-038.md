@@ -18,4 +18,4 @@
 
 (6) A partner may lend money to, borrow money from, act as a surety, guarantor or endorser for, guarantee or assume one (1) or more specific obligations of, provide collateral for and transact other business with, the partnership and, subject to other applicable law, has the same rights and obligations with respect thereto as a person who is not a partner.
 
-(7) This section applies to a person winding up the partnership business or affairs as the personal or legal representative of the last surviving partner as if the person were a partner. [P.L. 2005-28, §38.]
+(7) This section applies to a person winding up the partnership business or affairs as the personal or legal representative of the last surviving partner as if the person were a partner.[P.L. 2005-28, §38.]

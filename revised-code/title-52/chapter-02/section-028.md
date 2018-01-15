@@ -16,4 +16,4 @@
 
 (3) A partnership may not recover partnership property from a subsequent transferee if the partnership would not have been entitled to recover the property, under subsection (2) of this section, from any earlier transferee of the property.
 
-(4) If a person holds all of the partners’ interests in the partnership, all of the partnership property vests in that person. The person may execute a document in the name of the partnership to evidence vesting of the property in that person and may file or record the document. [P.L. 2005-28, §28.]
+(4) If a person holds all of the partners’ interests in the partnership, all of the partnership property vests in that person. The person may execute a document in the name of the partnership to evidence vesting of the property in that person and may file or record the document.[P.L. 2005-28, §28.]

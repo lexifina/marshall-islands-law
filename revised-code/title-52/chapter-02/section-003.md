@@ -20,4 +20,4 @@
 
 (4) It is the policy of this Act to give maximum effect to the principle of freedom of contract and to the enforceability of partnership agreements.
 
-(5) A partner or another person shall not be liable to the partnership or the other partners or another person that is a party to or otherwise bound by a partnership agreement for the partner’s or other person’s good faith reliance on the provisions of the partnership agreement. [P.L. 2005-28, §3.]
+(5) A partner or another person shall not be liable to the partnership or the other partners or another person that is a party to or otherwise bound by a partnership agreement for the partner’s or other person’s good faith reliance on the provisions of the partnership agreement.[P.L. 2005-28, §3.]

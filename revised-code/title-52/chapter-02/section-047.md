@@ -54,4 +54,4 @@ A partner is dissociated from a partnership upon the occurrence of any of the fo
 
 (11) a partnership, a limited liability company, a trust or a limited partnership that is a partner has been dissolved and its business is being wound up; or
 
-(12) termination of a partner who is not an individual, partnership, corporation, trust, limited partnership, limited liability company or estate. [P.L. 2005-28, §47.]
+(12) termination of a partner who is not an individual, partnership, corporation, trust, limited partnership, limited liability company or estate.[P.L. 2005-28, §47.]

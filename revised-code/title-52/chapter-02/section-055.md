@@ -6,7 +6,7 @@ A partnership is dissolved, and its business must be wound up, only upon the occ
 
 (2) in a partnership for a definite term or particular undertaking:
 
-(a) within ninety (90) days after a partner’s dissociation by death or otherwise under sections 47(6)-(12) of this act or wrongful dissociation under section 48(2) of this Act, at least half of the remaining partners express the will to wind up the partnership business, for which purpose a partner’s rightful dissociation pursuant to section 48(2)(b)(i) of this Act constitutes the expression of that partner’s will to wind up the partnership business;
+(a) within ninety (90) days after a partner’s dissociation by death or otherwise under sections 47(6)-(12)of this act or wrongful dissociation under section 48(2) of this Act, at least half of the remaining partners express the will to wind up the partnership business, for which purpose a partner’s rightful dissociation pursuant to section 48(2)(b)(i) of this Act constitutes the expression of that partner’s will to wind up the partnership business;
 
 (b) the express will of all of the partners to wind up the partnership business or affairs; or
 
@@ -22,4 +22,4 @@ A partnership is dissolved, and its business must be wound up, only upon the occ
 
 (a) after the expiration of the term or completion of the undertaking, if the partnership was for a definite term or particular undertaking at the time of the transfer or entry of the charging order that gave rise to the transfer; or
 
-(b) at any time, if the partnership was a partnership at will at the time of the transfer or entry of the charging order that gave rise to the transfer. [P.L. 2005-28, §55.]
+(b) at any time, if the partnership was a partnership at will at the time of the transfer or entry of the charging order that gave rise to the transfer.[P.L. 2005-28, §55.]

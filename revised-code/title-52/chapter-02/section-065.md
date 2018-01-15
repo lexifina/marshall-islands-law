@@ -6,15 +6,15 @@
 
 (a) a certificate of partnership domestication that has been executed in accordance with section 5 of this Act; and
 
-(b) a certificate of partnership existence that complies with section 29 of this Act and has been executed in accordance with section 5 of this Act.
+(b) a certificateof partnership existence that complies with section 29 of this Act and has been executed in accordance with section 5 of this Act.
 
 (3) The certificate of partnership domestication shall state:
 
 (a) the date on which and jurisdiction where the non-Marshall Islands entity was first formed, incorporated, created or otherwise came into being;
 
-(b) the name of the non-Marshall Islands entity immediately prior to the filing of the certificate of partnership domestication;
+(b) the name of the non-Marshall Islands entity immediately prior to the filingof the certificate of partnership domestication;
 
-(c) the name of the partnership as set forth in the certificate of partnership existence filed in accordance with subsection (2) of this section;
+(c) the name of the partnership as set forth in the certificate of partnershipexistence filed in accordance with subsection (2) of this section;
 
 (d) the future effective date (which shall be a date certain) of the domestication as a partnership if it is not to be effective upon the filing of the certificate of partnership domestication and the certificate of partnership existence;
 
@@ -42,4 +42,4 @@
 
 (10) In connection with a domestication hereunder, rights or securities of, or interests in, the non-Marshall Islands entity that is to be domesticated as a domestic partnership may be exchanged for or converted into cash, property, rights or securities of, or interests in, such domestic partnership or, in addition to or in lieu thereof, may be exchanged for or converted into cash, property, rights or securities of, or interests in, another domestic partnership or other entity.
 
-(11) In connection with the domestication of a non-Marshall Islands entity as a partnership in the Marshall Islands, a person is admitted as a partner of the domestic partnership at the time provided in and upon compliance with the partnership agreement. For the purpose of section 32(2) of this Act, a person who, at the effective date of the domestication of any non-Marshall Islands entity as a domestic partnership, is a partner of the partnership, shall be deemed admitted as a partner of the partnership at the effective date of such domestication. [P.L. 2005-28, §65.]
+(11) In connection with the domestication of a non-Marshall Islands entity as a partnership in the Marshall Islands, a person is admitted as a partner of the domestic partnership at the time provided in and upon compliance with the partnership agreement.For the purpose of section 32(2) of this Act, a person who, at the effective date of the domestication of any non-Marshall Islands entity as a domestic partnership, is a partner of the partnership, shall be deemed admitted as a partner of the partnership at the effective date of such domestication.[P.L. 2005-28, §65.]

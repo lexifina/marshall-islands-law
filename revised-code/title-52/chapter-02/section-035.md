@@ -28,4 +28,4 @@
 
 (12) A partner has the power and authority to delegate to one (1) or more other persons the partner’s rights and powers to manage and control the business and affairs of the partnership, including to delegate to agents, officers and employees of the partner or the partnership, and to delegate by a management agreement or other agreement with, or otherwise to, other persons. Such delegation by a partner shall not cause the partner to cease to be a partner of the partnership or cause the person to whom any such rights and powers have been delegated to be a partner of the partnership.
 
-(13) Unless otherwise provided in a partnership agreement or another agreement, a partner shall have no preemptive right to subscribe to any additional issue of partnership interests or another interest in a partnership. [P.L. 2005-28, §35.]
+(13) Unless otherwise provided in a partnership agreement or another agreement, a partner shall have no preemptive right to subscribe to any additional issue of partnership interests or another interest in a partnership.[P.L. 2005-28, §35.]
