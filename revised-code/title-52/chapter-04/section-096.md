@@ -20,4 +20,4 @@
 
 (c) if the surviving corporation does not own all the shares of each subsidiary corporation to be merged, either the date of the giving to holders of shares of each such subsidiary corporation not owned by the surviving corporation of a copy of the plan of merger or an outline of the material features thereof, or a statement that the giving of such copy or outline has been waived, if such is the case.
 
-The articles of merger shall be filed with a Registrar or Deputy Registrar of Corporations in accordance with the provisions of section 5 of this Act. [P.L. 1990-91, §10.3.]
+The articles of merger shall be filed with a Registrar or Deputy Registrar of Corporations in accordance with the provisions of section 5 of this Act.[P.L. 1990-91, §10.3.]

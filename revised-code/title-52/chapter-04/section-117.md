@@ -6,4 +6,4 @@ In addition to Divisions 1 and 3 of this Act, and the other sections of this div
 
 (b) Section 98 of this Act; and
 
-(c) Section 101 of this Act. [P.L. 1990-91, §12.11.]
+(c) Section 101 of this Act.[P.L. 1990-91, §12.11.]

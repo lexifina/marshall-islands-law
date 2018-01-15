@@ -9,3 +9,5 @@ If, however, the consideration for the issue of shares without par value was fix
 (3) Notice to shareholders. When a reduction of stated capital has been effected under this section, the amount of such reduction shall be disclosed in the next financial statement covering the period in which such reduction is made that is furnished by the Corporation to all its shareholders, or, if practicable, in the first notice of dividend or share distribution that is furnished to the holders of each class or series of its shares between the date of such reduction and the next such financial statement, and in any event to all its shareholders within six
 
 (6) months of the date of such reduction. [P.L. 1990-1, §5.13.]
+
+DIVISION6 - DIRECTORS AND MANAGEMENT

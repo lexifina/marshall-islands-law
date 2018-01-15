@@ -6,4 +6,4 @@
 
 (a) if the board is authorized by the bylaws to change the number of directors, whether by amending the bylaws or by taking action under the specific provisions of a bylaw, such amendment or action shall require the vote of a majority of the entire board;
 
-(b) no decrease shall shorten the term of any incumbent director. [P.L. 1990-91, §6.3.)
+(b) no decrease shall shorten the term of any incumbent director.[P.L. 1990-91, §6.3.)

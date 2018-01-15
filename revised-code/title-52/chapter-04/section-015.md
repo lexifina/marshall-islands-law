@@ -18,7 +18,7 @@ Every corporation, subject to any limitations provided in this Act or any other 
 
 (h) lend money, invest and reinvest its funds, and have offices and exercise the powers granted by this division in any jurisdiction within or without the Republic;
 
-(i) elect or appoint officers, employees and other agents of the corporation, define their duties, fix their compensation, and the compensation of directors, and to indemnify corporate personnel;
+(i) elect or appoint officers, employees and other agents of the corporation, define their duties, fix their compensation,and the compensation of directors, and to indemnify corporate personnel;
 
 (j) adopt, amend or repeal bylaws relating to the business of the corporation, the conduct of its affairs, its rights or powers or the rights or powers of its shareholders, directors or officers;
 
@@ -30,6 +30,6 @@ Every corporation, subject to any limitations provided in this Act or any other 
 
 (n) be a promoter, incorporator, partner, member, associate, or manager of any partnership, corporation, joint venture, trust or other enterprise;
 
-(o) domicile, redomicile, domesticate, file or register itself, or move or transfer its place or situs of initial or subsequent registration, domicile, siege social or sitz or any other equivalent thereto from or to any place and to continue as a corporation of any place; and
+(o) domicile, redomicile, domesticate, file or register itself, or move or transfer its place or sit us of initial or subsequent registration, domicile, siege social or sitz or any other equivalent thereto from or to any place and to continue as a corporation of any place; and
 
-(p) have and exercise all powers necessary or convenient to effect any or all of the purposes for which the corporation is formed. [P.L. 1990-91, §2.2.]
+(p) have and exercise all powers necessary or convenient to effect any or all of the purposes for which the corporation is formed.[P.L. 1990-91, §2.2.]

@@ -12,4 +12,4 @@
 
 (d) In the case of a merger, the articles of incorporation of the surviving corporation shall be automatically amended to the extent, if any, that changes in its articles of incorporation are set forth in the plan of merger; and, in the case of a consolidation, the statements set forth in the articles of consolidation and which are required and permitted to be set forth in articles of incorporation of a corporation formed under this Act, shall be its articles of incorporation;
 
-(e) Unless otherwise provided in the articles of merger or consolidation, a constituent corporation which is not the surviving corporation or the consolidated corporation, ceases to exist and is dissolved. [P.L. 1990-91, §10.4.]
+(e) Unless otherwise provided in the articles of merger or consolidation, a constituent corporation which is not the surviving corporation or the consolidated corporation, ceases to exist and is dissolved.[P.L. 1990-91, §10.4.]

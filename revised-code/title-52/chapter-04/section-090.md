@@ -14,4 +14,4 @@ The articles of amendment shall be executed and acknowledged in accordance with 
 
 (f) the manner in which the amendment of the articles of incorporation was authorized.
 
-The articles of amendment shall be filed with a Registrar or Deputy Registrar of Corporations in accordance with the provisions of section 5 of this Act. [P.L. 1990-91, §9.5.]
+The articles of amendment shall be filed with a Registrar or Deputy Registrar of Corporations in accordance with the provisions of section 5 of this Act.[P.L. 1990-91, §9.5.]

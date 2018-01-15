@@ -12,4 +12,4 @@
 
 (4) Authorized by shareholders. No dividend payable in shares of any class shall be paid unless the share dividend is specifically authorized by the vote of two-thirds of the shares of each class that might be adversely affected by such a share dividend.
 
-(5) Split-ups. A split-up or division of the issued shares of any class into a greater number of shares of the same class without increasing the stated capital of the corporation shall not be construed to be a share dividend within the meaning of this section. [P.L. 1990-91, §5.10.]
+(5) Split-ups. A split-up or division of the issued shares of any class into a greater number of shares of the same class without increasing the stated capital of the corporation shall not be construed to be a share dividend within the meaning of this section.[P.L. 1990-91, §5.10.]

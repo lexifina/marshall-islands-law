@@ -8,4 +8,4 @@ As used in this Division 14 only, the term:
 
 (c) “foreign domicile” means the jurisdiction or state or province under whose laws the corporation was incorporated or constituted and which governed the internal affairs of such corporation immediately prior to its redomiciliation in the Republic;
 
-(d) “foreign corporation” means any corporation the internal affairs of which are governed by the laws of any jurisdiction or state or province other than the Republic. [P.L. 1990-91, §14.1.][Paragraph (a) amended by P.L. 2005-27, §2(h).]
+(d) “foreign corporation” means any corporation the internal affairs of which are governed by the laws of any jurisdiction or state or province other than the Republic.[P.L. 1990-91, §14.1.][Paragraph (a) amended by P.L. 2005-27, §2(h).]

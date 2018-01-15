@@ -28,4 +28,4 @@
 
 (a) Any signature of a Registrar or Deputy Registrar of Corporations on any instrument or certificate filed or issued under this Act or the authority granted by this Act may be a facsimile.
 
-(b) Any signature on any instrument authorized to be filed with a Registrar or Deputy Registrar of Corporations under this Act may be a facsimile. [P.L. 1990-91, §1.5, amended by P.L. 1998-73, §5; amended by P.L. 2000-18, §5.]
+(b) Any signature on any instrument authorized to be filed with a Registrar or Deputy Registrar of Corporations under this Act may be a facsimile.[P.L. 1990-91, §1.5, amended by P.L. 1998-73, §5; amended by P.L. 2000-18, §5.]

@@ -8,4 +8,4 @@
 
 (a) in the case of a corporation having cumulative voting, no director may be removed when the votes cast against his removal would be sufficient to elect him if voted cumulatively at an election at which the same total number of votes were cast and the entire board, or the entire class of directors of which he is a member, were then being elected; and
 
-(b) when by the provisions of the articles of incorporation the holders of the shares of any class or series, or holders of bonds, voting as a class are entitled to elect one or more directors, any director so elected may be removed only by the applicable vote of the holders of the shares of that class or series, or the holders of such bonds, voting as a class. [P.L. 1990-91, §6.7.]
+(b) when by the provisions of the articles of incorporation the holders of the shares of any class or series, or holders of bonds, voting as a class are entitled to elect one or more directors, any director so elected may be removed only by the applicable vote of the holders of the shares of that class or series, or the holders of such bonds, voting as a class.[P.L. 1990-91, §6.7.]

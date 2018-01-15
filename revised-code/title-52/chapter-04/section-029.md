@@ -6,4 +6,4 @@ The articles of incorporation may confer upon the holders of any bonds, debentur
 
 (b) the right of inspection of hooks of account. minutes, and other corporate records;
 
-(c) any other rights to information concerning the financial condition of the corporation which its shareholders have or may have. [P.L. 1990-91, §4.5.]
+(c) any other rights to information concerning the financial condition of the corporation which its shareholders have or may have.[P.L. 1990-91, §4.5.]

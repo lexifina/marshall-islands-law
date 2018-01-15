@@ -12,4 +12,4 @@
 
 (e) the amendment or repeal of any resolution of the board which by its terms shall not be so amendable or repealable.
 
-(2) Tenure; effect of committee on duty of directors. Each such committee shall serve at the pleasure of the board. The designation of any such committee and the delegation thereto of authority shall not alone relieve any director of his duty to the corporation under section 61 of this Act. [P.L. 1990-91, §6.10.]
+(2) Tenure; effect of committee on duty of directors. Each such committee shall serve at the pleasure of the board. The designation of any such committee and the delegation thereto of authority shall not alone relieve any director of his duty to the corporation under section 61 of this Act.[P.L. 1990-91, §6.10.]

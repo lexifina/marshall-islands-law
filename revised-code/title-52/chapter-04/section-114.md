@@ -14,4 +14,4 @@
 
 (e) where the defendant is a foreign entity doing business in the Republic, subject to the provisions of subsection (3) of this section.
 
-(3) Dismissal for inconvenience to parties. Any action upon a cause of action not arising out of business transacted or activities performed within the Republic brought against a foreign entity by a non-resident of the Republic or a foreign entity may in the discretion of the High Court of the Republic be dismissed if it appears that the convenience of the Republic would be better served by an action brought in some other jurisdiction. [P.L. 1990-91, §12.8.]
+(3) Dismissal for inconvenience to parties. Any action upon a cause of action not arising out of business transacted or activities performed within the Republic brought against a foreign entity by a non-resident of the Republic or a foreign entity may in the discretion of the High Court of the Republic be dismissed if it appears that the convenience of the Republic would be better served by an action brought in some other jurisdiction.[P.L. 1990-91, §12.8.]

@@ -10,4 +10,4 @@
 
 (3) Additional restrictions on transactions with directors. The articles of incorporation may contain additional restrictions on contracts or transactions between a corporation and its directors and may provide that contracts or transactions in violation of such restrictions shall be void or voidable by the corporation.
 
-(4) Compensation of board. Unless otherwise provided in the articles of incorporation or the bylaws, the board shall have authority to fix the compensation of directors for services in any capacity. [P.L. 1990-91, §6.11.]
+(4) Compensation of board. Unless otherwise provided in the articles of incorporation or the bylaws, the board shall have authority to fix the compensation of directors for services in any capacity.[P.L. 1990-91, §6.11.]

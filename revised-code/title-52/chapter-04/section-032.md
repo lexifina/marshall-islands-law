@@ -12,4 +12,4 @@
 
 (d) if the subscriptions have been transferred, by the transferees of subscription rights.
 
-(3) Written consent. Any action permitted to be taken at the organization meeting(s) may be taken without a meeting if all the directors, incorporators, subscribers or transferees, as the case may be, having the right to attend the meeting consent to and sign (an) instrument(s) setting forth the actions taken. [P.L. 1990-91, §4.8.]
+(3) Written consent. Any action permitted to be taken at the organization meeting(s) may be taken without a meeting if all the directors, incorporators, subscribers or transferees, as the case may be, having the right to attend the meeting consent to and sign (an) instrument(s) setting forth the actions taken.[P.L. 1990-91, §4.8.]
