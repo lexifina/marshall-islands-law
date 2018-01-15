@@ -6,4 +6,4 @@
 
 (3) For the purposes of sections 51(1)(c) and 52(2)(c) of this division, a person not a partner is deemed to have notice of the dissociation sixty
 
-(60) days after the certificate of dissociation is filed. [P.L. 2005-28, §53.]
+(60) days after the certificate of dissociation is filed.[P.L. 2005-28, §53.]

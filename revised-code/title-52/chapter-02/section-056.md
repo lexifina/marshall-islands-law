@@ -6,4 +6,4 @@
 
 (a) the partnership resumes carrying on its business or affairs as if dissolution had never occurred, and any liability incurred by the partnership or a partner after the dissolution and before the waiver is determined as if dissolution had never occurred; and
 
-(b) the rights of a third party accruing under section 58(1) of this division or arising out of conduct in reliance on the dissolution before the third party knew or received a notification of the waiver may not be adversely affected. [P.L. 2005-28, §56.]
+(b) the rights of a third party accruing under section 58(1) of this division or arising out of conduct in reliance on the dissolution before the third party knew or received a notification of the waiver may not be adversely affected.[P.L. 2005-28, §56.]

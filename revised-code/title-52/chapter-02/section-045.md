@@ -12,7 +12,7 @@
 
 (a) to receive, in accordance with the transfer, distributions to which the transferor would otherwise be entitled;
 
-(b) to receive upon the dissolution and winding up of the partnership business or affairs, in accordance with the transfer, the net amount otherwise distributable to the transferor; and
+(b) to receive upon the dissolution and winding up of the partnership businessor affairs, in accordance with the transfer, the net amount otherwisedistributable to the transferor; and
 
 (c) to seek under section 55(6) of this Act a judicial determination that it is equitable to wind up the partnership business or affairs.
 
@@ -30,4 +30,4 @@
 
 (9) Except to the extent assumed by agreement, until a transferee of a partnership interest becomes a partner, the transferee shall have no liability as a partner solely as a result of the transfer.
 
-(10) A partnership may acquire, by purchase, redemption or otherwise, any partnership interest or other interest of a partner in the partnership. Any such interest so acquired by the partnership shall be deemed canceled. [P.L. 2005-28, §45.]
+(10) A partnership may acquire, by purchase, redemption or otherwise, any partnership interest or other interest of a partner in the partnership. Any such interest so acquired by the partnership shall be deemed canceled.[P.L. 2005-28, §45.]

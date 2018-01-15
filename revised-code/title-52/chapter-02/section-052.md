@@ -12,4 +12,4 @@
 
 (3) By agreement with the partnership creditor and the partners continuing the business, a dissociated partner may be released from liability for a partnership obligation.
 
-(4) A dissociated partner is released from liability for a partnership obligation if a partnership creditor, with notice of the partner’s dissociation but without the partner’s consent, agrees to a material alteration in the nature or time of payment of a partnership obligation. [P.L. 2005-28, §52.]
+(4) A dissociated partner is released from liability for a partnership obligation if a partnership creditor, with notice of the partner’s dissociation but without the partner’s consent, agrees to a material alteration in the nature or time of payment of a partnership obligation.[P.L. 2005-28, §52.]

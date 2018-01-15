@@ -20,4 +20,4 @@
 
 (b) liability is imposed on the partner by law or contract independent of the existence of the partnership.
 
-(5) This section applies to any obligation of the partnership resulting from a representation by a partner or purported partner under section 34 of this division. [P.L. 2005-28, §33.]
+(5) This section applies to any obligation of the partnership resulting from a representation by a partner or purported partner under section 34 of this division.[P.L. 2005-28, §33.]

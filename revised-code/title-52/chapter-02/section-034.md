@@ -8,6 +8,6 @@
 
 (4) A person does not continue to be liable as a partner merely because of a failure to file a certificate of dissociation or to amend a certificate of partnership existence to indicate the partner’s dissociation from the partnership.
 
-(5) Except as otherwise provided in subsections (1) and (2) of this section, persons who are not partners as to each other are not liable as partners to other persons. [P.L. 2005-28, §34.]
+(5) Except as otherwise provided in subsections (1) and (2) of this section, persons who are not partners as to each other are not liable as partners to other persons.[P.L. 2005-28, §34.]
 
 AND TO PARTNERSHIP

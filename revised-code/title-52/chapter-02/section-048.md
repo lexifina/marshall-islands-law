@@ -16,4 +16,4 @@
 
 (iv) in the case of a partner who is not an individual, trust (other than a statutory trust), or estate, the partner is expelled or otherwise dissociated because it willfully dissolved or terminated.
 
-(3) A partner who wrongfully dissociates is liable to the partnership and to the other partners for damages caused by the dissociation. Such liability is in addition to any other obligation of the partner to the partnership or to the other partners. [P.L. 2005-28, §48.]
+(3) A partner who wrongfully dissociates is liable to the partnership and to the other partners for damages caused by the dissociation. Such liability is in addition to any other obligation of the partner to the partnership or to the other partners.[P.L. 2005-28, §48.]

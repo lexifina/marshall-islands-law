@@ -14,7 +14,7 @@ As used in this Act, unless the context otherwise requires, the term:
 
 (6) “liquidating trustee” means a person, other than a partner, carrying out the winding up of a partnership;
 
-(7) “non-resident partnership” means a domestic partnership not doing business in the Republic of the Marshall Islands. “Not doing business in the Marshall Islands” will have the same meaning as found in the Marshall Islands Business Corporations Act (BCA), 52 MIRC Part I;
+(7) “non-resident partnership” means a domestic partnership not doing business in the Republic of the Marshall Islands.“Not doing business in the Marshall Islands” will have the same meaning as found in the Marshall Islands Business Corporations Act (BCA), 52 MIRC Part I;
 
 (8) “partner” means a person who has been admitted to a partnership as a partner of the partnership;
 
@@ -32,8 +32,8 @@ As used in this Act, unless the context otherwise requires, the term:
 
 (15) “property” means all property, real, personal or mixed, tangible or intangible, or any interest therein;
 
-(16) “Registrar of Corporations” means the Registrar of domestic partnerships. The Registrar for resident partnerships is the Registrar of Corporations responsible for resident domestic and authorized foreign corporations. The Registrar for non-resident partnerships is The Trust Company of the Marshall Islands, Inc;
+(16) “Registrar of Corporations” means the Registrar of domestic partnerships. The Registrar for resident partnerships is the Registrar of Corporations responsible for resident domestic and authorized foreign corporations.The Registrar for non-resident partnerships is The Trust Company of the Marshall Islands, Inc;
 
-(17) “resident domestic partnership” means a domestic partnership doing business in the Republic of the Marshall Islands;
+(17) “resident domestic partnership”means a domestic partnership doing business in the Republic of the Marshall Islands;
 
-(18) “transfer” includes an assignment, conveyance, lease, mortgage, deed, and encumbrance. [P.L. 2005-28, §1.]
+(18) “transfer” includes an assignment, conveyance, lease, mortgage, deed, and encumbrance.[P.L. 2005-28, §1.]

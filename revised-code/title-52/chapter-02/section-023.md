@@ -14,4 +14,4 @@
 
 (3) Property is presumed to be partnership property if purchased with partnership assets, even if not acquired in the name of the partnership or of one (1) or more persons with an indication in the instrument transferring title to the property of the person’s capacity as a partner or of the existence of a partnership.
 
-(4) Property acquired in the name of one (1) or more persons, without an indication in the instrument transferring title to the property of the person’s capacity as a partner or of the existence of a partnership and without use of partnership assets, is presumed to be separate property, even if used for partnership purposes. [P.L. 2005-28, §23.]
+(4) Property acquired in the name of one (1) or more persons, without an indication in the instrument transferring title to the property of the person’s capacity as a partner or of the existence of a partnership and without use of partnership assets, is presumed to be separate property, even if used for partnership purposes.[P.L. 2005-28, §23.]
