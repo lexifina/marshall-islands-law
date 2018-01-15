@@ -28,4 +28,4 @@ The functions of the Council are:
 
 (m) to submit an annual Report to the Nitijela in accordance with Section 608.
 
-(n) to perform such other functions provided in this Chapter and any regulations promulgated under this Chapter as are necessary for carrying out the purposes of this Chapter. [amended by P.L 2015-47]
+(n) to perform such other functions provided in this Chapter and any regulations promulgated under this Chapter as are necessary for carrying out the purposes of this Chapter.
