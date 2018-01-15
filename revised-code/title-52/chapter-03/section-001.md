@@ -40,6 +40,6 @@ As used in this Act unless the context otherwise requires, the term:
 
 (15) “personal representative” means, as to a natural person, the executor, administrator, guardian, conservator or other legal representative thereof and, as to a person other than a natural person, the legal representative or successor thereof;
 
-(16) “Registrar of Corporations” means the Registrar of domestic limited partnerships. The Registrar for resident limited partnerships is the Registrar of Corporations responsible for resident domestic and authorized foreign corporations. The Registrar for non–resident limited partnerships is The Trust Company of the Marshall Islands, Inc.;
+(16) “Registrar of Corporations” means the Registrar of domestic limited partnerships. The Registrar for resident limited partnerships is the Registrar of Corporations responsible for resident domestic and authorized foreign corporations.The Registrar for non–resident limited partnerships is The Trust Company of the Marshall Islands, Inc.;
 
-(17) “resident domestic limited partnership” means a domestic limited partnership doing business in the Marshall Islands. [P.L. 2005-26, §2(a).]
+(17) “resident domestic limited partnership” means a domestic limited partnership doing business in the Marshall Islands.[P.L. 2005-26, §2(a).]

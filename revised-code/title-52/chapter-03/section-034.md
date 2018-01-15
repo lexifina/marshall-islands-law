@@ -4,4 +4,4 @@
 
 (2) After the filing of a limited partnership’s initial certificate of limited partnership, unless otherwise provided in the partnership agreement, additional general partners may be admitted only with the written consent of each partner.
 
-(3) Unless otherwise provided in a partnership agreement or another agreement, a general partner shall have no preemptive right to subscribe to any additional issue of partnership interests or another interest in a limited partnership. [P.L. 2005-26, §2(hh).]
+(3) Unless otherwise provided in a partnership agreement or another agreement, a general partner shall have no preemptive right to subscribe to any additional issue of partnership interests or another interest in a limited partnership.[P.L. 2005-26, §2(hh).]

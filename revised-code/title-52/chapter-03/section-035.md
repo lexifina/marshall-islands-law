@@ -42,4 +42,4 @@
 
 (l) in the case of a general partner who is not an individual, partnership, limited liability company, corporation, trust or estate, the termination of the general partner.
 
-(2) A general partner who suffers an event that with the passage of the specified period becomes an event of withdrawal under subsections (1)(d) or (e) of this section shall notify each other general partner, or in the event that there is no other general partner, each limited partner, of the occurrence of the event within thirty (30) days after the date of occurrence of the event of withdrawal. [P.L. 2005-26, §2(ii).]
+(2) A general partner who suffers an event that with the passage of the specified period becomes an event of withdrawal under subsections (1)(d) or (e) of this section shall notify each other general partner, or in the event that there is no other general partner, each limited partner, of the occurrence of the event within thirty (30) days after the date of occurrence of the event of withdrawal.[P.L. 2005-26, §2(ii).]

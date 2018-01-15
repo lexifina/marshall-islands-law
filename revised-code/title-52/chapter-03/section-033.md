@@ -6,4 +6,4 @@ A partnership agreement may provide that:
 
 (2) at the time or upon the happening of events specified in the partnership agreement, a limited partner shall be subject to specified penalties or specified consequences.
 
-Such specified penalties or specified consequences may include and take the form of any penalty or consequence set forth in section 41 of this Act. [P.L. 2005-26, §2(gg).]
+Such specified penalties or specified consequences may include and take the form of any penalty or consequence set forth in section 41 of this Act.[P.L. 2005-26, §2(gg).]

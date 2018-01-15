@@ -50,10 +50,10 @@
 
 (j) Any right or power granted or permitted to limited partners under this chapter and not specifically enumerated in this subsection.
 
-(3) The enumeration in subsection (2) of this section does not mean that the possession or exercise of any other powers or having or acting in other capacities by a limited partner constitutes participation by him or her in the control of the business of the limited partnership.
+(3) The enumeration in subsection (2) of this section does not mean that the possession or exercise of any other powersor having or acting in other capacities by a limited partner constitutes participation by him or her in the control of the business of the limited partnership.
 
 (4) A limited partner does not participate in the control of the business within the meaning of subsection (1) of this section by virtue of the fact that all or any part of the name of such limited partner is included in the name of the limited partnership.
 
-(5) This section does not create rights or powers of limited partners. Such rights and powers may be created only by a certificate of limited partnership, a partnership agreement or any other agreement or in writing, or other sections of this chapter.
+(5) This section does not create rights or powers of limited partners.Such rights and powers may be created only by a certificate of limited partnership, a partnership agreement or any other agreement or in writing, or other sections of this chapter.
 
-(6) A limited partner does not participate in the control of the business within the meaning of subsection (1) of this section regardless of the nature, extent, scope, number or frequency of the limited partner’s possessing or, regardless of whether or not the limited partner has the rights or powers, exercising or attempting to exercise one (1) or more of the rights or powers or having or, regardless of whether or not the limited partner has the rights or powers, acting or attempting to act in 1 or more of the capacities which are permitted under this section. [P.L. 2005-26, §2(dd).]
+(6) A limited partner does not participate in the control of the business within the meaning ofsubsection (1) of this section regardless of the nature, extent, scope, number or frequency of the limited partner’s possessing or, regardless of whether or not the limited partner has the rights or powers, exercising or attempting to exercise one (1) or more of the rights or powers or having or, regardless of whether or not the limited partner has the rights or powers, acting or attempting to act in 1 or more of the capacities which are permitted under this section.[P.L. 2005-26, §2(dd).]

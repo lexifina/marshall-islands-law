@@ -18,4 +18,4 @@
 
 (4) A person may be admitted to a limited partnership as a limited partner of the limited partnership and may receive a partnership interest in the limited partnership without making a contribution or being obligated to make a contribution to the limited partnership. Unless otherwise provided in a partnership agreement, a person may be admitted to a limited partnership as a limited partner of the limited partnership without acquiring a partnership interest in the limited partnership. Unless otherwise provided in a partnership agreement, a person may be admitted as the sole limited partner of a limited partnership.
 
-(5) Unless otherwise provided in a partnership agreement or another agreement, a limited partner shall have no preemptive right to subscribe to any additional issue of partnership interests or another interest in a limited partnership. [P.L. 2005-26, §2(bb).]
+(5) Unless otherwise provided in a partnership agreement or another agreement, a limited partner shall have no preemptive right to subscribe to any additional issue of partnership interests or another interest in a limited partnership.[P.L. 2005-26, §2(bb).]

@@ -16,4 +16,4 @@
 
 (d) a court grants permission to the judgment creditor to levy execution against the assets of the general partner based on a finding that the assets of the limited partnership that are subject to execution are clearly insufficient to satisfy the judgment, that exhaustion of the assets of the limited partnership is excessively burdensome, or that the grant of permission is an appropriate exercise of the court’s equitable powers; or
 
-(e) liability is imposed on the general partner by law or contract independent of the existence of the limited partnership. [P.L. 2005-26, §2(jj).]
+(e) liability is imposed on the general partner by law or contract independent of the existence of the limited partnership.[P.L. 2005-26, §2(jj).]
