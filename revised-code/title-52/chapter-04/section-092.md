@@ -8,4 +8,4 @@ A holder of any adversely affected shares who does not vote on or consent in wri
 
 (c) alter or abolish any preemptive right of such holder to acquire shares or other securities; or
 
-(d) exclude or limit the right of such holder to vote on any matter, except as such right may be limited by the voting rights given to new shares then being authorized of any existing or new class. [P.L. 1990-91, §9.7.]
+(d) exclude or limit the right of such holder to vote on any matter, except as such right may be limited by the voting rights given to new shares then being authorized of any existing or new class.[P.L. 1990-91, §9.7.]

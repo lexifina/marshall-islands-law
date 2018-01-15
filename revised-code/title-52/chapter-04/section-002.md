@@ -4,13 +4,13 @@ As used in this Act, unless the context otherwise requires, the term:
 
 (a) “articles of incorporation” includes:
 
-(i) the original articles of incorporation or any other instrument filed or issued under any statute to form a domestic or foreign corporation, amended, supplemented, corrected or restated by articles of amendment, merger, or consolidation or other instruments filed or issued under any statute; or
+(i) the original articles of incorporation or any other instrument filed or issuedunder any statute to form a domestic or foreign corporation, amended, supplemented, corrected or restated by articles of amendment, merger, or consolidation or other instruments filed or issued under any statute; or
 
 (ii) a special act or charter creating a domestic or foreign corporation, as amended, supplemented or restated;
 
 (b) “board” means board of directors;
 
-(c) “corporation” or “domestic corporation” means a corporation for profit formed under this Act, or existing on its effective date and theretofore formed under any other general statute or by any special act of the Republic or which has transferred to the Republic pursuant to Division 14 of this Act;
+(c) “corporation” or “domestic corporation” means a corporation for profit formed under this Act, or existing on its effective date and theretofore formed under any other general statute or by any special act of the Republic or which has transferred to theRepublic pursuant to Division 14 of this Act;
 
 (d) “foreign corporation” means a corporation for profit formed under laws of a foreign jurisdiction. “Authorized” when used with respect to a foreign corporation means having authority under Division 12 of this Act to do business in the Republic;
 

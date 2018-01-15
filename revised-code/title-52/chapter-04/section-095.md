@@ -8,7 +8,7 @@
 
 (b) as to each constituent corporation, the designation and number of outstanding shares of each class and series, specifying the classes and series entitled to vote and further specifying each class and series, if any, entitled to vote as a class;
 
-(c) the terms and conditions of the proposed merger or consolidation, including the manner and basis of converting the shares of each constituent corporation into shares, bonds or other securities of the surviving or consolidated corporation, or the cash or other consideration to be paid or delivered in exchange for shares of each constituent corporation, or a combination thereof;
+(c) the terms and conditions of the proposed merger or consolidation, including the manner and basis of converting the shares of each constituent corporation into shares, bondsor other securities of the surviving or consolidated corporation, or the cash or other consideration to be paid or delivered in exchange for shares of each constituent corporation, or a combination thereof;
 
 (d) in case of merger, a statement of any amendment in the articles of incorporation of the surviving corporation to be effected by such merger; in case of consolidation all statements required to be included in articles of incorporation for a corporation formed under this Act, except statements as to facts not available at the time the plan of consolidation is approved by the board;
 
@@ -30,4 +30,4 @@
 
 (5) Filing. The articles of merger or articles of consolidation shall be filed with a Registrar or Deputy Registrar of Corporations in accordance with the provisions of section 5 of this Act.
 
-(6) Payment of fees before merger or consolidation. No corporation shall be merged or consolidated under this division until all fees to the Registrar of corporations and Registered Agent due or which would be due or assessable for the entire calendar month during which the merger or consolidation becomes effective have been paid by the corporation. [P.L. 1990-91, §10.2; amended by P.L. 2000-18, §95.]
+(6) Payment of fees before merger or consolidation. No corporation shall be merged or consolidated under this division until all fees to the Registrar of corporations and Registered Agent due or which would be due or assessable for the entire calendar month during which the merger or consolidation becomes effective have been paid by the corporation.[P.L. 1990-91, §10.2; amended by P.L. 2000-18, §95.]

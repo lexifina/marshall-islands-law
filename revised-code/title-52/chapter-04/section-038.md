@@ -6,6 +6,6 @@
 
 (3) Amount of consideration for shares without par value. Shares without par value may be issued for such consideration as is fixed from time to time by the board unless the articles of incorporation reserve to the shareholders the right to fix the consideration. If such right is reserved as to any shares, a vote of the shareholders shall either fix the consideration to be received for the shares or authorize the board to fix such consideration.
 
-(4) Disposition of treasury shares. Treasury shares may be disposed of by a corporation on such terms and conditions as are fixed from time to time by the board.
+(4) Disposition of treasury shares. Treasury shares may be disposed of by acorporation on such terms and conditions as are fixed from time to time by the board.
 
-(5) Consideration for share dividends. That part of the surplus of a corporation which is transferred to stated capital upon the issuance of shares as a share dividend shall be deemed to be the consideration for the issuance of such shares. [P.L. 1990-91, §5.4.]
+(5) Consideration for share dividends. That part of the surplus of a corporation which is transferred to stated capital upon the issuance of shares as a share dividend shall be deemed to be the consideration for the issuance of such shares.[P.L. 1990-91, §5.4.]

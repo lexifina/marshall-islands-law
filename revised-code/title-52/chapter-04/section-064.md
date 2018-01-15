@@ -8,4 +8,4 @@
 
 (4) Special meetings. Special meetings of the shareholders may be called by the board of directors or by such person or persons as may be authorized by the articles of incorporation or by the bylaws. At any such special meeting, only such business may be transacted which is related to the purpose or purposes set forth in the notice required by Section 65.
 
-(5) Ballots. The articles of incorporation or the bylaws may provide that elections of directors shall be by written by ballot. [P.L. 1990-91, §7.1; amended by P.L.1998-73, §64.]
+(5) Ballots. The articles of incorporation or the bylaws may provide that elections of directors shall be by written by ballot.[P.L. 1990-91, §7.1; amended by P.L.1998-73, §64.]

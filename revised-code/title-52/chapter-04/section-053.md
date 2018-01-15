@@ -4,6 +4,6 @@
 
 (2) Vacancies on removal without cause. Unless the articles of incorporation or the specific provisions of a bylaw adopted by the shareholders provide that the board shall fill vacancies occurring in the board by reason of the removal of directors without cause, such vacancies may be filled only by vote of the shareholders.
 
-(3) Term. A director elected to fill a vacancy shall be elected to hold office for the unexpired term of his predecessor. [P.L. 1990-91, §6.6.][subsection
+(3) Term. A director elected to fill a vacancy shall be elected to hold office for the unexpired term of his predecessor.[P.L. 1990-91, §6.6.][subsection
 
 (1) amended by P.L. 2005-27]

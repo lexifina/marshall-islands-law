@@ -20,4 +20,6 @@
 
 (7) Quorum in an emergency. To the extent required to constitute a quorum at any meeting of the board during such an emergency, the officers of the corporation who are present shall, unless otherwise provided in emergency bylaws, be deemed, in order of rank and within the same rank in order of seniority, directors for such meeting.
 
-(8) Non-exclusive effect of emergency bylaws. Nothing contained in this section shall be deemed exclusive of any other provisions for emergency powers consistent with other sections of this Act which have been or may be adopted by corporations created under this Act. [P.L. 1990-91, §4.10; Subsections renumbered.]
+(8) Non-exclusive effect of emergency bylaws. Nothing contained in this section shall be deemed exclusive of any other provisions for emergency powers consistent with other sections of this Act which have been or may be adopted by corporations created under this Act.[P.L. 1990-91, §4.10; Subsections renumbered.]
+
+DIVISION5 - CORPORATE FINANCE

@@ -8,4 +8,4 @@
 
 (4) Joint ventures. Any business venture carried on by two or more corporations as partners shall be governed by the Revised Partnership Act (52 MIRC Part II).
 
-(5) Nature of business permitted; powers. A non-resident domestic corporation may carry on any lawful business, purpose or activity with the exception of the business of granting policies of insurance or assuming insurance risks, trust services or banking. II] [Part P.L. 1990-91, §1.3; reference to “Act” in the parenthetical note was changed to “Part” for clarity][New subsection (5) added by P.L. 2005-27.]
+(5) Nature of business permitted; powers. A non-resident domestic corporation may carry on any lawful business, purpose or activity with the exception of the business of granting policies of insurance or assuming insurance risks, trust services or banking. [Part II]P.L. 1990-91, §1.3; reference to “Act” in the parenthetical note was changed to “Part” for clarity][New subsection (5) added by P.L. 2005-27.]

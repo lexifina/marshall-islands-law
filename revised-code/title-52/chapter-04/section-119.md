@@ -28,4 +28,4 @@
 
 (b) acknowledgment of an application or document may be performed pursuant to the provisions of section 5(4) of this Act, or by the Maritime Administrator of the Republic; and
 
-(c) the applicant is registered and qualified as a foreign maritime entity as of the filing date endorsed by the Maritime Administrator of the Republic. [P.L. 1990- 91, §13.1.]
+(c) the applicant is registered and qualified as a foreign maritime entity as of the filing date endorsed by the Maritime Administrator of the Republic.[P.L. 1990- 91, §13.1.]

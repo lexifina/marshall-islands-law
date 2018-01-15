@@ -12,4 +12,4 @@ A shareholders’ meeting to consider adoption of a resolution to institute a sp
 
 (e) that the corporate assets are being misapplied or wasted.
 
-If it appears, following due notice to all interested persons and a hearing that any of the foregoing grounds for dissolution of the corporation exists, the High Court shall make a judgment that the corporation shall be dissolved. The Clerk of the High Court shall transmit certified copies of the judgment to the appropriate Registrar of Corporations. Upon filing with a Registrar of Corporations, the corporation shall be dissolved. [P.L. 1990-91, §11.2.]
+If it appears, following due notice to all interested persons and a hearing that any of the foregoing grounds for dissolution of the corporation exists, the High Court shall make a judgment that the corporation shall be dissolved. The Clerk of the High Court shall transmit certified copies of the judgment to the appropriate Registrar of Corporations. Upon filing with a Registrar of Corporations, the corporation shall be dissolved.[P.L. 1990-91, §11.2.]

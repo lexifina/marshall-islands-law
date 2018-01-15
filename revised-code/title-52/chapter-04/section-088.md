@@ -12,4 +12,4 @@
 
 (4) Amendment by subscribers. The articles of incorporation may be amended by consent in writing of the holders of all outstanding subscription rights to shares of the corporation provided such holders verity that no shares have been issued.
 
-(5) Other provisions for amendment unaffected. This section shall not alter the vote required under any other section for the adoption of an amendment referred to therein, nor alter the authority of the board to authorize amendments under any other section. [P.L. 1990-91, §9.3.]
+(5) Other provisions for amendment unaffected. This section shall not alter the vote required under any other section for the adoption of an amendment referred to therein, nor alter the authority of the board to authorize amendments under any other section.[P.L. 1990-91, §9.3.]
