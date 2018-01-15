@@ -20,4 +20,4 @@ The Council shall adopt regulations and procedures for prescribing the particula
 
 (i) required reports to the Council; and
 
-(j) payment schedule.[amended by P.L 2015-47]
+(j) payment schedule.

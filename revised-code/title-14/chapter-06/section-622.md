@@ -1,6 +1,6 @@
 # §622. Regulations.
 
-The Minister of Education, in consultation with the Council, shall promulgate such regulations as arenecessary to implement this Chapter, including but not limited to the following:
+The Minister of Education, in consultation with the Council, shall promulgate such regulations as are necessary to implement this Chapter, including but not limited to the following:
 
 (a) courses of training under Section 610
 
@@ -14,4 +14,4 @@ The Minister of Education, in consultation with the Council, shall promulgate su
 
 (f) human resources development; and
 
-(g) any other objectives of this Chapter.[P.L. 1991-140, §22.][P.L. 2005-39, substituting “Minister” with“President”]
+(g) any other objectives of this Chapter. [P.L. 1991-140, §22.][P.L. 2005-39, substituting “Minister” with “President”]
