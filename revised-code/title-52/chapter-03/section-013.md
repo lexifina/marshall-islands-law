@@ -2,7 +2,7 @@
 
 (1) Each certificate required by this Act to be filed with the Registrar of Corporations shall be executed in the following manner:
 
-(a) an initial certificate of limited partnership, a certificate of limited partnership domestication, a certificate of conversion to limited partnership, a certificate of transfer must be signed by all general partners;
+(a) an initial certificate of limited partnership, a certificate of limited partnershipdomestication, a certificate of conversion to limited partnership, a certificate of transfer must be signed by all general partners;
 
 (b) a certificate of amendment or a certificate of correction must be signed by at least one (1) general partner and by each other general partner designated in the certificate of amendment or a certificate of correction as a new general partner, but if the certificate of amendment or a certificate of correction reflects the withdrawal of a general partner as a general partner, it need not be signed by that former general partner;
 
@@ -16,4 +16,4 @@
 
 (2) Unless otherwise provided in the partnership agreement, any person may sign any certificate or amendment thereof or enter into a partnership agreement or amendment thereof by an agent, including an attorney-in-fact. An authorization, including a power of attorney, to sign any certificate or amendment thereof or to enter into a partnership agreement or amendment thereof need not be in writing, need not be sworn to, verified or acknowledged, and need not be filed with the Registrar of Corporations, but if in writing, must be retained by a general partner.
 
-(3) The execution of a certificate by a general partner constitutes an oath or affirmation, under the penalties of perjury, that, to the best of the general partner’s knowledge and belief, the facts stated therein are true. [P.L. 2005-26, §2(m).]
+(3) The execution of a certificate by a general partner constitutes an oath or affirmation, under the penalties of perjury, that, to the best of the general partner’s knowledge and belief, the facts stated therein are true.[P.L. 2005-26, §2(m).]

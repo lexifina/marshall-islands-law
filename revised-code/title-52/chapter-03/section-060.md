@@ -20,4 +20,4 @@ If there are sufficient assets, such claims and obligations shall be paid in ful
 
 (4) Unless otherwise agreed, a limited partner who receives a distribution from a limited partnership to which this section applies shall have no liability under this Act or other applicable law for the amount of the distribution after the expiration of three (3) years from the date of the distribution.
 
-(5) Section 51 of this Act shall not apply to a distribution to which this section applies. [P.L. 2005-26, §2(hhh).]
+(5) Section 51 of this Act shall not apply to a distribution to which this section applies.[P.L. 2005-26, §2(hhh).]
