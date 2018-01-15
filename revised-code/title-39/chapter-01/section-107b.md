@@ -1,0 +1,5 @@
+# §107B. Publication of public sign, press, notice, advertisement, etc.
+
+Any public sign, press notice, publicity campaign, advertisement, or any form of exhibitions or notices for the public must be published in both Marshallese and English languages and must comply with the Marshallese Language Orthography (Spelling) Act of which the Marshallese language must appear before the English language.
+
+Any publication made pursuant to Subsection (1) of this section either by the national the Government, or by the local government or any self-employed persons, private institutions or any organizations for public consumption must be reviewed and approved by the Customary Law and Language Commission, unless such review and approval is waived by the Commission due to reasons beyond its capabilities. For the purpose of this section “Public Consumption” means any documents that is intended for public’s awareness or usage, and is deemed necessary by the Customary Law and Language Commission to be reviewed.
