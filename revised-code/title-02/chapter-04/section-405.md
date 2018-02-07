@@ -56,7 +56,7 @@ The Constitutional Convention shall consist of 45 members of who shall be electe
 
 (3) In addition to subsection (1) above, twelve (12) other members who are of Iroij descent shall be represented by four (4) Iroijs and or Leroijs, elected in the following manner:
 
-(a) Railik Chain (excluding Ujelang and Enewetak) shall be represented by four (4) Iroijs and/or Leroijs, elected in the following manner:
+(a) Railik Chain (excluding Enewetak and Ujelang) shall be represented by four (4) Iroijs and/or Leroijs, elected in the following manner:
 
 (i) one Iroij or Leroij from the domain (mojen) of Laelang Kabua;
 
@@ -66,7 +66,7 @@ The Constitutional Convention shall consist of 45 members of who shall be electe
 
 (iv) one Iroij or Leroij from the domain (mojen) of Litokwa;
 
-(b) Ujelang and Enewetak shall be represented by one Iroij or Leroij;
+(b) Enewetak and Ujelang shall be represented by one Iroij or Leroij;
 
 (c) Mili shall be represented by one Iroij or Leroij;
 
@@ -80,4 +80,4 @@ The Constitutional Convention shall consist of 45 members of who shall be electe
 
 (h) Aur, Wotje, Utrik, Maloelap and Ailuk shall all be represented by one Iroij or Leroij;
 
-(i) Likiep shall be represented by one Owner;
+(i) Likiep shall be represented by one Owner; [amended by P.L 2017-41]
