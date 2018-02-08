@@ -4,4 +4,4 @@ Where after the expiration of ten (10) days from the date of the birth of any ch
 
 (a) to attend personally at the Registrar’s office before such date as may be specified in the notice; and
 
-(b) to give information to the best of that person’s knowledge and belief of the particulars required to be registered concerning the birth to the Registrar or to some person designated by him. [P.L. 1988-10, §10.]
+(b) to give information to the best of that person’s knowledge and belief of the particulars required to be registered concerning the birth to the Registrar or to some person designated by him.[P.L. 1988-10, §10.]

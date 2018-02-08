@@ -6,4 +6,4 @@ The Minister may make regulations for proper carrying out and efficient administ
 
 (b) direct by whom and in what manner fees payable under this Chapter are to be collected and accounted for; and
 
-(c) provide for particulars of information required to be given under this Chapter. [P.L. 1988-10, §43.]
+(c) provide for particulars of information required to be given under this Chapter.[P.L. 1988-10, §43.]
