@@ -6,4 +6,4 @@
 
 (b) make a declaration in the prescribed form to the effect that no medical practitioner or mid-wife was present at the birth or has examined the body or that his or her certificate cannot be obtained and that the child was not born alive.
 
-(2) The Registrar upon registering a still birth shall, if so required, give either to the informant or to the person who has control over the body, a certificate under his hand in the prescribed form that he has registered the still-birth. [P.L. 1988-10, §17.]
+(2) The Registrar upon registering a still birth shall, if so required, give either to the informant or to the person who has control over the body, a certificate under his hand in the prescribed form that he has registered the still-birth.[P.L. 1988-10, §17.]

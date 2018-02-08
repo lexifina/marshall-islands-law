@@ -4,4 +4,4 @@
 
 (2) Every Registrar shall maintain separate registers with respect to births, deaths and marriages in the Atoll for which he is appointed.
 
-(3) It shall be the duty of the Registrar General to ensure that each Registrar is supplied and kept supplied with sufficient numbers of registers in the prescribed form. [P.L. 1988-10, §5.]
+(3) It shall be the duty of the Registrar General to ensure that each Registrar is supplied and kept supplied with sufficient numbers of registers in the prescribed form.[P.L. 1988-10, §5.]

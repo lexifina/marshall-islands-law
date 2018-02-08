@@ -14,7 +14,7 @@ In this Chapter unless context otherwise requires the words:
 
 (f) “public institution” means prison, hospital or other public institution as may, be prescribed;
 
-(g) “qualified informant” in relation to birth or death means a person who is qualified to give information by this Chapter, and in relation to a marriage means a person on whom a duty is imposed to give information by this Chapter;
+(g) “qualified informant”in relation to birth or death means a person who is qualified to give information by this Chapter, and in relation to a marriage means a person on whom a duty is imposed to give information by this Chapter;
 
 (h) “Registrar-General” means the Registrar-General of Births, Deaths and Marriages appointed under this Chapter;
 

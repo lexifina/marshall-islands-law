@@ -10,4 +10,4 @@
 
 (d) any person causing the disposal of the body.
 
-(2) It shall be the duty of each such relative or if there are no such relatives, of each other qualified informant, to give to the Registrar, before the expiration of five (5) days from the date of the death or of the finding of the body, such information of the particulars required to be registered concerning the death as the informant possesses. [P.L. 1988-10, §22.]
+(2) It shall be the duty of each such relative or if there are no such relatives, of each other qualified informant, to give to the Registrar, before the expiration of five (5) days from the date of the death or of the finding of the body, such information of the particulars required to be registered concerning the death as the informant possesses.[P.L. 1988-10, §22.]

@@ -12,4 +12,4 @@
 
 (d) any medical practitioner, midwife in attendance and having personal knowledge of the birth having occurred; or
 
-(e) any person having charge of the child. [P.L. 1988-10, §7.]
+(e) any person having charge of the child.[P.L. 1988-10, §7.]

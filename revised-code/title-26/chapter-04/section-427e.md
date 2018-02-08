@@ -6,7 +6,7 @@
 
 (a) issue an Order declaring that the missing person is for all purposes under the law, presumed dead; and
 
-(b) direct the Registrar to so register the death of the said person, and to issue a certificate attesting to that fact, under his hand, to the interested person.
+(b) direct the Registrar to so register the death of the said person, and to issue a certificate attesting to that fact, under his hand,to the interested person.
 
 (3) The High Court may, in its Order, make a determination, based on the evidence, as to the date of death.
 
