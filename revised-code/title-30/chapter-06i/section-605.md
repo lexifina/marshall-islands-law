@@ -1,0 +1,3 @@
+# §605. Extent of court intervention.
+
+In matters governed by this Act, no court shall intervene except where so provided in this Act.
