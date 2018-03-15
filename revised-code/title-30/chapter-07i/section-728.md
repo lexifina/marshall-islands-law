@@ -1,0 +1,3 @@
+# §728. Commencement of a proceeding under the laws of the Republic relating to insolvency after recognition of a foreign main proceeding.
+
+After recognition of a foreign main proceeding, a proceeding under the laws of the Republic relating to insolvency may be commenced only if the debtor has assets in the Republic; the effects of that proceeding shall be restricted to the assets of the debtor that are located in the Republic and, to the extent necessary to implement cooperation and coordination under sections 725, 726 and 727, to other assets of the debtor that, under the law of the Republic, should be administered in that proceeding.
