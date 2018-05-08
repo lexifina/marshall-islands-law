@@ -6,7 +6,7 @@
 
 (a) check all records of the election to ensure that no ballot papers have been overlooked;
 
-(b) reexamine, and admit or reject, all absentee ballot papers and postal ballot papers, and all challenged votes; and
+(b) re-examine, and admit or reject, all absentee ballot papers and postal ballot papers, and all challenged votes; and
 
 (c) re-count and tally all votes properly cast.
 

@@ -12,6 +12,10 @@
 
 (3) A member of a Board of Election for an electoral district other than the electoral district with respect to which the applicant applies for entry in the Register, or a person outside the last-mentioned district authorized to administer oaths, may, if for a special reason he thinks it proper to do so, receive and process all application for registration.
 
-(4) Regulations may be made addressing the types of documents or evidence to be required of an applicant. With respect to an application for registration in an electoral district based upon land rights, the required documents may be specified to include an affidavit from the Iroij, Iroijedrik, Alap, or Senior Dri Jerbal, as the case may be. With respect to an application for registration in an electoral district based upon residence, the regulations may provide a definition of the term “residence”.
+(4) Where an application for registration in an electoral district is based:
 
-(5) The term “residence” shall, in addition to any other definition assigned by regulation, require a period of at least four years actual residence in the electoral district. This shall not be interpreted to require continuous presence throughout the period. “Actual” residence in an electoral district means that the person has established their permanent dwelling place in a given electoral district. [P.L. 1980-20, §32; amended by P.L. 1992-9, §6.]
+(a) on land rights, an applicant is required to provide a notriazed affidavit from the Iroij, Iroijedrik where applicable, Alap, or Senior Dri Jerbal, as the case may be; or
+
+(b) on residence, an applicant is required to provide a certification of the term of residence in the Marshall Islands. [new requirements for registration inserted by P.L. 2016-11]
+
+(5) Regulation shall be made prescribing the types of documents or evidence required pursuant to paragraphs (a) and (b). [P.L. 2016-11, as subsection 4]
