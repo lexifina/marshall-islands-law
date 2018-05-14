@@ -6,4 +6,4 @@ Subject to this Chapter and any other law the Chief Justice of the Supreme Court
 
 (b) establish the standards of professional responsibility and conduct for any person practicing law in the Republic; and
 
-(c) provide for the discipline, including suspension or disbarment, of any person practicing law in the Republic; and [P.L. 1983-18, §19; amended by P.L.1984-21, §5, substituting “Supreme Court” in place of “Chief Justice of the Supreme Court”, amended by P.L. 1991-112, §2 repealing §19 and enacting new §19, P.L. 1992-17 §.2(1)[ amended by PL 2000-13 §4 to re-instate “Chief Justice” of the High/Supreme Court] [Sub-subsection (a) amended by P.L 2016-03.]
+(c) provide for the discipline, including suspension or disbarment, of any person practicing law in the Republic. [P.L. 1983-18, §19; amended by P.L.1984-21, §5, substituting “Supreme Court” in place of “Chief Justice of the Supreme Court”, amended by P.L. 1991-112, §2 repealing §19 and enacting new §19, P.L. 1992-17 §.2(1)[ amended by PL 2000-13 §4 to re-instate “Chief Justice” of the High/Supreme Court] [Sub-subsection (a) amended by P.L 2016-03.]

@@ -2,7 +2,7 @@
 
 (1) The District Court shall consist of a presiding judge and such number (if any) of associate judges as is determined by the Judicial Service Commission.
 
-(2) A judge of the District Court shall be appointed by the Judicial Service Commission, shall serve for a term of ten (10) years, or until reaching the age of 72 years, whichever first occurs, and may be removed from office by it on the ground of clear failure or inability faithfully to discharge the duties of the office, for the commission of treason, bribery, or other high crime or abuse inconsistent with the authority of office.
+(2) A judge of the District Court shall be appointed by the Judicial Service Commission, shall server for a term of ten (10) years, or until reaching the age of 72 years, whichever first occurs, and may be removed from office by it on the ground of clear failure or inability faithfully to discharge the duties of the office, for the commission of treason, bribery, or other high crime or abuse inconsistent with the authority of office.
 
 (3) Whenever the office of a judge of the District Court, having previously been filled, is temporarily vacant, or any such judge is disabled from performing the duties of his office, the Judicial Service Commission may appoint an acting judge to discharge the duties of the office for the duration of the vacancy or disability.
 
