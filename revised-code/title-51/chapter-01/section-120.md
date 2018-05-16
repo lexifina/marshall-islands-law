@@ -26,6 +26,6 @@
 
 (l) prescribing any other matter to carry out the purposes and provisions of this Title.
 
-(2) In promulgating regulations, the Authority shall comply, mutatis mutandis, with the procedures the Cabinet is required to take in promulgating regulations under the Administrative Procedures Act, 1994.
+(2) In promulgating regulations, the Authority shall comply, mutatis mutandis, with the procedures the Cabinet is required to take in promulgating regulations under theAdministrative Procedures Act, 1994.
 
 (3) Any regulation promulgated by the Authority in accordance with this Title shall have the full force and effect of law and shall form an integral part of this Title. [P.L. 1997-60, §12.][amended by P.L.2011-63].
