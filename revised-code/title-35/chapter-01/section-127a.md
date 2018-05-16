@@ -44,4 +44,4 @@ awareness programs on water and sanitation issues, including National Water Day 
 
 (2)All references to “water use policy’” or any variation thereof in the
 
-Planning and Zoning Act 1986 (10 MIRC Ch.2) shall be repealed.
+Planning and Zoning Act 1986 (10 MIRC Ch.2) shall be repealed. [inserted by P.L 2016-20]

@@ -6,7 +6,7 @@ CHAPTER 1 - ENVIRONMENTAL PROTECTION
 
 AN ACT to provide for the establishment of a National Environmental Protection Authority for the protection and management of the environment, and for matters connected therewith or incidental thereto.
 
-Commencement: December 19, 1984 Source: P.L. 1984-31 Amended By: P.L. 1987-2 P.L. 2002-55
+Commencement: December 19, 1984 Source: P.L. 1984-31 Amended By: P.L. 1987-2 P.L. 2002-55 P.L 2016-20
 
 PART I - PRELIMINARY
 
