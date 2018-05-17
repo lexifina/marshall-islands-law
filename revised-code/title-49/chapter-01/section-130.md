@@ -8,4 +8,4 @@ Every employer and self-employed worker shall contribute to the Fund, out of his
 
 (c) from July 1, 2000, up to December 31, 2016 - 7%; and
 
-(d) from January 1, 2017, and thereafter – additional 1%. [P.L. 1990- 75, §30; amended by P.L. 1996-27, §2.][para (c) is amended and (d) inserted by P.L 2016-26.]
+(d) from March 6, 2017, and thereafter – additional 1%. [P.L. 1990- 75, §30; amended by P.L. 1996-27, §2.][para (c) is amended and (d) inserted by P.L 2016- 26.][para (d) is amended by P.L 2017-29.]

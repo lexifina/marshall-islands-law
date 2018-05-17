@@ -8,6 +8,6 @@ With respect to a worker or a self-employed worker, ‚basic benefit‛ means on
 
 (c) Notwithstanding subsections (1)(a) and (1)(b) however:
 
-(i) all monthly benefits greater than $199 shall be reduced by 5% effective of January 1, 2017; and
+(i) all monthly benefits greater than $199 shall be reduced by 5% effective of March 6, 2017; and
 
-(ii) the maximum monthly benefit shall be one thousand dollars (US$1,999) per month. [P.L. 1990-75, §34; amended by P.L. 1991-141, §2(5).][para (c) is inserted by P.L 2016-26.]
+(ii) the maximum monthly benefit shall be one thousand dollars (US$1,999) per month. [P.L. 1990-75, §34; amended by P.L. 1991-141, §2(5).][para (c) is inserted by P.L 2016-26.][sub-para is amded by P.L 2017-29.]
