@@ -18,4 +18,4 @@ The Board is hereby empowered:
 
 (h) upon academically satisfactory completion of each full academic year of instruction, as established by regulation, to convert a scholarship assistance loan to a scholarship assistance grant; and
 
-(i) upon the death of a recipient of a scholarship assistance loan pursuant to this Chapter, to waive repayment of the loan. [MI. Code (1975), §6.206, codified by P.L. 1979-1 9, §4.]
+(i) upon the death of a recipient of a scholarship assistance loan pursuant to this Chapter, to waive repayment of the loan.[MI. Code (1975), §6.206, codified by P.L. 1979-1 9, §4.]
