@@ -18,4 +18,4 @@
 
 (6) Failure to return to and reside in the Republic, as required by Subsection (5) of this Section, shall constitute a default of the terms of the loan or grant and shall be subject to repayment to the Government of the Marshall Islands.
 
-(7) The Board is hereby authorized to waive the default provisions of Subsection (6) of this Section in any case where the scholarship assistance recipient is unemployable in the Republic, and in any case in which employment of the recipient outside of the Republic is deemed by the Board to be in the best interests of the Government of the Marshall Islands. [MI. Code (1975 §6.207, codified by P.L. 1979-19, §4.]
+(7) The Board is hereby authorized to waive the default provisions of Subsection (6) of this Section in any case where the scholarship assistance recipient is unemployable in the Republic, and in any case in which employment of the recipient outside of the Republic is deemed by the Board to be in the best interests of the Government of the Marshall Islands.[MI. Code (1975 §6.207, codified by P.L. 1979-19, §4.]

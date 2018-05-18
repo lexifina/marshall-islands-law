@@ -16,4 +16,4 @@
 
 (b) administrative expenses that may be incurred by the Board; and
 
-(c) transfer of any sum to the Scholarship Trust Account as determined by the Board. [MI. Code (1975), §6.208, codified by P.L. 1983-5, §3; amended by P.L. 1986-23, §2, adding Subsections (2) and (3); amended by P.L. 1994-99, §3(9); P.L. 1996-20, §2.][section was previously numbered as §110, re-numbered as §109 as the previous §109 was “Reserved”]Rev2003].
+(c) transfer of any sum to the Scholarship Trust Account as determined by the Board.[MI. Code (1975), §6.208, codified by P.L. 1983-5, §3; amended by P.L. 1986-23, §2, adding Subsections (2) and (3); amended by P.L. 1994-99, §3(9); P.L. 1996-20, §2.][section was previously numbered as §110, re-numbered as §109 as the previous §109 was “Reserved”]Rev2003].
