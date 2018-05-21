@@ -1,6 +1,6 @@
 # §150. Repeal.
 
-(1) Subject to the provisions of subsection (2) of this Section. the Marshall Islands Income Tax Act 1979 (11 MIRC, Chapter 1), is hereby repealed.
+(1) Subject to the provisions of subsection (2) of this Section.theMarshall Islands Income Tax Act 1979 (11 MIRC, Chapter 1), is hereby repealed.
 
 (2) Notwithstanding the provisions of subsection (1) above:
 
