@@ -8,4 +8,4 @@
 
 (c) for a third offense, the Secretary of Finance shall recommend to the appropriate Local Government to permanently revoke the business’ license.
 
-(2) For the purposes of this Section, the Secretary of Finance shall, enter into a Memorandum of Understanding with all Local Governments concerned, setting out a procedure for the suspension or revocation of a business license. The terms of such a Memorandum of Agreement shall first be approved by Cabinet. [new section 144 inserted by P.L. 2004-15, original section 144 ‘Power to remit penalties” repealed]
+(2) For the purposes of this Section, the Secretary of Finance shall, enter into a Memorandum of Understanding with all Local Governments concerned, setting out a procedure for the suspension or revocation of a business license. The terms of such a Memorandum of Agreement shall first be approved by Cabinet. [new section 144 inserted by P.L. 2004-15, original section 144 ‘Power to remit penalties‛ repealed]

@@ -16,4 +16,4 @@
 
 (ii) an individual who is a citizen or resident of the Republic, a domestic partnership, or a domestic corporation, if such labor or services are performed for an office or place of business maintained in a foreign country by such individual, partnership, or corporation. [P.L. 1991-134, §2(4); amended by P.L. 1992-18, §2(5).]
 
-§§112-115. Reserved. [P.L. 1991-134, §2(4).]
+§§112-115. Reserved.[P.L. 1991-134, §2(4).]

@@ -52,7 +52,7 @@ In this Chapter, unless the context otherwise requires:
 
 (l) “United States contractors” means the legal entities, including corporations and natural persons, present in the Republic for the purpose of executing their contracts with the Government of the United States, or subcontracts of such contracts, in support of the Armed Forces of the United States and designated as such by the Government of the United States.
 
-(m) “qualified pension or deferred compensation plan” means a definite written program and arrangement which is communicated and maintained by an employer to provide for the livelihood of the employees or their beneficiaries after the retirement of such employees through the payment of benefits determined without regard to profits.
+(m) ‚qualified pension or deferred compensation plan” means a definite written program and arrangement which is communicated and maintained by an employer to provide for the livelihood of the employees or their beneficiaries after the retirement of such employees through the payment of benefits determined without regard to profits.
 
 (n) In order for a trust forming part of a pension or deferred compensation plan to constitute a qualified trust the following tests must be met:
 
