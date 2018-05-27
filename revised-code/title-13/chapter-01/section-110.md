@@ -6,7 +6,7 @@
 
 (3) It is a violation if you:
 
-(a) display or have with you a registration card, license plate, or driver’s license that you know is false or that you know has been taken away either temporarily or permanently by the police department or the court (suspended, revoked, cancelled), or changed by anyone (altered);
+(a) display or have with you a registration card, license plate, or driver’s license that you know is false or that you know has been taken away either temporarily or permanently by the police department or the court (suspended, revoked, canceled), or changed by anyone (altered);
 
 (b) lend your registration card, license plate, or driver’s license to anyone who is not entitled to it;
 
