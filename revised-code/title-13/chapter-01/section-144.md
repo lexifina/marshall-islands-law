@@ -1,0 +1,3 @@
+# §144. Obstruction of driver’s view or driving mechanism.
+
+It shall be unlawful for the operator of any vehicle to operate the same when it is so loaded as to obstruct the view of the operator to the front or sides or to interfere with the operator’s control over the driving mechanism of the vehicle. To this end no more than two (2) persons (including the driver) shall be seated in the front seat of any jeep and no more than three (3) persons (including the driver) shall be seated in the front seat of any other type of vehicle, except that one child under seven (7) years of age may be seated in addition to the above. [P.L. 1986-5, §44.]

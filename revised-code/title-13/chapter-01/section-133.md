@@ -1,0 +1,3 @@
+# §133. Driving on right side of roadway; overtaking and passing.
+
+Upon all highways of sufficient width, other than one-way highways, the operator of a vehicle shall drive that vehicle upon the right half of the highway except when the right half is impassable or when overtaking and passing another vehicle proceeding in the same direction, in which case he shall pass to the left thereof at a safe distance and shall not again drive to the right side of the highway until safely clear of such overtaken vehicle. The operator of a vehicle shall not overtake and pass another vehicle proceeding in the same direction unless the left side of the way is clearly visible and free of oncoming traffic for a distance of 300 feet.[P.L. 1986-5, §33.]
