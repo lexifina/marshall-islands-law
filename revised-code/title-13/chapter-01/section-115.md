@@ -2,7 +2,7 @@
 
 (1) Upon receiving from any person qualified under the provisions of this Part an application for a temporary learner’s permit in any class, the Chief of Police shall issue such permit on being satisfied after due examination of such person, as to his physical and mental qualifications to operate a motor vehicle in the class applied for.
 
-(2) Learner’s permits shall be valid for sixty (60) days from the date of their issue, or until sooner cancelled by law or suspended or revoked, or until the holder thereof has successfully qualified for an operator’s license of the same class as the learner’s permit.
+(2) Learner’s permits shall be valid for sixty (60) days from the date of their issue, or until sooner canceled by law or suspended or revoked, or until the holder thereof has successfully qualified for an operator’s license of the same class as the learner’s permit.
 
 (3) The holder of a learner’s permit shall be permitted to operate a motor vehicle of the class for which the permit is issued when accompanied by a driver licensed to operate motor vehicles of the same class. He shall at all times when he is operating such motor vehicle display prominently the sign “L” written in thick and clear print on two boards, one attached to the front buffer and the other to the rear buffer or there-above.
 
