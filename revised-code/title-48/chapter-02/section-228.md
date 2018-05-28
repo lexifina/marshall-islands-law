@@ -36,9 +36,9 @@ Fuel:
 
 Other:
 
-5. Motor Vehicles (whose 15% of value stated in the Kelly’s values can be determined in Blue Book or of accompanying the Kelly’s Blue Book invoice, whichever is higher, provided that in no case shall the duty assessed be less than $1,500.00.
-
 Product Current
+
+5. Motor Vehicles (whose 15% of value stated in the Kelly’s values can be determined in Blue Book or of accompanying the Kelly’s Blue Book invoice, whichever is higher, provided that in no case shall the duty assessed be less than $1,500.00 and the mileage shall not be more than 100,000 miles or 160934.4 km. For the purpose of this section, every buyer of imported used motor vehicle shall obtain from an authorized dealer or a self-importer a certificate to confirm the mileage of the import used motor vehicle before it is imported to the Republic of the Marshall Islands.
 
 6. Motor Vehicles (whose New Motor Vehicles - $2,500.00 value cannot be determined Used Motor Vehicles - $1,500.00 in the Kelly’s Blue Book
 
