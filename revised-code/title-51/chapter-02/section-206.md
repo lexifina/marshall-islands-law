@@ -2,7 +2,7 @@
 
 (1) The Authority may determine participatory rights in the fishery, such as allocations of allowable catch or levels of fishing effort. Allocations of such participatory rights:
 
-(a) shall favor domestic based fishing vessels;
+(a) shallfavor domestic based fishing vessels;
 
 (b) may include restrictions as to vessel type, gear type, seasons of operations, areas in which the fishing can take place, or any other restriction relevant to fisheries conservation and management.
 

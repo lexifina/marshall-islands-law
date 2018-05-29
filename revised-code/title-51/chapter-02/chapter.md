@@ -6,7 +6,7 @@ CHAPTER 2 - FISHERIES
 
 AN ACT to exclusively manage and control living and non-living resources within the Fishery Waters of the Republic of the Marshall Islands.
 
-Commencement: October 13, 1997 Source: P.L. 1997-60 Amended By: P.L. 2011-63
+Commencement: October 13, 1997 Source: P.L. 1997-60 Amended By: P.L. 2011-63 P.L. 2017-49
 
 PART I- FISHERIES CONSERVATION, MANAGEMENT AND
 
