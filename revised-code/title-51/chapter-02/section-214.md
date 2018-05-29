@@ -30,7 +30,7 @@
 
 (ii) the source of his supply of any fish or fish product referred to in subparagraph (a) of this Subsection.
 
-(3) For the purposes of this Section, the terms “poisonous”, “chemicals” and “substance” include but are not limited to hypocholorus acid or any of its salts, including bleaches commonly sold under various trade names such as Clorox and Purex, and bleaching powders, preparations containing ratenone, tephrosin or plant material from Barrington asiatica, coculusferrandianus, hura crepitans, piscidia erythrina, tephrosia purpurea and wikstremia.
+(3) For the purposes of this Section, the terms ‚poisonous‛, ‚chemicals‛ and ‚substance‛ include but are not limited to hypocholorus acid or any of its salts, including bleaches commonly sold under various trade names such as Clorox and Purex, and bleaching powders, preparations containing ratenone, tephrosin or plant material from Barrington asiatica, coculusferrandianus, huracrepitans, piscidiaerythrina, tephrosiapurpurea and wikstremia.
 
 (4) A person who contravenes Subsection (1) or (2) commits an offense and upon conviction:
 
