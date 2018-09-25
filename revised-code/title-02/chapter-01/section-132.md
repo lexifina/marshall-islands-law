@@ -12,10 +12,8 @@
 
 (3) A member of a Board of Election for an electoral district other than the electoral district with respect to which the applicant applies for entry in the Register, or a person outside the last-mentioned district authorized to administer oaths, may, if for a special reason he thinks it proper to do so, receive and process all application for registration.
 
-(4) Where an application for registration in an electoral district is based:
+(4) Reserved.
 
-(a) on land rights, an applicant is required to provide a notriazed affidavit from the Iroij, Iroijedrik where applicable, Alap, or Senior Dri Jerbal, as the case may be; or
-
-(b) on residence, an applicant is required to provide a certification of the term of residence in the Marshall Islands. [new requirements for registration inserted by P.L. 2016-11]
+[new requirements for registration inserted by P.L. 2016-11] [s4. Repealed by P.L 2018-78]
 
 (5) Regulation shall be made prescribing the types of documents or evidence required pursuant to paragraphs (a) and (b). [P.L. 2016-11, as subsection 4]
