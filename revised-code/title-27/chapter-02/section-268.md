@@ -6,7 +6,7 @@
 
 (b) a member of a local government, (c) a member, officer or employee of a public corporation or statutory authority; or
 
-(d) an officer, employee or consultant of the Government of the Marshall Islands or of a local government.
+(d) an officer, employee or consultant of the Government of the Marshall Islands or of a local government; provided, however, this limitation shall not apply to acting, temporary or ad hoc judges of the Traditional Rights Court, who are judges of the District Court or who are on leave from other government employment.
 
 (2) No judge may engage in the private practice of law.
 
@@ -22,4 +22,4 @@
 
 (d) a judge acting for himself or herself and, without compensation, giving legal advice to and drafting or reviewing documents for a member of judge’s family, but not serving as the family member’s lawyer in any forum.
 
-(6) Paragraphs (1)(c) and (1)(d) of this Section do not prevent a justice of the High Court from serving pro tem as a member of the Nuclear Claims Tribunal upon designation by the Chief Justice of the High Court at the request of the Chairman of the Nuclear Claims Tribunal. [P.L. 1983-18, §68.][new subsection (6) inserted by P.L. 2003-90][Subsection (5) amended by P.L.2014- 33]
+(6) Paragraphs (1)(c) and (1)(d) of this Section do not prevent a justice of the High Court from serving pro tem as a member of the Nuclear Claims Tribunal upon designation by the Chief Justice of the High Court at the request of the Chairman of the Nuclear Claims Tribunal. [P.L. 1983-18, §68.][new subsection (6) inserted by P.L. 2003-90][Subsection (5) amended by P.L.2014- 33][ss1(1)(d) amended by P.L 2018-76]
