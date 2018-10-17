@@ -1,6 +1,6 @@
 # §303. Definitions.
 
-As used in this Chapter, (1) “adult” means any natural person eighteen (18) years of age;
+As used in this Chapter,(1) “adult” means any natural person eighteen (18) years of age;
 
 (2) “child” means any natural person under the age of eighteen (18) years; and
 

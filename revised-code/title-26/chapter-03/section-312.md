@@ -4,17 +4,17 @@
 
 (2) The prohibition under subsection (1) shall not apply to the following persons:
 
-(a) Married persons under eighteen (18) years of age;
+(a) Married persons under eighteen (18)years of age;
 
 (b) Persons under eighteen (18) years of age running errands regarding matters of a life and death urgency;
 
 (c) Persons under eighteen (18) years of age accompanied by either a parent or guardian, or an adult person duly authorized by a parent or guardian; and
 
-(d) Persons under eighteen (18) years of age attending a community social function such as church or a sporting event that is authorized by a parent or guardian.
+(d) Persons under eighteen (18)years of age attending a community social function such as church or a sporting event that is authorized by a parent or guardian.
 
 (3) Penalties for violations of this Statute shall be as follows:
 
-(a) Any persons under eighteen (18) years of age who are found in violation of this statute shall be punished according to the provisions of this Chapter;
+(a) Any persons under eighteen (18)years of age who are found in violation of this statute shall be punished according to the provisions of this Chapter;
 
 (b) may be placed under supervision programs or community service programs; and
 
