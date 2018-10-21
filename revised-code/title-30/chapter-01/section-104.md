@@ -1,0 +1,3 @@
+# §104. Enforcement by Contempt.
+
+A Judgment for any form of relief may be enforced by contempt proceedings, provided, that enforcement at such time is required to prevent irreparable injury or multiple damage to the interests of the winning party and is otherwise in the interests of justice. Upon a finding of contempt, the person against whom the judgment has been offered may be fined or imprisoned at the discretion of the Court until he or she complies with the judgment or is released by the Court or has been imprisoned for six (6) months, whichever is happens first. [TTC 1966, §284; 8TTC 1970, §3; COM P.L. 4C-34 (1972), §1; 8 TTC 1980, §3.][amended by P.L. 2009-27]

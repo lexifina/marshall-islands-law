@@ -1,0 +1,3 @@
+# §115. Same; application to Community or District Court.
+
+A judgment creditor who has obtained an execution may, instead of applying to the court in which the action was tried, apply for an order in aid of judgment to the District Court or Community Court within whose jurisdiction the judgment debtor lives or has his usual place of business or employment. The court so applied to shall then proceed with notice to the opposite party, hearing, determination, and the issuance of such order in aid of judgment as it deems just, as provided in this Part. [TTC 1966, §294; 8TTC 1970, §60; 8TTC 1980, §60.]
