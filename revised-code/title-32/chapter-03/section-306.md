@@ -1,6 +1,6 @@
 # §306. Functions of the Parole Board.
 
-(1) Subject to the provisions of any other law or to regulations made under this Chapter or any other Act regulating the grant of parole or pardon, the Parole Board shall:
+(1) Subject to the provisions of any other law or to regulations made under thisChapter or any other Act regulating the grant of parole or pardon, the Parole Board shall:
 
 (a) serve as the paroling authority of the Republic;
 
@@ -12,10 +12,10 @@
 
 (e) provide continuing custody, control, and supervision of paroled persons;
 
-(f) where a paroled person has violated parole or any conditions of parole, make recommendations to the Attorney-General for the revocation or suspension of such parole, and upon court order, provide the facilities for the return to the correctional institution of the paroled person;
+(f) where a paroled person has violated parole or any conditions of parole,make recommendations to the Attorney-General for the revocation or suspension of such parole, and upon court order, provide the facilities for the return to the correctional institution of the paroled person;
 
 (g) discharge a person from parole when supervision is no longer needed; and
 
 (h) send on a bi-annual basis, a detailed report of its operations to the Minister, who shall transmit such report to Cabinet.
 
-(2) Any Regulations for the time being in force, regulating the granting of pardon and parole, shall to the extent that they are not inconsistent with this Chapter or any other law, remain applicable and have the force and effect of law. [P.L. 2001-41, §6.]
+(2) Any Regulations for the time being in force, regulating the granting of pardon and parole, shall to the extent that they are not inconsistent with this Chapteror any other law, remain applicable and have the force and effect of law.[P.L. 2001-41, §6.]
