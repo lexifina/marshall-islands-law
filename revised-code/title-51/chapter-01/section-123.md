@@ -18,4 +18,6 @@
 
 (h) such other monies as may be generated or otherwise received by the Authority pursuant to this Title.
 
-(2) The Secretary of Finance shall keep within a separate account all monies referred to in Subsection 1(b) of this Section. [P.L. 1997-60, §15.]
+(2) All payments out of the Fund shall be made in accordance with Section 124 of the Act below.
+
+(3) The Secretary of Finance, Banking and Postal Services shall keep within a separate account all monies referred to in Subsection 1(b) of this Section. [P.L. 1997-60, §15.][amended by P.L 2018-64]
