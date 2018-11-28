@@ -22,11 +22,11 @@
 
 (f) that the transfer of the domicile has been approved by all necessary action;
 
-(g) that the transfer of domicile is not expressly prohibited under the laws of theforeign domicile;
+(g) that the transfer of domicile is not expressly prohibited under the laws of the foreign domicile;
 
-(h) that the transfer of domicile is made in good faith and will not serve to hinder, delay or defraudexisting general or limited partners, creditors, claimants or other parties ininterest; and
+(h) that the transfer of domicile is made in good faith and will not serve to hinder, delay or defraud existing general or limited partners, creditors, claimants or other parties in interest; and
 
-(i) the name and address of the limited partnership’s registered agent in the MarshallIslands.
+(i) the name and address of the limited partnership’s registered agent in the Marshall Islands.
 
 (4) Upon filing with the Registrar of Corporations the certificate of limited partnership domestication and the certificate of limited partnership or upon the future effective date of the certificate of limited partnership domestication and the certificate of limited partnership, the non-Marshall Islands entity shall be domesticated as a limited partnership in the Marshall Islands and the limited partnership shall thereafter be subject to all of the provisions of this Act, except that notwithstanding section 10 of this division, the existence of the limited partnership shall be deemed to have commenced on the date the non-Marshall Islands entity commenced its existence in the jurisdiction in which the non-Marshall Islands entity was first formed, incorporated, created or otherwise came into being.
 
