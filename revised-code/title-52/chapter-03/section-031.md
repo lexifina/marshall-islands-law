@@ -8,6 +8,6 @@
 
 (2) A person who makes a contribution under the circumstances described in subsection (1) of this section is liable as a general partner to any third party who transacts business with the partnership prior to the occurrence of either of the events referred to in subsection (1) of this section:
 
-(a) if such person knew or should have known either that no certificate hasbeen filed or that the certificate inaccurately refers to the person as a general partner; and
+(a) if such person knew or should have known either that no certificate has been filed or that the certificate inaccurately refers to the person as a general partner; and
 
 (b) if the third party actually believed in good faith that such person was a general partner at the time of the transaction, acted in reasonable reliance on such belief and extended credit to the partnership in reasonable reliance on the credit of such person.[P.L. 2005-26, §2(ee).]

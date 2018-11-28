@@ -14,7 +14,7 @@
 
 (e) that the reinstatement will not cause injury to any person including without limitations the partners or limited partners, former partners or limited partners, or creditors of the limited partnership;
 
-(f) the petitioners agree to hold harmless the Registrar of Corporations for any costs, fees or expenses for any claims or liabilities arising from the reinstatement of the limitedpartnership; and
+(f) the petitioners agree to hold harmless the Registrar of Corporations for any costs, fees or expenses for any claims or liabilities arising from the reinstatement of the limited partnership; and
 
 (g) any other matters the general partner or general partners executing the certificate of reinstatement determine to include therein.
 
