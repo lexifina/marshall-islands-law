@@ -18,4 +18,4 @@
 
 (a) each particular purpose for which the money is appropriated or contributed;
 
-(b) purposes and functions of the Administration under this Chapter. [P.L. 2002-57, §10.]
+(b) purposes and functions of the Administration under this Chapter.[P.L. 2002-57, §10.]

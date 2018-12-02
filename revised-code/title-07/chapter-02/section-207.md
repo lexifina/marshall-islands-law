@@ -2,7 +2,7 @@
 
 (1) Subject to this Chapter and any other law, the Board shall have, in addition to any other powers conferred by this Chapter and any other law, all powers that are necessary and convenient for carrying out its functions under this Chapter.
 
-(2) Without limiting the generality of Subsection (1) of this Section, but and subject to any other law, the Board, shall have with respect to its functions under this Chapter, the following powers:
+(2) Without limiting the generality of Subsection (1) of this Section, but and subject to any other law, the Board shall have with respect to its functions under this Chapter, the following powers:
 
 (a) to transact all business and enter into contracts and other instruments;
 
@@ -26,4 +26,4 @@
 
 (k) Upon reference by the Medical Referral Committee of medical cases, to approve medical referrals for off-island health care treatment.
 
-(l) To determine and make the medical referral policies, rules and regulations, consistent with the provisions of this Chapter, in order to allow the Medical Referral Committee to carry out its duties under this Chapter. [P.L. 2002-57, §7.] [subsection (2) (d) amended by P.L. 2003-96]
+(l) To determine and make the medical referral policies, rules and regulations, consistent with the provisions of this Chapter, in order to allow the Medical Referral Committee to carry out its duties under this Chapter.[P.L. 2002-57, §7.] [subsection (2) (d) amended by P.L. 2003-96]

@@ -50,7 +50,7 @@ Provided, however, that the basic health benefits plan shall not include off-isl
 
 (c) the need for the treatment was an emergency in nature and could not be foreseen; and
 
-(d) the Basic Health Benefits plan shall pay for only 80% of the actual cost or one thousand dollars (US$1,000), which ever is greater.
+(d) the Basic Health Benefits plan shall pay for only 80% of the actual cost or one thousand dollars (US$1,000), whichever is greater.
 
 (6) Notwithstanding Section 208(3) of this Chapter, the Board may;
 
