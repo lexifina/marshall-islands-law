@@ -14,7 +14,7 @@ INITIATIVE AND REFERENDUM
 
 1. Proposal No. SC1 - Article XI, Section 402(1)(b), Citizenship by Registration: this subsection be amended to add the further requirement that a person applying for citizenship pursuant to this provision be married to the Marshallese spouse of the child upon whom citizenship is based;
 
-2. Proposal No. SC2 - Article XI, Section 402(1)(c) be clarified by defining the term “interest of justice” to relate only to issue of descent and in not to extend beyond the 7th generation on descendants. This clarification can be defined under Article XIV, Section 1.
+2. Proposal No. SC2 - Article XI, Section 402(1)(c) be clarified by defining the term ‚interest of justice‛ to relate only to issue of descent and in not to extend beyond the 7th generation on descendants. This clarification can be defined under Article XIV, Section 1.
 
 II; PROPOSALS THAT REQUIRE NITIJELA INITIATIVE,
 
@@ -38,7 +38,7 @@ CONSTITUTIONAL CONVENTION AND REFERENDUM
 
 9. Proposal No. SC11 - Article VIII, Section 408, Supplementary Appropriations Bill: To amend this section by the inclusion of language which provides a mandate that any and all Supplementary Appropriations Bill be balanced.
 
-10. Proposal No. SC12 - Article II, Section 412, Equal Protection and Freedom From Discrimination: To amend Article II, Section 412(2) to include “sexual discrimination” as a basis of discrimination.
+10. Proposal No. SC12 - Article II, Section 412, Equal Protection and Freedom From Discrimination: To amend Article II, Section 412(2) to include ‚sexual discrimination‛ as a basis of discrimination.
 
 11. Proposal No. SC13 - Article III, Section 1, The Council of Iroij: To amend Subsection (2) by increasing the total membership of the Council of Iroij by the inclusion of one additional iroij member from Mili Atoll.
 
@@ -78,7 +78,7 @@ Narikrik, Erikub, Jemo, Taka, Bikar, Bokak, Enenkio, Rongrik and Ailinginae shal
 
 19. Proposal No. 21 – To amend Article XI, Section 2 (b) to stringent and prolong the period of resident as one of the citizenship requirements, from 3 to 10 years to read as follows:
 
-(b) that he has been a legal resident in the Republic for not less than 10 years, and is the parent of a child who is a citizen of the Republic or…”[Proposal No. 21 inserted by P.L 2016-09.]
+(b) that he has been a legal resident in the Republic for not less than 10 years, and is the parent of a child who is a citizen of the Republic or…‛[Proposal No. 21 inserted by P.L 2016-09.]
 
 20. Proposal No. 22. – Article I, Section 4 (7): To amend Article I, Section 4 (7) which gives legal protection of witnesses giving evidence against himself, spouse, parent, child, or sibling, etc to read as follows:
 
@@ -96,4 +96,4 @@ a person may be compelled to testify against his or her spouse, parent, child, o
 
 21. Proposal No. 23. - Article VIII, Section 15(2) of the Constitution of the Republic of the Marshall Islands to provide for the Auditor-General the ability to determine all matters relating to the employment of staff to bring the OAG in line with international best practice and United Nations Resolutions. To enable the Auditor-General to responsible for employment and termination of staff, Article VII, Section 15(2) of the Constitutions of the Public Service is amended to read as follows:
 
-“ The Auditor-General may exercise his responsibilities under paragraph (1) of this Section either in person or through Officers who are subordinate to him, acting in accordance with his general or special instruction.”
+‚ The Auditor-General may exercise his responsibilities under paragraph (1) of this Section either in person or through Officers who are subordinate to him, acting in accordance with his general or special instruction.‛

@@ -2,10 +2,10 @@
 
 In this Act, unless the context otherwise requires:
 
-(a) “Committee” means the Pre-Convention Committee established under this Act;
+(a) ‚Committee‛ means the Pre-Convention Committee established under this Act;
 
-(b) “Convention” means the Constitutional Convention established herein;
+(b) ‚Convention‛ means the Constitutional Convention established herein;
 
-(c) “Speaker” means the Speaker of the Nitijela;
+(c) ‚Speaker‛ means the Speaker of the Nitijela;
 
-(d) “President” means the President of the Constitutional Convention.
+(d) ‚President‛ means the President of the Constitutional Convention.
