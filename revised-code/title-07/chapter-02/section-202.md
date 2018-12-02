@@ -28,7 +28,7 @@
 
 (ii) any citizen of the Republic who, although not a resident in the Republic, is domiciled in the Republic and elects coverage under this Chapter before applying for benefits under this Chapter; or
 
-(iii) any non-citizen of the Republic who has been resident in the Republic for at least one year immediately before applying for the benefits under this Chapter.
+(iii) any non-citizen of the Republic who has been resident in the Republic for at least one year immediately before applying for the benefits under this Chapter and contributes to the Health Fund, including his/her spouse, children aged 18 years or younger, and children aged 22 years or younger currently attending college full-time.
 
 Provided however, that “covered persons” does not include persons who are exempt from coverage pursuant to Section 204 of this Chapter. Citizens of the Republic and legal residents of the Republic who are not otherwise eligible for coverage under this Chapter may become covered persons upon payment into the Health Fund of the premiums provided for in Section 220 of this Chapter.
 
@@ -45,6 +45,10 @@ Provided however, that “covered persons” does not include persons who are ex
 (iv) payments made in cash, or any form other than cash, for casual labor not exceeding one week in any month of a quarter, if the work is not performed in the course of the employer’s trade or business. For purposes of this Chapter, earnings shall be computed to the nearest cent.
 
 (l) “Emergency Off-island medical care” means medical care which is obtained by a covered person at an off-island health care facility without the prior approval of the Medical Referral Committee, and which is the result of an emergency which occurs while the covered person is traveling outside of the Republic for a period not exceeding thirty (30) days; provided, however, that emergency off-island medical care shall not include an excluded medical condition. The thirty (30) day limitation does not apply to covered persons who are full-time students enrolled at accredited post-secondary educational institutions outside of the Republic, and covered persons who are serving in the Republic’s Foreign Missions.
+
+(i) Officials travelling abroad exceeding thirty (30) days and funded by the Government shall deposit a non-reimbursable fee of $20.00 into the Health Fund per months.
+
+(ii) Subject to (i) above, any other extended days outside the official travelling shall not be covered under this Act.
 
 (m) “Employee” means any natural person who under the common law rule applicable in determining the employer-employee relationship, has entered into or works under a contract with an employer in any capacity excluding that of an independent contractor whether the contract is expressed or implied, oral or written, requiring the personal execution of any work or labor and includes all employees of the Government, Local Governments, any firm, company, partnership, corporation, association, joint venture, religious organization, or other entity, and all elected officials and self employed persons.
 
@@ -96,7 +100,7 @@ Provided however, that “covered persons” does not include persons who are ex
 
 (xxii) any cases where the patient has repeatedly refused to comply with tests or treatment reasonably prescribed by a local health care facility for the condition for which the referral is sought.
 
-(xxiii) any condition that the Medical Referral Committee designates as an excluded medical condition.
+(xxiii)any condition that the Medical Referral Committee designates as an excluded medical condition.
 
 Provided, however, that the excluded conditions do not apply to the Head of State.
 
@@ -120,9 +124,9 @@ Provided, however, that the excluded conditions do not apply to the Head of Stat
 
 (v) “Medical Referral Committee” means the Committee established by Health Services Board pursuant to Section 208 of this Chapter.
 
-(w) “Minister” means the Minister responsible for Health Services.
+(w) “Minister” means the Minister responsible for Health and Human Services.
 
-(x) “Ministry” means the Ministry of Health Services.
+(x) “Ministry” means the Ministry of Health and Human Services.
 
 (y) “Off-island health care facility” means, any facility which:
 
@@ -136,13 +140,13 @@ Provided, however, that the excluded conditions do not apply to the Head of Stat
 
 (aa) “Pre-paid health maintenance agreement” means an agreement whereby the Health Fund would periodically pay an aggregate amount or a capitation fee to a local or off-island health care facility for the provision of health services for a defined period for all covered persons included in the agreement.
 
-(bb) “Quarter” means, any three-calendar-month period ending on March 31st, June 30th, September 30th and December 31st of any calender year.
+(bb) “Quarter” means, any three-calendar-month period ending on March 31st, June 30th, September 30th and December 31st of any calendar year.
 
 (cc) “Republic” means the Republic of the Marshall Islands.
 
 (dd) “Resident” means any person who has established and maintains a place of abode in the Republic.
 
-(ee) “Secretary” means the Secretary for the ministry responsible for health services.
+(ee) “Secretary” means the Secretary for the ministry responsible for health and Human services.
 
 (ff) “Section 177 Health Care Program” means the health care program established under Article II, Section 1(a) of the Agreement between the Government of the United States and the Government of the Marshall Islands for the Implementation of Section 177 of the Compact of Free Association.
 
@@ -158,4 +162,4 @@ Provided, however, that the excluded conditions do not apply to the Head of Stat
 
 (jj) “Third Party Administrator” means an individual or firm, within or outside the Republic, who is qualified and has been engaged by the Board to perform administrative services for the operation of the Health Fund.
 
-(kk) “Worker” means an employee or a self-employed worker who is a resident of the Republic, or if a citizen of the Republic but not a resident of the Republic is domiciled in the Republic and elects coverage under this Chapter; provided, however, that all persons who are exempt from coverage pursuant to Section 204 of this Chapter are not workers within the meaning of this Subsection. A worker is required to contribute to the Health Fund pursuant to Section 216 of this Chapter. [P.L. 2002-57, §2.]
+(kk) “Worker” means an employee or a self-employed worker who is a resident of the Republic, or if a citizen of the Republic but not a resident of the Republic is domiciled in the Republic and elects coverage under this Chapter; provided, however, that all persons who are exempt from coverage pursuant to Section 204 of this Chapter are not workers within the meaning of this Subsection. A worker is required to contribute to the Health Fund pursuant to Section 216 of this Chapter.[P.L. 2002-57, §2.][P.L 2018-65 (I)(iii) amended)
