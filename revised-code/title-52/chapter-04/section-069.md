@@ -12,7 +12,7 @@
 
 (c) A duly executed proxy shall be irrevocable if it states that it is irrevocable and if, and only as long as, it is coupled with an interest sufficient in law to support an irrevocable power. A proxy may be made irrevocable regardless of whether the interest with which it is coupled is an interest in the stock itself or an interest in the corporation generally.
 
-(2) Signing; period of validity; revocability. Every proxy must be signed by the shareholder or his attorney-in-fact. No proxy shall be valid after the expiration of’ eleven (11) months from the date thereof unless otherwise provided in the proxy. Every proxy shall be revocable at the pleasure of the shareholder executing it, except as otherwise provided in this section.
+(2) Period of validity; revocability. No proxy shall be valid after the expiration of’ eleven (11) months from the date thereof unless otherwise provided in the proxy. Every proxy shall be revocable at the pleasure of the shareholder executing it, except as otherwise provided in this section.
 
 (3) Revocation by death or incompetence of shareholder. The authority of the holder of a proxy to act shall not be revoked by the incompetence or death of the shareholder who executed the proxy unless, before the authority is exercised, written notice of an adjudication of such incompetence or of such death is received by the corporate officer responsible for maintaining the list of shareholders.
 

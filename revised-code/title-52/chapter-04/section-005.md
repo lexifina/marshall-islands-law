@@ -4,7 +4,7 @@
 
 (2) Language. Every instrument shall be in the English language and may be accompanied by a translation, however, the governing language shall be English.
 
-(3) Execution. All instruments shall be signed by an officer or director of the corporation or by a person authorized to sign on behalf of the corporation. Such signature shall be over the printed name and title of the signatory. Any signature on any instrument authorized to be filed with a Registrar of Corporations under this Act may be a facsimile.
+(3) Execution. All instruments shall be signed by an officer or director of the corporation or by a person authorized to sign on behalf of the corporation. Such signature shall be over the printed name and title of the signatory. Any signature on any instrument authorized to be filed with a Registrar of Corporations under this Act may be a facsimile or an electronically transmitted signature.
 
 (4) Acknowledgments. Whenever any provision of this Act requires an instrument to be acknowledged such requirement is satisfied by either:
 
@@ -28,4 +28,4 @@
 
 (a) Any signature of a Registrar or Deputy Registrar of Corporations on any instrument or certificate filed or issued under this Act or the authority granted by this Act may be a facsimile.
 
-(b) Any signature on any instrument authorized to be filed with a Registrar or Deputy Registrar of Corporations under this Act may be a facsimile.[P.L. 1990-91, §1.5, amended by P.L. 1998-73, §5; amended by P.L. 2000-18, §5.]
+(b) Any signature on any instrument authorized to be filed with a Registrar or Deputy Registrar of Corporations under this Act may be a facsimile.[P.L. 1990-91, §1.5, amended by P.L. 1998-73, §5; amended by P.L. 2000-18, §5.][amended by P.L. 2017-52.]

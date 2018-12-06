@@ -4,4 +4,4 @@
 
 (2) Notice of meetings. Unless otherwise provided by the bylaws, regular meetings of the board may be held without notice if the time and place of such meetings are fixed by the bylaws or the board. Special meetings of the board may be called in the manner provided in the bylaws and shall be held upon notice to the directors. The bylaws may prescribe what shall constitute notice of meeting of the board. A notice or waiver of notice need not specify the purpose of any regular or special meeting of the board, unless required by the bylaws.
 
-(3) Waiver of notice. Notice of a meeting need not be given to any director who submits a signed waiver of notice whether before or after the meeting, or who attends the meeting without protesting the lack of notice.[P.L. 1990-91, §6.9.]
+(3) Waiver of notice. Notice of a meeting need not be given to any director who has waived notice in accordance with section 10 of this Act.[P.L. 1990-91, §6.9.][amended by P.L.2017-52.]

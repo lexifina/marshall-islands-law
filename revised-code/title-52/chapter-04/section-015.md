@@ -30,6 +30,8 @@ Every corporation, subject to any limitations provided in this Act or any other 
 
 (n) be a promoter, incorporator, partner, member, associate, or manager of any partnership, corporation, joint venture, trust or other enterprise;
 
-(o) domicile, redomicile, domesticate, file or register itself, or move or transfer its place or sit us of initial or subsequent registration, domicile, siege social or sitz or any other equivalent thereto from or to any place and to continue as a corporation of any place; and
+(o) renounce, in its articles of incorporation or by action of its board of directors, any interest or expectancy of the corporation in, or in being offered an opportunity to participate in, specific business or specified classes or categories of business opportunities that are presented to the corporation or one (1) or more of its officers, directors or shareholders;
 
-(p) have and exercise all powers necessary or convenient to effect any or all of the purposes for which the corporation is formed.[P.L. 1990-91, §2.2.]
+(p) domicile, redomicile, domesticate, file or register itself, or move or transfer its place or sit us of initial or subsequent registration, domicile, siege social or sitz or any other equivalent thereto from or to any place and to continue as a corporation of any place; and
+
+(q) have and exercise all powers necessary or convenient to effect any or all of the purposes for which the corporation is formed.[P.L. 1990-91, §2.2.][para (o) inserted by P.L.2017-52.]

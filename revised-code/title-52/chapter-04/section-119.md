@@ -22,10 +22,4 @@
 
 (i) the title(s), or if other than an officer of the entity, the basis of the authority of the person(s) executing the document.
 
-(3) Filing; effective date. Each application and any other document required or allowed to be filed pursuant to this division shall be filed in accordance with the provisions of section 5 of this Act, except as hereinafter provided:
-
-(a) filing of the application or document along with payment or evidence of payment of required fees shall take effect upon endorsement by the office of the Maritime Administrator of the Republic who shall endorse the document as provided by section 5(5) of this Act, and cause the original copy to be submitted to the appropriate Registrar of Corporations for indexing and retention with the permanent records of that Registry;
-
-(b) acknowledgment of an application or document may be performed pursuant to the provisions of section 5(4) of this Act, or by the Maritime Administrator of the Republic; and
-
-(c) the applicant is registered and qualified as a foreign maritime entity as of the filing date endorsed by the Maritime Administrator of the Republic.[P.L. 1990- 91, §13.1.]
+(3) Filing Each application and any other document required permitted to be filed pursuant to this division shall be filed in accordance with the provisions of section 5 of this Act.: [P.L. 1990- 91, §13.1.][amended by P.L.2017- 52.]

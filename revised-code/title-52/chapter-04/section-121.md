@@ -14,4 +14,4 @@
 
 (e) ability of the entity to sue or be sued.
 
-Notice shall consist of filing with the Registrar or Deputy Registrar of Corporations or the Maritime Administrator of the Republic, in accordance with section 5 of this Act, a certified copy of the document filed with the jurisdiction of creation. If such amendment is in a foreign language, a translation thereof into English certified by a translator shall be attached.[P.L. 1990- 91, §13.3.]
+Notice shall consist of filing with the Registrar or Deputy Registrar of Corporations in accordance with section 5 of this Act, a certified copy of the document filed with the jurisdiction of creation. If such amendment is in a foreign language, a translation thereof into English certified by a translator shall be attached.[P.L. 1990- 91, §13.3.]

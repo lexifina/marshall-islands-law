@@ -14,4 +14,4 @@
 
 (e) for a foreign maritime entity to maintain a registered agent and registered address or carry on activities authorized by section 120 of this Act; or
 
-(f) engaging in any activity which may be conducted by a non-resident domestic corporation as set forth in section 2(o) of this Act.[P.L. 1990-91, §12.1.]
+(f) engaging in any activity which may be conducted by a non-resident domestic corporation as set forth in section 2(q) of this Act.[P.L. 1990-91, §12.1.][amended by P.L.2017-52.]
