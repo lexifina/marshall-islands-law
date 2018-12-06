@@ -2,7 +2,9 @@
 
 (1) Requirement. Whenever under the provisions of this Act shareholders are required or permitted to take any action at a meeting, written notice shall state the place, date and hour of the meeting and, unless it is the annual meeting, indicate that it is being issued by or at the direction of the person or persons calling the meeting. Notice of a special meeting shall also state the purpose for which the meeting is called.
 
-(2) Manner of giving notice to registered shareholders. A copy of the notice of any meeting shall be given personally or sent by mail, telegraph, cablegram, telex or teleprinter, not less than fifteen (15) nor more than sixty (60) days before the date of the meeting, to each registered shareholder entitled to vote at such meeting. If mailed, such notice is given when deposited in the mail, directed to the shareholder at his address as it appears on the record of shareholders, or, if he shall have filed with the secretary of the corporation a written request that notices to him be mailed to some other address, then directed to him at such other address.
+(2) Manner of giving notice to registered shareholders. A copy of the notice of any meeting shall be given personally or sent by mail or by electronic transmission, not less than fifteen (15) nor more than sixty
+
+(60) days before the date of the meeting, to each registered shareholder entitled to vote at such meeting. If mailed, such notice is given when deposited in the mail, directed to the shareholder at his address as it appears on the record of shareholders, or, if he shall have filed with the secretary of the corporation a written request that notices to him be mailed to some other address, then directed to him at such other address.
 
 (3) Manner of giving notice to bearer shareholders. Notice of any meeting shall be given to shareholders of bearer shares, subject to the provisions of section 42 of this Act, in accordance with the provisions of section 1l of this Act. The notice shall include a statement of the conditions under which shareholders may attend the meeting and exercise the right to vote.
 
