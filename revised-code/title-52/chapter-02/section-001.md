@@ -32,8 +32,10 @@ As used in this Act, unless the context otherwise requires, the term:
 
 (15) “property” means all property, real, personal or mixed, tangible or intangible, or any interest therein;
 
-(16) “Registrar of Corporations” means the Registrar of domestic partnerships. The Registrar for resident partnerships is the Registrar of Corporations responsible for resident domestic and authorized foreign corporations.The Registrar for non-resident partnerships is The Trust Company of the Marshall Islands, Inc;
+(16) “publicly-traded company” means a company with equity securities that are listed (i) on a securities exchange, (ii) on an automated quotation system or (iii) otherwise on a regulated securities or commodities market that is subject to disclosure requirements consistent with international standards which ensure adequate transparency of ownership information, or that is formed in contemplation of becoming so publicly traded or listed and shall be so publicly traded or listed within 364 days of the company’s formation, and shall include all direct and indirect subsidiaries thereof. An entity is a subsidiary of another entity if (i) the parent holds, directly or indirectly, a beneficial interest in a majority or more of the shares, or a majority or more of the voting rights, in the subsidiary or (ii) such entity is consolidated in the financial statements of the parent that are publicly available or will be made publicly available within 364 days;
 
-(17) “resident domestic partnership”means a domestic partnership doing business in the Republic of the Marshall Islands;
+(17) “Registrar of Corporations” means the Registrar of domestic partnerships. The Registrar for resident partnerships is the Registrar of Corporations responsible for resident domestic and authorized foreign corporations. The Registrar for non-resident partnerships is The Trust Company of the Marshall Islands, Inc;
 
-(18) “transfer” includes an assignment, conveyance, lease, mortgage, deed, and encumbrance.[P.L. 2005-28, §1.]
+(18) “resident domestic partnership”means a domestic partnership doing business in the Republic of the Marshall Islands;
+
+(19) “transfer” includes an assignment, conveyance, lease, mortgage, deed, and encumbrance.[P.L. 2005-28, §1.]
