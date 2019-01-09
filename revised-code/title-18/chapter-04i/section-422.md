@@ -26,4 +26,4 @@ is guilty of a disciplinary offence and is liable as specified in this Section.
 
 (a) where the offence relates to his duties, be dismissed from the Corps and non-payment of his termination payment; or
 
-(b) where the offence does not relate to his duties, be dismissed from the Corps and non-payment of his termination payment if the Manager, subject to approval from the Board, deems it fit to do so.
+(b) where the offence does not relate to his duties, be dismissed from the Corps and non-payment of his termination payment if the Manager, subject to approval from the College of the Marshall Islands, deems it fit to do so.
