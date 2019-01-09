@@ -2,7 +2,7 @@
 
 (1) The Youth Service Corps Fund is hereby established as a special revenue account within the National Treasury and under the control and supervision of the Ministry of Finance, which must provide for its administration in accordance with the Financial Management Act of 1990.
 
-(2) The Corps may charge for services it provides at such rates as determined by the Board.
+(2) The Corps may charge for services it provides at such rates as determined by the College of the Marshall Islands.
 
 (3) The sources of the Fund shall consist of –
 
@@ -32,12 +32,12 @@
 
 (a) in payment of discharge of expenses, obligations and liabilities of the Corps;
 
-(b) in payment of the compensation of Board members should such compensation by determined by the Cabinet as per Section 10;
+(b) in payment of the compensation of College of the Marshall Islands should such compensation by determined by the Cabinet as per Section 10;
 
 (c) in payment of remuneration of employees of the Corps;
 
 (d) in payment of remuneration of Corps members; and
 
-(e) for such other purposes consistent with the functions of the Corps as determined by the Board.
+(e) for such other purposes consistent with the functions of the Corps as determined by the College of the Marshall Islands.
 
 (8) The Secretary of Finance shall maintain proper accounts and records of the Fund, and the accounts are to be provided to the Nitijela by the Minister of Finance pursuant to Article VIII, Section 5(4), of the Constitution.

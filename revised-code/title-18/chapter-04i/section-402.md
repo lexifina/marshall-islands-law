@@ -4,6 +4,8 @@ In this Chapter, unless the context requires:
 
 “Act” shall mean this Youth Service Corp Act 2016;
 
+“College of the Marshall Islands” shall mean the College established under Section 2014 of the College of the Marshall Islands Act of 1992;
+
 “Corps” shall mean the Youth Services Corps established under this Act;
 
 “Member” shall mean youth aged 20-25 years serving in the Corps;

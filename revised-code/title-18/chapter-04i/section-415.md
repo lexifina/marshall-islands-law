@@ -18,7 +18,7 @@
 
 (f) participation in community-approved projects involving local governments such as cleaning, building and maintaining roads and airports; and
 
-(g) such other tasks designated by the Board.
+(g) such other tasks designated by the College of the Marshall Islands.
 
 (4) Provision of assistance to the National Disaster Committee.
 
