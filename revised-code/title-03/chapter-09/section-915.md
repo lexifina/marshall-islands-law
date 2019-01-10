@@ -10,4 +10,4 @@
 
 (5) Any subpoena issued under this Section shall not be made public by the Auditor-General, or any officer or employee of his office, nor shall any documents provided under this Section be made public until such time as it is necessary for the Auditor-General to do so in the performance of his duties.
 
-(6) The provisions of Subsections (3), (4) and (5) of this Section shall apply to Sections 916, 917 and 918 of this Chapter . [P.L. 1986-25, §15.]
+(6) The provisions of Subsections (3), (4) and (5) of this Section shall apply to Sections 916, 917 and 918 of this Chapter .[P.L. 1986-25, §15.]
