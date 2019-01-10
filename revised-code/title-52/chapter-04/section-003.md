@@ -9,3 +9,5 @@
 (4) Joint ventures. Any business venture carried on by two or more corporations as partners shall be governed by the Revised Partnership Act (52 MIRC Part II).
 
 (5) Nature of business permitted; powers. A non-resident domestic corporation may carry on any lawful business, purpose or activity with the exception of the business of granting policies of insurance or assuming insurance risks, trust services or banking. [Part II]P.L. 1990-91, §1.3; reference to “Act” in the parenthetical note was changed to “Part” for clarity][New subsection (5) added by P.L. 2005-27.]
+
+(6) Regulation by foreign authorities. Every non-resident domestic corporation that carries out activities without the Republic which would be regulated under the Banking Act 1987 (17 MIRC, Chapter 1) or the regulations promulgated thereunder if carried out within the Republic shall be regulated by the relevant authorities in the jurisdiction(s) in which the corporation carries out these activities and shall comply with the laws, regulations, and licensing requirements of such jurisdiction(s).[new subsection added by P.L. 2018-100.]
