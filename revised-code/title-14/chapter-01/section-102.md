@@ -1,4 +1,4 @@
-# §102. The Marshall Islands Scholarship Grand and Loan Board; creationand function.
+# §102. The Marshall Islands Scholarship Grand and Loan Board; creation and function.
 
 (1) There is hereby created the Marshall Islands Scholarship Grant and Loan Board, hereinafter referred to as “the Board.”
 
