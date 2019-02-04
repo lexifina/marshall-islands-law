@@ -20,4 +20,4 @@
 
 (c) the appointment had ceased to have effect; or
 
-(d) the occasion to act had not arisen or had ceased. [amended subsection (3) by P.L 2016-04] [this section is amended by P.L 2016-41ND1)
+(d) the occasion to act had not arisen or had ceased. [amended subsection (3) by P.L 2016-04] [this section is amended by P.L 2016-24)
