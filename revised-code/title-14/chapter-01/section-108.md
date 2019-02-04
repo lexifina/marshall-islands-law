@@ -14,7 +14,7 @@
 
 (4) Scholarship grants, instead of loans, may be awarded to qualified students who pursue agreed post-college graduate and other programs within the priorities established pursuant to Section 106(h) of this Chapter.
 
-(5) No scholarship assistance grant or loan shall be awarded to any applicant, unless he expressly agrees to return to the Republic within six (6) months after completion of his scholastic efforts, and shall reside in the Republic for a period of not less than one year for every two (2) academic years in which he received a scholarship assistance grant or loan pursuant to this Chapter. Scholastic effort shall be deemed complete if the recipient fails to enroll in and continued his agreed scholastic program at the next succeeding regular semester of school.
+(5) No scholarship assistance grant or loan shall be awarded to any applicant, unless he expressly agrees to return to the Republic within three (3) months after attaining of his bachelor’s degree or post-graduate degree(s) depending on his scholastic interest, and shall reside and work in the Republic for a period of not less than one year for every one (1) academic years in which he received a scholarship assistance grant or loan pursuant to this Chapter. Scholastic effort shall be deemed complete if the recipient fails to enroll in and continued his agreed scholastic program at the next succeeding regular semester of school.
 
 (6) Failure to return to and reside in the Republic, as required by Subsection (5) of this Section, shall constitute a default of the terms of the loan or grant and shall be subject to repayment to the Government of the Marshall Islands.
 

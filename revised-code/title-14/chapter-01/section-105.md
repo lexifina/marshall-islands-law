@@ -1,6 +1,6 @@
 # §105. Secretary of the Board.
 
-The Secretary of the Board shall be a member of the Public Service. The Secretary shall:
+The Secretary of the Board and staff shall be a member of the Public School System and no longer be hired by or responsible to the Public Service Commission. The Secretary shall:
 
 (a) administer the routine business of the Board;
 
@@ -14,4 +14,4 @@ The Secretary of the Board shall be a member of the Public Service. The Secretar
 
 (f) act as liaison between the Board, the scholarship assistance recipients, and the respective persons and institutions to whom scholarship assistance funds are ultimately paid;
 
-(g) assist each scholarship assistance recipient, by whatever means at his disposal, to assure that each recipient is not unduly distracted from achieving scholastic success, and in the case of recipients of scholarship assistance loans, that each recipient understands and fulfills his obligation to repay the loan.[MI. Code (1975), §6.204, codified by P.L. 1979-1 9, §4.]
+(g) assist each scholarship assistance recipient, by whatever means at his disposal, to assure that each recipient is not unduly distracted from achieving scholastic success, and in the case of recipients of scholarship assistance loans, that each recipient understands and fulfils his obligation to repay the loan.[MI. Code (1975), §6.204, codified by P.L. 1979-1 9, §4.][amended by 2017-33].
