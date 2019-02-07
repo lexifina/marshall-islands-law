@@ -8,4 +8,4 @@
 
 (c) the property purchased with money from the Fund.
 
-(2) The accounts and records referred to in Subsection (1) of this Section are subject to audit under Article VIII, Section 15 of the Constitution. [P.L. 1989-70, §5.]
+(2) The accounts and records referred to in Subsection (1) of this Section are subject to audit under Article VIII, Section 15 of the Constitution.[P.L. 1989-70, §5.]
