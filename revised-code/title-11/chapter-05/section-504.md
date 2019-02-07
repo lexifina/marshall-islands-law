@@ -15,3 +15,5 @@
 (3) No money shall also be withdrawn from the Fund to defray personnel and other similar costs or expenses.
 
 (4) Secretary for the Ministry of Public Works shall prepare in advance for each fiscal year, for the approval of the Minister of Public Works, a budget shall be forwarded to the Secretary of Finance to guide him in the proper administration of the Fund.
+
+(5) The Secretary of Finance shall deposit into the Marshall Islands General Fund any sum of money in excess $200,000 from all collections made under Section (1) (a) (b) (c) during a fiscal year. [§2 inserted by P.L.2018-81].
