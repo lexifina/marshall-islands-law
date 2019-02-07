@@ -6,4 +6,4 @@
 
 (3) The funds from the special account shall be used purposely for development projects within Majuro Atoll other than for salaries or purchase of vehicles and other related items.
 
-(4) The Secretary of Finance shall maintain and keep records of the Majuro Special account. [new section inserted by P.L. 2010-44][Amended by P.L.2013-13].
+(4) The Secretary of Finance shall maintain and keep records of the Majuro Special account.
