@@ -24,9 +24,7 @@
 
 (9) All claims commenced under this Section shall initially be submitted by the Special Tribunal to mediation pursuant to Section 130 of this Chapter.
 
-Notwithstanding the foregoing, the Special Tribunal may stay the proceedings at any time prior to submission of the dispute to mediation to afford the LDA an opportunity to promulgate and publish a new distribution scheme. (The Special Tribunal may reinstate proceedings at any time.)
-
-Upon the promulgation and publication of a proposed new and materially different distribution scheme, the Special Tribunal shall dismiss all claims pending against the LDA challenging the replaced scheme. Distributions under the proposed scheme are controlled by Section 112 of this Chapter.
+Notwithstanding the foregoing, the Special Tribunal may stay the proceedings at any time prior to submission of the dispute to mediation to afford the LDA an opportunity to promulgate and publish a new distribution scheme. (The Special Tribunal may reinstate proceedings at any time.) Upon the promulgation and publication of a proposed new and materially different distribution scheme, the Special Tribunal shall dismiss all claims pending against the LDA challenging the replaced scheme. Distributions under the proposed scheme are controlled by Section 112 of this Chapter.
 
 (10) Should mediation under Sections 124(9) and 130 of this Chapter terminate without agreement, then the dispute shall be resolved by the Tribunal pursuant to Section 131 of this Chapter. The claimant must prove by a preponderance of the evidence that the distribution scheme is unfair or inequitable.
 
