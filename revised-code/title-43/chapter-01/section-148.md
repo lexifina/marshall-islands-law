@@ -16,6 +16,6 @@
 
 (3) A removal order shall inform the subject person that he or she must voluntarily depart from the Republic within 14 calendar days from the date of service of the order.
 
-(4) Any person unlawfully in the Republic under subsection (1)(a)(i) may, within 14 days of being served of a removal order, appeal that order under section 171. Failure to file an appeal shall result in the person named in the order being removed from the Republic according to the procedures set out in the Act.
+(4) Any person unlawfully in the Republic under subsection (1)(a)(i) may, within 14 days of being served of a removal order, appeal that order under section 171.Failure to file an appeal shall result in the person named in the order being removed from the Republic according to the procedures set out in the Act.
 
 (5) Nothing in this Part shall be construed as preventing voluntary departure from the Republic at any time before or after the removal order is made and served.

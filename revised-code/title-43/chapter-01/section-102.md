@@ -52,7 +52,7 @@
 
 (r) “Government” means the Government of the Republic of the Marshall Islands;
 
-(s) “Government immigration policy” means the policy of the Government in relation to visas and permits that has been reduced to writing and certified by the President and the Clerk of the Cabinet as Government immigration policy. Any such policy shall take effect from the date specified;
+(s) “Government immigration policy” means the policy of the Government in relation to visas and permits that has been reduced to writing and certified by the President and the Clerk of the Cabinet as Government immigration policy.Any such policy shall take effect from the date specified;
 
 (t) “Holder” in relation to a visa or permit issued or granted under this Chapter, means the person in respect of whom the visa or permit is issued or granted; in relation to a passport, means the person to whom the passport belongs;
 
