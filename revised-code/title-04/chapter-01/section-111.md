@@ -6,4 +6,4 @@
 
 (3) If at the end of the period of six (6) months, or such longer period as the Minister allows, after the effective date of this Chapter a constitution has not been adopted and approved in accordance with Subsections (1) and (2) of this Section, the provisions of the Schedule appearing at the end of this Chapter shall be deemed to be the constitution, subject to such modifications to meet local requirements as the Minister, after consultation with the Attorney-General, by order determines. [P.L. 1981-2, §11.]
 
-DIVISION 2 - MINIMUM REQUIREMENTS OF THE CONSTITUTION
+DIVISION 2-MINIMUM REQUIREMENTS OF THE CONSTITUTION
