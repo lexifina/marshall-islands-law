@@ -24,10 +24,12 @@
 
 (k) the spouse or any dependent child of any person referred to under the foregoing subparagraphs (a) to (i).
 
-(2) Except as otherwise directed by the Division, all exempt persons under subsections 1(a), 1(b), 1(c), 1(d) and 1(e), 1(i) and 1(k) must present the following documents before being issued with a permit to enter the Republic:
+(2) Citizens of countries with which the Republic has visa waiver agreements shall be granted such waivers for the period specified in said agreements.
+
+(3) Except as otherwise directed by the Division, all exempt persons under subsections 1(a), 1(b), 1(c), 1(d) and 1(e), 1(i) and 1(k) must present the following documents before being issued with a permit to enter the Republic:
 
 (a) a valid medical certificate showing clearance from HIV/Aids or tuberculosis or any other contagious disease as notified by the Ministry of Health from time to time; or
 
 (b) a police clearance showing that the person does not have any criminal conviction for an offence punishable by imprisonment for a term of 12 months or more.
 
-(3) Notwithstanding the exemptions granted to persons in subsection (1), exempt persons will be subject to immigration clearance procedures upon arrival and departure from the Republic. Exempt persons shall be refused entry into the Republic if they are found to be ineligible for an entry permit under section 114 of the Chapter .
+(4) Notwithstanding the exemptions granted to persons in subsection (1), exempt persons will be subject to immigration clearance procedures upon arrival and departure from the Republic. Exempt persons shall be refused entry into the Republic if they are found to be ineligible for an entry permit under section 114 of the Chapter. [Subsection 2 is inserted by P.L 2017-37.]

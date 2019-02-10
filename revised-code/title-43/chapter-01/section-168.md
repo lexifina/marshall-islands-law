@@ -28,4 +28,4 @@
 
 (ii) taking into account the circumstances of the case, making any other order as the Judge deems appropriate.
 
-(3) Any person who fails to comply with the order of a Judge under sections 2(a), 2(b) and 2(c)(ii), shall be immediately arrested and within 24 hours of the arrest, be taken before a High Court Judge. The Judge shall consider the reasons for the non-compliance, and make such order as the Judge deems necessary, to facilitate the person’s removal from the Republic.
+(3) Any person who fails to comply with the order of a Judge under sections 2(a), 2(b) and 2(c)(ii), shall be immediately arrested and within 24 hours of the arrest, be taken before a High Court Judge.The Judge shall consider the reasons for the non-compliance, and make such order as the Judge deems necessary, to facilitate the person’s removal from the Republic.

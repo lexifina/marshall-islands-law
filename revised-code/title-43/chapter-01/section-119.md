@@ -2,7 +2,7 @@
 
 (1) Subject to subsection (4) of this section, all members of a fishing or commercial vessel, shall be prohibited from going on land between the curfew hours of 10.00pm to 6.00am each day, or at such other times as prescribed by the Minister from time to time.
 
-(2) The curfew stated in subsection (1) shall not ordinarily apply to officers of the vessel, provided however that officers must still comply with the requirement to present a valid medical certificate at the time of arrival. For good reason, and if in the public interest, the Division may apply the curfew to officers of any vessel.
+(2) The curfew stated in subsection (1) shall not ordinarily apply to officers of the vessel, provided however that officers must still comply with the requirement to present a valid medical certificate at the time of arrival.For good reason, and if in the public interest, the Division may apply the curfew to officers of any vessel.
 
 (3) A member of a crew may apply to the Director for an exemption from curfew upon presenting evidence that:
 
