@@ -2,9 +2,9 @@
 
 (1) In accordance with Article IV, Section 5 of the Constitution of the Marshall Islands every eligible voter who has attained the age of twenty-one (21) years is qualified to be a candidate for election as a member of the Nitijela for any electoral district, but no person may in any election, be a candidate in more than one electoral district.
 
-(2) In accordance with Article IV Section 5 of the Constitution of the Marshall Islands, every employee of the Public Service, including the State-Owned Enterprises, the Public School and the Justice who becomes a candidate for election as a member of Nitijela shall be granted leave of absence. That leave of absence shall commence on the closing date of nomination pursuant to Section 146(1) of this Act. If any Public Service employee, including the State-Owned Enterprises, the Public School and the Justice employee is declared elected as a member of Nitijela, he shall be deemed to have resigned from his employment in the Public Service.
+(2) In accordance with Article IV Section 5 of the Constitution of the Marshall Islands, every employee of the Public Service, including the State-Owned Enterprises, the Public School System and the Justice (Marshall Islands Police Department) who becomes a candidate for election as a member of Nitijela shall be granted leave of absence. That leave of absence shall commence three months prior to the date of election. If any Public Service employee, including the State- Owned Enterprises, the Public School System and Justice (Marshall Islands Police Department) employee is declared elected as a member of Nitijela, he shall be deemed to have resigned from his employment in the Public Service provided in this Section.
 
-(3) If any Confirmed Public Official stands for election as a member of Nitijela, he shall be deemed to have resigned his office. That resignation shall be deemed to take effect on the date that the candidate certifies to the Chief Electoral Officer in the certificate prescribed by Section 145(1)(c) that he is willing and qualified to stand for election.
+(3) If any politically appointed Public Official stands for election as a member of Nitijela, he shall be deemed to have resigned his office. That resignation shall be deemed to take effect three (3) months prior to the election date pursuant to Section 108(2).
 
 (4) For the purposes of subsection (3), Public Official means:
 
@@ -22,4 +22,4 @@
 
 (5) A mayor or councilman of a local government who stands for election as a member of the Nitijela in a special election shall be deemed to have resigned from his office.
 
-[P.L. 1980-20, §8, amended by P.L. 1995-122, §5.][P.L. 1995-122 added subsection 4(a) and it referred to “any judge of the Supreme Court or of the High Court”. However. P.L. 1997-42, §5 specifically refers to the Superior Court, a court which does not exist in the RMI. This appears to a typographical error.] [Leave of absence period is reduced by P.L. 2016 – 11]
+[P.L. 1980-20, §8, amended by P.L. 1995-122, §5.][P.L. 1995-122 added subsection 4(a) and it referred to “any judge of the Supreme Court or of the High Court”. However. P.L. 1997-42, §5 specifically refers to the Superior Court, a court which does not exist in the RMI. This appears to a typographical error.] [Leave of absence period is reduced by P.L. 2016 – 11][amended by P.L 2018-84]
