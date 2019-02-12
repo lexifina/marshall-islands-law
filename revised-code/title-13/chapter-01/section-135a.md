@@ -16,6 +16,6 @@
 
 (6) For the purposes of this Section:
 
-“funeral procession” means two or more vehicles accompanying the hearse or traveling to the church, chapel, cemetery, or other location at which the funeral service is held, or the deceased is buried or both.
+“funeral procession” means two or more vehicles accompanying the hearse or travelling to the church, chapel, cemetery, or other location at which the funeral service is held, or the deceased is buried or both.
 
 “hearse” refers to the vehicle used for transporting or carrying the deceased person. [ P.L. 2010-46, §35A]
