@@ -8,8 +8,8 @@
 
 (2) shall be promulgated in accordance with the Administrative Procedures Act, 1979.
 
-(4) If a person elects to do so, he or she may pay the fine directly to the [court]within 14 days of receiving the citation notice from a police officer.The court shall immediately issue a receipt and notify the police prosecutor that the fine has been paid, at which time the traffic citation against that person will be cancelled.
+(4) If a person elects to do so, he or she may pay the fine directly to the [court]within 14 days of receiving the citation notice from a police officer. The court shall immediately issue a receipt and notify the police prosecutor that the fine has been paid, at which time the traffic citation against that person will be cancelled.
 
 (5) Where a person does not elect to pay a fine, the traffic citation will be referred to the court in the usual manner.
 
-(6) A citation notice under this section shall be in a prescribed form approved bythe Minister. [New section inserted by P.L. 2007-96.][Amended by P.L.2013- 27]
+(6) A citation notice under this section shall be in a prescribed form approved by the Minister. [New section inserted by P.L. 2007-96.][Amended by P.L.2013- 27]

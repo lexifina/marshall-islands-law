@@ -40,7 +40,7 @@ In this Chapter, unless the context otherwise requires:
 
 (q) “Public Motor Vehicle” refers to:
 
-(i) any motor vehicle of a capacity of ten (10) or more passengersused for conveying school children to and from school; or
+(i) any motor vehicle of a capacity of ten (10) or more passengers used for conveying school children to and from school; or
 
 (ii) any motor vehicle in use as a passenger-carrying conveyance for hire or for a fare.
 

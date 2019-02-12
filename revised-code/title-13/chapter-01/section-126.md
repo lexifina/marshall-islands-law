@@ -10,16 +10,16 @@
 
 (2) Every chauffeur’s license issued shall be valid for a period of one year unless suspended or revoked as provided in this Part.
 
-(3) In addition to the provisions of subsections (1) and (2) above, an applicant for a chauffeur’s license is hereby required to attach to his application, a certification by aphysician that the applicant has been examined and that he or she is not suffering from anycommunicable diseases, including tuberculosis (TB). This certification is required both atthe initial application for a chauffeur’s licenseas well as for the renewal of such license. Nochauffeur’s license shall be issued or renewed where:
+(3) In addition to the provisions of subsections (1) and (2) above, an applicant for a chauffeur’s license is hereby required to attach to his application, a certification by a physician that the applicant has been examined and that he or she is not suffering from any communicable diseases, including tuberculosis (TB). This certification is required both at the initial application for a chauffeur’s license as well as for the renewal of such license. No chauffeur’s license shall be issued or renewed where:
 
-(a) the applicant fails to attach the certificationrequired under subsection (3) above; or
+(a) the applicant fails to attach the certification required under subsection (3) above; or
 
 (b) the applicant has been certified as suffering from a communicable disease, including Tuberculosis (TB).
 
-(4) All persons who were issued chauffeur’s licenses prior to the effective date of this Act areherebyrequired to undergo a medical examination within 21 days after the effective date of this Act, and to submit a certification of the examination to the Chief of Police. The Chief of Police shallrevoke or withdraw a chauffeur’s license:
+(4) All persons who were issued chauffeur’s licenses prior to the effective date of this Act are hereby required to undergo a medical examination within 21 days after the effective date of this Act, and to submit a certification of the examination to the Chief of Police. The Chief of Police shall revoke or withdraw a chauffeur’s license:
 
 (a) for failure to comply with this subsection; or
 
-(b) if the person is certified as suffering from a communicable disease,includingTuberculosis (TB).
+(b) if the person is certified as suffering from a communicable disease, including Tuberculosis (TB).
 
-(5) “Communicable disease”as used herein includes those enumerated by the WorldHealth Organization, the Center for Disease Control, and the Health Services of the SouthPacific Commission in their epidemiological reporting system, and any other diseasesdeclared to be communicable diseases by the Secretary of Health Services.[P.L. 1986-5, §26., [Amended by P.L. 2004-18]
+(5) “Communicable disease “as used herein includes those enumerated by the World Health Organization, the Center for Disease Control, and the Health Services of the South Pacific Commission in their epidemiological reporting system, and any other diseases declared to be communicable diseases by the Secretary of Health Services.[P.L. 1986-5, §26., [Amended by P.L. 2004-18]
