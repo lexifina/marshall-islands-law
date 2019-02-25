@@ -6,7 +6,7 @@ CHAPTER 6 - NATIONAL TRAINING COUNCIL
 
 AN ACT
 
-Commencement: October 15, 1991 Source: P.L. 1991-140 Amended By: P.L. 2000-21 P.L. 2005-39
+Commencement: October 15, 1991 Source: P.L. 1991-140 Amended By: P.L. 2000-21 P.L.2005-39 P.L.2015-47
 
 PART I - PRELIMINARY
 
