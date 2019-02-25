@@ -22,4 +22,4 @@
 
 (h) One member representing Ebeye who shall be appointed by the Kwajalein Leadership.
 
-(2) The Chairperson of the Council shall be appointed by the Cabinet.
+(2) The Chairperson of the Council shall be appointed by the Cabinet.[paragraphs c,d,e,f,g,h are inserted by P.L.2015-47].
