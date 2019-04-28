@@ -4,9 +4,7 @@
 
 (b) The foregoing option shall be in addition to, and not in lieu of, any other rights, including the right to specific performance, that the limited partnership may have against such partner under the partnership agreement or applicable law.
 
-(2) (a) Unless otherwise provided in the partnership agreement, the obligation of a partner to make a contribution or return money or other property paid or distributed in violation of this Act may be compromised only by consent of all the partners.
-
-Notwithstanding the compromise, a creditor of a limited partnership who extends credit, after the entering into of a partnership agreement or an amendment thereto which, in either case, reflects the obligation, and before the amendment thereof to reflect the compromise, may enforce the original obligation to the extent that, in extending credit, the creditor reasonably relied on the obligation of a partner to make a contribution or return.
+(2) (a) Unless otherwise provided in the partnership agreement, the obligation of a partner to make a contribution or return money or other property paid or distributed in violation of this Act may be compromised only by consent of all the partners. Notwithstanding the compromise, a creditor of a limited partnership who extends credit, after the entering into of a partnership agreement or an amendment thereto which, in either case, reflects the obligation, and before the amendment thereof to reflect the compromise, may enforce the original obligation to the extent that, in extending credit, the creditor reasonably relied on the obligation of a partner to make a contribution or return.
 
 (b) A conditional obligation of a partner to make a contribution or return money or other property to a limited partnership may not be enforced unless the conditions to the obligation have been satisfied or waived as to or by such partner. Conditional obligations include contributions payable upon a discretionary call of a limited partnership or a general partner prior to the time the call occurs.
 
