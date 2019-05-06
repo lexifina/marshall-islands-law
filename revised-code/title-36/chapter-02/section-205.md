@@ -16,8 +16,8 @@
 
 (f) proposals for ownership and management by the citizens of the Republic;
 
-(g) proposals to give employment preferences to citizens of the Republic and to train citizens of the Republic for positions in management and at other levels;
+(g) proposals to give employment preferences to citizens of the Republic and to train citizens of the Republic for positions in management and at other levels in conformity with the Labor (Non-Resident) Act;
 
 (h) anticipated capital contributions, revenue and expenditure for the first three (3) years of operation; and
 
-(i) any other information the Cabinet deems necessary or appropriate.[P.L.1990-99, §5, amended by P.L. 1993-37, §1. Modified by P.L.2000-5 §5(6).]
+(i) any other information the Cabinet deems necessary or appropriate.[P.L.1990-99, §5, amended by P.L. 1993-37, §1. Modified by P.L.2000-5 §5(6).][amended by P.L.2019-102].
