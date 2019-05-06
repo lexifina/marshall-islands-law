@@ -6,9 +6,15 @@
 
 (i) a customs officer;
 
-(ii) an immigration officer; or
+(ii) an immigration officer;
 
 (iii) a police officer:
+
+(iv) a quarantine officer;
+
+(v) an official from the Banking Commission; or
+
+(vi) an official from the Postal Services Authority.
 
 duly appointed under the applicable laws of the Republic of the Marshall islands:
 
@@ -41,3 +47,5 @@ duly appointed under the applicable laws of the Republic of the Marshall islands
 (h) “Minimum amount” means the amount set by the Minister of Finance by Order, subject to annulment by the Nitijela, as being the minimum sum which can be seized pursuant to powers of seizure as set out in this Chapter ;
 
 (i) “Mixed currency” means recoverable currency which is mixed with any other currency.
+
+(j) “person” means any individual, entity, corporation, partnership or anybody incorporate or unincorporated and includes every director, manager, agent or secretary of such person.[para (a) increase the composition of authorized Officers, and para (j) inserted by P.L.2019-101].

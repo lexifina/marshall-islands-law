@@ -6,7 +6,7 @@ CHAPTER 2 - CURRENCY DECLARATION
 
 AN ACT to provide for the seizure, detention or forfeiture of currency which is derived from, or intended to be used in criminal conduct.
 
-Commencement: May 11, 2015 Source: P.L. 2009-29
+Commencement: May 11, 2009 Source: P.L. 2009-29 P.L. 2019-101
 
 PART I - PRELIMINARY
 
@@ -17,4 +17,4 @@ PART I - PRELIMINARY
 - PART IV - INTEREST AND RELEASE OF CURRENCY
 - PART V - FORFEITURE AND APPEAL
 - PART VI - DETERMINATIONS BY COURT
-- PART VII - MISCELLANEOUS
+- PART VII – RECOVERABLE CURRENCY & IMMUNITY
