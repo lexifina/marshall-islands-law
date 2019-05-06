@@ -1,4 +1,4 @@
-# §215. Matters relating to recoverable currency.
+# §215. Recoverable currency.
 
 (1) Currency is recoverable currency if it is obtained through unlawful conduct.
 
