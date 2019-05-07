@@ -1,9 +1,3 @@
-# §81. Shareholders’ right to inspect books and records.
+# §81. Delegation of rights and powers to manage.
 
-(1) Right stated. Any shareholder or holder of a voting trust certificate in person or by an attorney or other agent, may during the usual hours of business inspect, for a purpose reasonably related to his interests as a shareholder, or as the holder of a voting trust certificate, and make copies or extracts from the share register, books of account, and minutes of all proceedings.
-
-(2) Ground for refusal of right. Any inspection authorized by subsection
-
-(1) of this section may be denied to a shareholder or other person who within five (5) years sold or offered for sale a list of shareholders of a corporation or aided or abetted any person in procuring for sale any such list of shareholders or who seeks such inspection for a purpose which is not in the interest of a business other than the business of the corporation or who refuses to furnish an affidavit attesting to this right to inspect under this section.
-
-(3) Limitation of right forbidden. The right of inspection stated by this section may not be limited in the articles or bylaws.[P.L. 1990-91, §8.2.]
+Unless otherwise provided in the limited liability company agreement, a member or manager of a limited liability company has the power and authority to delegate to one (1) or more other persons the member’s or manager’s, as the case may be, rights and powers to manage and control the business and affairs of the limited liability company, including to delegate to agents, officers and employees of a member or manager of the limited liability company, and to delegate by a management agreement or another agreement with, or otherwise to, other persons. Unless otherwise provided in the limited liability company agreement, such delegation by a member or manager of a limited liability company shall not cause the member or manager to cease to be a member or manager, as the case may be, of the limited liability company.[P.L. 2000-14, §81, adding new section.]
