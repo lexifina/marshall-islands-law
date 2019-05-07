@@ -1,9 +1,5 @@
-# §53. Newly created directorships and vacancies.
+# §53. Name; registered agent.
 
-(1) How vacancies filled in general. Newly created directorships resulting from an increase in the number of directors and vacancies occurring in the board for any reason except removal of directors without cause may be filled by vote of a majority of the directors then in office, although less than a quorum exists, unless the articles of incorporation or the bylaws provide that such newly created directorships or vacancies shall be filled by vote of the shareholders.
+(1) A foreign limited liability company may register with the Registrar of Corporations under any name (whether or not it is the name under which it is registered in the jurisdiction of its formation) that includes the words ‚Limited Liability Company‛ or the abbreviation ‚L.L.C.‛ and that could be registered as a domestic limited liability company; provided, however, that a foreign limited liability company may register under any name which is not such as to distinguish it upon the records in the Office of the Registrar of Corporations from the name of any domestic or foreign corporation, trust, limited liability company or limited partnership or partnership or foreign maritime entity reserved, registered or organized under the laws of the Republic of the Marshall Islands with the written consent of the other corporation, business trust, limited liability company or limited partnership, which written consent shall be filed with the Registrar of Corporations.
 
-(2) Vacancies on removal without cause. Unless the articles of incorporation or the specific provisions of a bylaw adopted by the shareholders provide that the board shall fill vacancies occurring in the board by reason of the removal of directors without cause, such vacancies may be filled only by vote of the shareholders.
-
-(3) Term. A director elected to fill a vacancy shall be elected to hold office for the unexpired term of his predecessor.[P.L. 1990-91, §6.6.][subsection
-
-(1) amended by P.L. 2005-27]
+(2) Each foreign limited liability company shall have and maintain in the Republic of the Marshall Islands a registered agent for service of process on the foreign limited liability company. The provisions as set forth in section 5 of this Act apply. [P.L. 1996-14, §53; amended by P.L. 2000-14, §53.]

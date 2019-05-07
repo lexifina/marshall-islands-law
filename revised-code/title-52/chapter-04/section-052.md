@@ -1,9 +1,11 @@
-# §52. Classes of directors.
+# §52. Issuance of registration.
 
-(1) The articles of incorporation may provide that the directors be divided into two (2) or more classes and that each class of directors serve for such term as specified in the articles of incorporation.
+(1) If the Registrar of Corporations finds that an application for registration conforms to law and all requisite fees have been paid, he shall:
 
-(2) The articles of incorporation may confer upon the holders of any class or series of shares the right to elect one (1) or more directors who shall serve for such term, and have such voting powers as shall be stated in the articles of incorporation. The terms of office and voting powers of the directors elected in the manner so provided in the articles of incorporation may be greater than or less than those of any other director or class of directors.
+(a) certify that the application has been filed in this office by endorsing upon the original application the word ‚Filed.‛ This endorsement is conclusive of the date of its filing in the absence of actual fraud;
 
-(3) In addition, the articles of incorporation may confer upon one (1) or more directors, whether or not elected separately by the holders of any class or series of stock, voting powers greater than or less than those of other directors.
+(b) file and index the endorsed application.
 
-(4) If the articles of incorporation provide that one (1) or more directors shall have more or less than one (1) vote per director on any matter, every reference in this Act to a majority or other proportion of the directors shall refer to a majority or other proportion of the votes of the directors. [P.L. 1990-91, §6.5; amended by P.L. 1998-73, §52.][Subsection (3) inserted by P.L. 2010-35; renumbered to consistent with the codification].[ss4 inserted by P.L.2017-52.][amended by P.L. 2018-100.]
+(2) The duplicate of the application, similarly endorsed, shall be returned to the person who filed the application or his representative.
+
+(3) The filing of the application with the Registrar of Corporations shall make it unnecessary to file any other documents under this section. [P.L. 1996-14, §52.]
