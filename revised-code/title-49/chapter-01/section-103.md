@@ -16,13 +16,13 @@ In this Chapter, unless the context otherwise requires:
 
 (g) ‚Board‛ means the Social Security Board established under Section 107 of this Chapter;
 
-(h) ‚Child‛ means a person’s natural, legally adopted, customarily adopted or step child; provided the worker’s parental rights with respect to the child have not been terminated by law or custom.
+(h) ‚Child‛ for the purposes of this Act, means a person’s natural, legally adopted, customarily adopted unless restricted by law, or step child; provided the worker’s parental rights with respect to the child have not been terminated by law or custom.
 
 (i) ‚Consumer Price Index‛ means an index which measures on a periodic basis the cost of goods and services within the Republic. If no such formal index is available, then an index based on seventy-five (75) percent of the change in the government wage index shall be used until such formal index may be established.
 
 (j) ‚Contributions‛ means those amounts of money paid into the Fund either by the worker, the self-employed worker or the employer pursuant to Sections 129 and 130 of this Chapter;
 
-(k) ‚Covered Earnings‛ means the worker’s or self-employed worker’s gross earnings during any quarter and is that amount of earnings upon which the worker, the worker’s employer and the self-employed worker makes contributions to the Administration pursuant to Sections 129 and 130 of this Chapter.
+(k) ‚Covered Earnings‛ means the worker’s or self-employed worker’s gross earnings during any quarter prior to March 6, 2017 and thereafter for new retirees ten thousand dollars (US$10,000), and is that amount of earnings upon which the worker, the worker’s employer and the self-employed worker makes contributions to the Administration pursuant to Sections 129 and 130 of this Chapter prior to March 6, 2017 and thereafter for new retires of then thousand (US$10,000).
 
 (l) ‚Cumulative Covered Earnings‛ means the sum of all of the covered earnings of a worker or of a self-employed worker.
 
@@ -30,11 +30,11 @@ In this Chapter, unless the context otherwise requires:
 
 (n) ‚Custodian‛ means any person, firm, or corporation who is qualified and has assumed the responsibility for the possession of any or all of the Fund’s assets pursuant to Section 125 of this Chapter.
 
-(o) ‚Deferred Retirement‛ means retirement when a worker or a self-employed worker elects to retire after meeting the requirements for normal retirement. A worker or self-employed worker must have attained or exceeded the age of sixty (60) years and one (1) month and be fully insured to be entitled to deferred retirement as set forth in Paragraph 136(1)(c) of this Chapter.
+(o) ‚Deferred Retirement‛ means retirement when a worker or a self-employed worker elects to retire after meeting the requirements for normal retirement. A worker or self-employed worker must have attained or exceeded the age of sixty (60) years and one (1) month and be fully insured to be entitled to deferred retirement as set forth in Paragraph 136(1)(c) of this Chapter prior to March 6, 2017. Effective March 6, 2017 retirees who are on deferred retirement shall be grandfathered and this section shall no longer applied.
 
 (p) ‚Disability‛ means the inability of a person to engage in the continued performance of their duties by reason of any medically determinable physical or mental impairment.
 
-(q) ‚Early Retirement‛ means retirement when a worker or a self-employed worker elects to retire before meeting the requirements for normal retirement. A worker or self-employed worker must have attained the age of fifty-five (55) and be service insured to be entitled to early retirement as set forth in Paragraph 136(1)(a) of this Chapter.
+(q) ‚Early Retirement‛ means retirement when a worker or a self-employed worker elects to retire before meeting the requirements for normal retirement. A worker or self-employed worker must have attained the age of fifty-five (55) and be service insured to be entitled to early retirement as set forth in Paragraph 136(1)(a) of this Chapter prior to March 6, 2017. Effective March 6, 2017 this section shall no longer be applied.
 
 (r) ‚Earnings‛ means compensation of any kind, including without limitation any salary, wage, bonus, tip, stipend, allowance or fee, paid by the employer to or on behalf of the worker in cash or in any other form, but not including:
 
@@ -42,9 +42,27 @@ In this Chapter, unless the context otherwise requires:
 
 (ii) reimbursement of medical or hospitalization expenses;
 
-(iii) payments made to or on behalf of the worker or his beneficiary from a trust or annuity; and
+(iii) payments made to or on behalf of the worker or his beneficiary from a trust or annuity;
 
-(iv) payments made in cash, or any form other than cash, for casual labor not exceeding one week in any month of a quarter if the work is not performed in the course of the employer’s trade or business.
+(iv) reasonable stipends paid to volunteers of religious organizations, NGOs; and schools;
+
+(v) reasonable sitting fees for board members and elected officials;
+
+(vi) earnings exempted by virtue of any international agreement to which the Republic of the Marshall Islands is a party;
+
+(vii) reasonable per diem and travel allowance to the extent that they do not exceed any comparable Government rates;
+
+(viii) rental housing allowance paid to an employee, not exceeding Two Thousand Two Hundred and Fifty ($2,,250) per quater provided it does not exceed three times the wages;
+
+(ix) any payment in the form of scholarship, fellowship or stipend made to any employee while he is a full-time, bona fide student at an educational institution;
+
+(x) earnings received by a minister of the gospel, or clergyman from a religious group or organization;
+
+(xi) earnings received by an employee for services performed or rendered in the capacity if a domestic or household employee for a private individual or family;
+
+(xii) reasonable session allowances for elected officials; and
+
+(xiii) payments made in cash, or any form other than cash, for casual labor not exceeding one week in any month of a quarter if the work is not performed in the course of the employer’s trade or business.
 
 For purposes of this Chapter, earnings shall be computed to the nearest cent.
 
@@ -72,7 +90,7 @@ For purposes of this Chapter, earnings shall be computed to the nearest cent.
 
 (dd) ‚Minister‛ means the Minister responsible for health services.
 
-(ee) ‚Normal Retirement‛ means retirement when a worker or self-employed worker attains the age of sixty (60) years and is fully insured as set forth in Paragraph 136(1)(b) of this Chapter.
+(ee) ‚Normal Retirement‛ means retirement when a worker or self-employed worker attains the age of sixty (60) years and is fully insured as set forth in Paragraph 136(1)(b) of this Chapter prior to March 6, 2017.
 
 (ff) ‚Parent‛ means a person’s natural, legally adoptive, customarily adoptive or step parent; provided that parental rights have not been terminated by law or custom.
 
