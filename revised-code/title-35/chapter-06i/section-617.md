@@ -1,0 +1,9 @@
+# §617. Functions
+
+1. The Council’s primary annual function is to assist the Minister in preparation for the annual report to the Nitijela described in Part III, including by, inter alia: reporting on relevant data, research and observations affecting the Republic’s environment; reporting on development, revision and implementation of relevant legislation, regulation, initiatives, action plans, strategies and policies including but not limited to legislation described in part VII, including interagency collaboration and providing related recommendations, including further institutional arrangements, related legislative mandates, and other issues or modalities relevant to this Act.
+
+2. The Council shall produce, consider and adopt a National Environmental Policy, inclusive of conservation and climate change adaptation (or separate policies therein), for consideration of the Cabinet, within one year of this Act’s Effective Date, and shall review and update this Policy at least every three years, with recommendations to the Minister on subsequent products, activities or adjustments.
+
+3. This policy, and related products, shall be consistent with the National Strategic Plan or other related products, and may supplement or replace current policy functions at the discretion of officials and directors of agencies and secretaries responsible for such, as described in other acts listed in Part VIII. Any such exercise of such discretion shall be referenced in the Minister’s annual state of environment report.
+
+4. The Council shall take further action, and provide any recommendations to the Minister, necessary for the implementation of this Act, including regarding implementation of legislation referenced in Part VIII, as well as all other Acts applicable to the environment, conservation and/or climate change, and any relevant future Acts or revisions, as well as relevant treaties and instruments to which the Republic is or may be a member.
