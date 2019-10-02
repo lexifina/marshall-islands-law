@@ -1,0 +1,3 @@
+# §614. Reporting on Adaptation and Mitigation Measures
+
+The Officer shall undertake timely reporting, on both domestic and international levels, on adaptation and mitigation measures, including, with the assistance of the Energy Policy Office, greenhouse gas inventories and progress towards any of the Republic’s international or domestic commitments or measures to reduce or address greenhouse gas emissions and reduce vulnerability to climatic effects, and may, with input from the Energy Policy Office, and/or other relevant agencies or offices, including the Environmental Protection Authority, provide the Chief Secretary and Minister with recommendations for related legislation, policies or measures to help achieve any such commitments;

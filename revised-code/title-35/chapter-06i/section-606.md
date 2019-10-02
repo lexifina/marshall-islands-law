@@ -1,0 +1,5 @@
+# §606. Role
+
+1. The Minister’s role is to ensure the Republic strives towards and ultimately achieves adoption of effective climate mitigation measures and adequate protection of the environment and its due consideration of the effects of climate change and the protection of the environment in decision-making, effective conservation of the Republic’s natural and cultural resources, ensuring development and implementation of policies and measures which ensure appropriate utilization of sustainable energy practices, energy conservation and the promotion of renewable energy, and addressing climate change through increasing resilience to its adverse impacts as well as reducing greenhouse gas emissions.
+
+2. The Minister shall, in consultation and coordination with the responsible Ministry, ensure domestication and implementation of all treaties, international instruments and agreements relevant to this Act, to which the Republic is a signatory or member, and all other relevant treaties, international instruments and agreements which may be adopted or approved, acceded to or ratified by the Republic.
