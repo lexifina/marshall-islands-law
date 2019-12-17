@@ -14,9 +14,13 @@ Payments may be made out of the Health Fund only for the purposes of this Chapte
 
 (ii) the repayment of any legitimate loans;
 
-(iii) the costs and expenses of the administration of the Fund under this Chapter; and
+(iii) the costs and expenses of the administration of the Fund under this Chapter;
 
-(iv) for improving on-island health care.
+(iv) for improving on-island health care;
+
+(v) salaries of specialized doctors; and
+
+(vi) sitting fee for Board members, except for Minister, in the sum of $100.00 per sitting day.
 
 (3) No money shall be withdrawn from the health fund except pursuant to:
 
@@ -28,4 +32,4 @@ Payments may be made out of the Health Fund only for the purposes of this Chapte
 
 (5) For purposes of Article VIII Section 5(1) of the Constitution, the Board is hereby authorized to expend money out of the Health Fund. The Board may delegate such authority to the Chairman of the Board in order to ensure the efficient administration of this Chapter.
 
-(6) The Board shall, adopt rules regarding the payment of funds to health care providers, determine the rates of payment due to all health care providers and pay such amounts in accordance with this Chapter or any other law. Section [Amended by P.L. 2005-45, also repealing Section 211A.] [Subsections (1) and (2) amended by P.L. 2007-93.][Section 211(2) amended by P.L. 2014-30].
+(6) The Board shall, adopt rules regarding the payment of funds to health care providers, determine the rates of payment due to all health care providers and pay such amounts in accordance with this Chapter or any other law. Section [Amended by P.L. 2005-45, also repealing Section 211A.] [Subsections (1) and (2) amended by P.L. 2007-93.][Section 211(2) amended by P.L. 2014-30].[Section 211(2)(b) amended by P.L. 2019-109].
