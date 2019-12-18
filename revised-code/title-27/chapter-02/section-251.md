@@ -30,8 +30,14 @@
 
 (l) violates the provisions of Title 20, Chapter 4, Section 403, of the Consumer Protection Act;
 
-(m) manufactures a product which is used or consumed within the territorial limits of the Republic; or
+(m) manufactures a product which is used or consumed within the territorial limits of the Republic;
 
-(n) commits an act of commission or omission of deceit, fraud or misrepresentation which is intended to affect, and does affect persons in the Republic; is subject to the civil jurisdiction of the courts of the Republic as to any cause of action arising from any of those matters.
+(n) commits an intentional act, which is aimed at the Republic and causes harm, the brunt of which is suffered and the person who commits the act knows is likely to be suffered by a resident of the Republic, in the Republic;
 
-(2) A person who has lived in a marital relationship within the territorial limits of the Republic is subject to the jurisdiction of the courts of the Republic as to alimony, child support and property rights under the laws of the Republic relating to domestic relations, marriage, annulment and divorce, adoption, reciprocal enforcement of support, child abuse and family law generally, notwithstanding his departure from the Republic, if the other party to the relationship continues to reside in the Republic. [P.L. 1983-18, §51; amended by P.L. 1997-44, §2(l); P.L. 1998-78, §3.]
+(o) is a non-resident domestic corporation, limited liability company, limited partnership, or partnership of the Republic; or
+
+(p) is a foreign maritime entity, subject to the limitations of section 125 of 52 MIRC Part 1, Business Corporations Act.
+
+is subject to the civil jurisdiction of the courts of the Republic as to any cause of action arising from any of those matters.
+
+(2) A person who has lived in a marital relationship within the territorial limits of the Republic is subject to the jurisdiction of the courts of the Republic as to alimony, child support and property rights under the laws of the Republic relating to domestic relations, marriage, annulment and divorce, adoption, reciprocal enforcement of support, child abuse and family law generally, notwithstanding his departure from the Republic, if the other party to the relationship continues to reside in the Republic. [P.L. 1983-18, §51; amended by P.L. 1997-44, §2(l); P.L. 1998-78, §3.][para (o) & (p) are inserted by P.L 2018-71]
