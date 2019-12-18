@@ -6,6 +6,4 @@
 
 (3) The Board shall adopt its own rules of procedure and regulations for transactions of business and for carrying out the purposes of this Chapter.
 
-(4) The Board may act notwithstanding any vacancy in membership, provided that there is a quorum in accordance with Subsection (2).
-
-[P.L. 1983-32, §6; amended by P.L. 1985-3, §2, renumbering Subsections (3)-(8).][Amended by P.L. 2006-57.][Amended by P.L. 2007-85.]
+(4) The Board may act notwithstanding any vacancy in membership, provided that there is a quorum in accordance with Subsection (2). [P.L. 1983-32, §6; amended by P.L. 1985-3, §2, renumbering Subsections (3)-(8).][Amended by P.L. 2006-57.][Amended by P.L. 2007-85.]

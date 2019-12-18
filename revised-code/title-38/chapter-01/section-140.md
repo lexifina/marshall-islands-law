@@ -1,6 +1,6 @@
 # §140. Regulations.
 
-(1) Subject to Subsection (3) of this Section, the Authority, in accordance with the provisions of the Administrative Procedures Act, 1979 may make regulations, not inconsistent with this Chapter, prescribing all matters that are required or permitted by this Chapter to be prescribed by the regulations, or that are necessary or convenient to be so prescribed for carrying out or giving effect to this Chapter, and in particular in relation to:
+(1) Subject to Subsection (3) of this Section, the Board, in accordance with the provisions of the Administrative Procedures Act, 1979 may make regulations, not inconsistent with this Chapter, prescribing all matters that are required necessary or convenient to be so prescribed for carrying out or giving effect to this Chapter, and in particular in relation to:
 
 (a) the receipt, dispatch, carriage and delivery of postal articles;
 
@@ -16,7 +16,9 @@
 
 (g) the supply, sale and use of postage stamps; and
 
-(h) the operation of the money order service.
+(h) the operation of the money order service; and
+
+(i) the proper handling and disposition of dead mail.
 
 (2) The Authority shall, with the approval of the Cabinet and in accordance with the Administrative Procedures Act, 1979 set fees to be charged for the carriage of postal articles and for any other service provided under this Chapter or the regulations.
 
@@ -28,4 +30,4 @@
 
 (b) the regulations may provide for the adaptation of the provisions of this Chapter to the requirements and circumstances of that Agreement.
 
-(5) A certificate given by or on behalf of the United States Postal Service that a regulation or proposed regulation complies with Subsection (3)(a) or (b) of this Section is conclusive as to that fact. [P.L. 1983-32, §40.][Amended by P.L. 2007-85.]
+(5) A certificate given by or on behalf of the United States Postal Service that a regulation or proposed regulation complies with Subsection (3)(a) or (b) of this Section is conclusive as to that fact. [P.L. 1983-32, §40.][Amended by P.L. 2007-85.][para (i) is inserted by P.L.2019-115].
