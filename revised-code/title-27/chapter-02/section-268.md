@@ -4,7 +4,9 @@
 
 (a) a member of the Nitijela
 
-(b) a member of a local government, (c) a member, officer or employee of a public corporation or statutory authority; or
+(b) a member of a local government,
+
+(c) a member, officer or employee of a public corporation or statutory authority; or
 
 (d) an officer, employee or consultant of the Government of the Marshall Islands or of a local government; provided, however, this limitation shall not apply to acting, temporary or ad hoc judges of the Traditional Rights Court, who are judges of the District Court or who are on leave from other government employment.
 
@@ -16,7 +18,9 @@
 
 (5) The prohibition against the private practice of law contained in Subsection (2) of this Section does not apply to:
 
-(a) the teaching of law or legal research: (b) the private practice of law (otherwise than in matters related to the Republic) by a judge of the Supreme Court who, as part of his conditions of employment, is principally resident outside the Republic;
+(a) the teaching of law or legal research;
+
+(b) the private practice of law (otherwise than in matters related to the Republic) by a judge of the Supreme Court who, as part of his conditions of employment, is principally resident outside the Republic;
 
 (c) the private practice of law by a temporary or ad hoc judge, subject to conflict of interest restrictions; or
 
