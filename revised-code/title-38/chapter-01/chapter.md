@@ -6,7 +6,7 @@ CHAPTER 1 - MARSHALL ISLANDS POSTAL SERVICE
 
 AN ACT to establish a Marshall Islands Postal Service, and for related matters, and to provide for the implementation of certain Postal Agreements.
 
-Commencement: October 7, 1983 Source: P. L. 1983-32 Amended By: P. L. 1985-3 P. L. 2006-57 P. L. 2007- 85
+Commencement: October 7, 1983 Source: P. L. 1983-32 Amended By: P. L. 1985-3 P. L. 2006-57 P. L. 2007- 85 P.L. 2019-115
 
 PART I - PRELIMINARY
 
