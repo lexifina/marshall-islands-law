@@ -22,4 +22,8 @@
 
 (3) No import duty shall be levied on lubricating oil and diesel fuel oil imported by, for, or on behalf of, or sold to the Kwajalein Atoll Joint Utility Resource, Inc. (KAJUR) solely for the purpose of power generation. If import duties have been paid by an original importer, and residual fuel oil or diesel oil is subsequently resold to KAJUR for the purpose of power generation, then the original importer shall be entitled to a refund of import duties previously paid on that residual fuel oil or diesel oil.
 
-(4) Notwithstanding any other provision in this Act to the contrary, the Marshall Islands Energy Company (MEC) shall be exempted from the payment of import duty tax on the import of all types of fuel into the Republic, including fuel imported for power generation and for commercial re-sale.[P.L. 1989-49, §6; Subsection (3) amended by P.L. 1995-119, §2(1), and P.L. 1997-40, §2; Subsections 1(c-e) amended by P.L, 1998-68, §2.][Amended by P.L. 2005-38, removing exemption for government purchases and adding new (4)][subsection (3) and (4) amended by P.L. 2008-5]
+(4) Notwithstanding any other provision in this Act to the contrary, the Marshall Islands Energy Company (MEC) shall be exempted from the payment of import duty tax on the import of all types of fuel into the Republic, including fuel imported for power generation and for commercial re-sale.
+
+(5) Fishing equipment, including: nets and net supplies, wire rope, POL products, machinery, parts, supplies and salt, imported into the RMI for use on licensed fishing vessels in the RMI which operates offshore in domestic and overseas waters. [P.L. 1989-49, §6; Subsection (3) amended by P.L. 1995-119, §2(1), and P.L. 1997-40, §2; Subsections 1(c-e) amended by P.L, 1998-68, §2.][Amended by P.L. 2005-38, removing exemption for government purchases and adding new (4)][Subsection (3) and
+
+(4) amended by P.L. 2008-5][Subsection (5) is inserted as new by P.L. 2019-113].
