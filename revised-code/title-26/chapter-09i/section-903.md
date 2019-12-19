@@ -1,71 +1,37 @@
 # §903. Definition.
 
-In this Chapter, unless the context otherwise requires:
+As used in this Chapter:
 
-(a) "assault" has the same meaning as an offence defined under the Criminal Code.
+(1) "assault" has the same meaning as an offence defined under the Criminal Code.
 
-(b) "applicant " means:
+(2) "child" means an individual or person under the age of 18;
 
-(i) the person completing the application for a protection order on his or her behalf;
+(3) "court" means any Community Court, District Court and High Court of the Marshall Islands;
 
-(ii) a person on whose behalf an application is made;
+(4) “domestic violence” means a person who is living with the subject person as a couple on a genuine domestic basis, or a person who is in a relationship with the subject person where one provides or both provide personal or financial commitment and support of a domestic nature for the benefit of the other, even if they are not living together;
 
-(iii) any other person who can apply for a protection order under section 12 of this Act
+(5) "economic abuse" means:
 
-(c) "care and custody" means a person who expressly or implicitly has, or under the circumstances should have had, physical custody or care of a child at the time;
+(a) denying a spouse or domestic partner access to joint finances;
 
-(d) "child" means an individual or person under the age of 18;
+(b) failing to pay bills, provide food, provide shelter or provide for children’s needs when money is available for such things; or
 
-(e) "complainant" means the person who is ought to be protected by a protection order, or temporary protection order under this Chapter
+(c) prohibiting a spouse or partner from seeking of engaging in paid work or attending educational or training, or engage in other income generating activities.
 
-(f) "court" means any Community Court, District Court and High Court of the Marshall Islands;
+(6) "family member" means immediate family member including spouse, child and parent;
 
-(g) "community court" means court which have local and community jurisdiction as described in Part V of the Judiciary Act 1983;
+(7) “petition” means a petition for a protection order;
 
-(h) "domestic violence" has the meaning given by section 4 of this Chapter;
+(8) “petitioner” means the person for whom a protection order is sought;
 
-(i) "economic abuse" includes:
+(9) "protection order" means an order issued by the court pursuant to Section 906 of this Chapter.
 
-(i) denying a spouse or partner access to joint finances;
+(10) "psychological abuse" means the perpetration of malicious and explicit nonphysical acts such as intimidation, harassment, damage to property and threats of physical abuse or sexual abuse, and in relation to children , includes causing or allowing a child to see or hear physical, sexual or emotional abuse of a person with whom the child has a domestic relationship;
 
-(ii) failing to pay bills, provide food, or shelter or to provide for children’s needs when finance is available;
+(11) "respondent" means the person against whom a protection order is sought;
 
-(iii) prohibiting a spouse or partner from seeking of engaging in paid work or attending educational or training, or engage in other income generating activities.
+(12) “spouse” includes the current spouse of the subject person, a former spouse of the subject person, and other biological parent of a child for whom the subject person is also a biological parent;
 
-(j) "partner" means a person to whom the person is not married 9472by law or custom but with whom the person is living as a couple on a genuine domestic basic, or with whom the person is in a relationship as a couple where one or each of them provides personal or financial commitment and support or a domestic nature for the material benefit of the other, irrespective of whether ornot they are living under the same roof.
+(13) "sexual assault" includes every act of a sexual nature made illegal by the Criminal Code; and
 
-(k) "protection order" means an order made under section 6 of this Chapter.
-
-(l) "psychological abuse" means the perpetration of malicious and explicit nonphysical acts including but not limited to"
-
-(i) intimidation;
-
-(ii) harassment;
-
-(iii) damage to property; or
-
-(iv) threats of physical abuse or sexual abuse in relation to children , including, causing or allowing a child to see or hear physical, sexual or emotional abuse of a person with whom the child has a domestic relationship;
-
-(m) "family member" means a partner, or a member of a person’s family including spouse, child, parent, grandparent, sibling, uncle, aunt, brother-in-law or sister-in-law, or uncle-in-law or nephew, niece or cousin; any other person who is treated by the person as a family member or a member of a same household including by customary adoption;
-
-(n) "respondent" means the person against whom a domestic violence prevention order is sought;
-
-(o) "spouse of a person" means an individual who"
-
-(i) is or has been married to the person under law or custom; or
-
-(ii) is a biological parent of a child with the person (whether or not they are or have been married or are living or have lived together).
-
-(p) "sexual assault" has the same meaning under the Criminal Code of the Republic of the Marshall Islands;
-
-(q) "stalking" means the pursuit of somebody with the intend of intimidating "pursue" in relation to a person, includes:
-
-(a) to repeatedly communication with the person, whether directly or indirectly and whether in words or otherwise;
-
-(b) to repeatedly follow the person;
-
-(c) to prevent the person from doing an act that the person is lawfully entitled to do, or to hinder the person in doing such an act
-
-(d) to compel the person to do an act that the person is lawfully entitled to abstain from doing.
-
-(r) "temporary protection order" means an order issued by the Community Court under section 9 of this Chapter.
+(14) “to stalk” means to pursue or harass or persecute another person by means of unwanted or obsessive attention.[amended by P.L.2019-103]

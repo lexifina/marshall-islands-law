@@ -1,47 +1,31 @@
-# §908. Conditions of a protection order: Specific.
+# §908. Permissive Conditions of a Protection Order.
 
-A court may include all or any of the following specific conditions in a protection order :
+A court may include all or any of the following specific conditions in a protection order:
 
-(1) Conditions relating to individual protection and harmonious family relationships.
+Each protection order may:
 
-(a) prohibiting the respondent or complainant from approaching within a certain distance of each other;
+(1) prohibit the respondent from approaching within a certain distance of the petitioner and any other person identified in the protection order;
 
-(b) prohibiting the respondent or complainant from approaching within a certain distance of each other while under the influence of alcohol, other forms of drugs or non-prescription drugs;
+(2) prohibit the respondent from approaching within a certain distance of the petitioner and any other person identified in the protection order while under the influence of alcohol, other forms of drugs or non-prescription drugs;
 
-(c) prohibiting the respondent or complainant from being in or within a specified distance of specified premises, even though the respondent has a legal or equitable interest in the premises;
+(3) prohibit the respondent from being within a specified distance of specified premises, even though the respondent has a legal or equitable interest in the premises;
 
-(d) prohibiting the respondent or complainant from communicating with each other by any means including telephone or electronically;
+(4) prohibit the respondent from communicating with the petitioner and any other person identified in the protection order;
 
-(e) prohibiting the respondent or complainant from causing another person to engage in conduct referred to in paragraphs
+(5) prohibit the respondent from causing another person to engage in conduct identified in subsection 91) through (4).
 
-(a) to (e).
+(6) prohibit the respondent from possessing any weapons;
 
-(2) Conditions relating to weapon:
+(7) require the respondent to dispose of any weapon or forfeit any weapon to the police for disposal;
 
-(a) prohibiting the respondent from possessing any weapons;
+(8) prohibiting the respondent from damaging or taking privately or jointly owned property of the petitioner;
 
-(b) directing that the respondent dispose of any weapon or that it be forfeited to the police for disposal by a police officer in accordance with the order.
+(9) require the respondent to return any specified personal property to the petitioner; or allow the petitioner to recover, have access to or make use of any specified personal property;
 
-(3) Conditions relating to property:
+(10) granting the petitioner exclusive occupancy of a residence or specified part of a residence whether or not the residence is solely owned or leased by the respondent;
 
-(a) prohibiting the respondent from damaging or taking property of the complainant or property jointly owned by the complainant;
+(11) order or recommend that the respondent or petitioner or both attend counseling; or
 
-(b) directing the respondent:
-
-(i) to return any specified personal property of the complainant; or
-
-(ii) allow the complainant to recover, have access or to make use of any specified personal property
-
-(c) granting the complainant exclusive occupancy to a residence or specified part of a residence whether or not the resident is solely owned or leased by the respondent;
-
-(d) order the complaint to return specified personal property to the respondent.
-
-(4) Conditions relating to counseling and or mediation:
-
-(a) order one or both parties to attend counseling; or
-
-(b) order mediation; or
-
-(c) recommends counseling and mediation; or treatment, rehabilitation and recovery.
+(12) include any other order the court deems necessary and appropriate.[amended by P.L.2019-103.]
 
 Division 2- Temporary Protection Order

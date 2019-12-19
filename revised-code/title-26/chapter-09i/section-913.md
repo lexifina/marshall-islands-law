@@ -1,13 +1,9 @@
-# §913. Application to a court for Protection Order.
+# §913. Form and Content of Petition.
 
-(1) An application to a court for a protection order may be made orally, by telephone or by radio, in writing, by facsimile, telex or email, or any other mode as required by the court rules and procedures.
+(1) A petition may be made orally, in writing, or by any other mode as required by the court rules and procedures.
 
-(2) If the application is made a non-written form, the court must reduce the application to writing.
+(2) If the petition is made a non-written form, the court shall reduce the petition to writing.
 
-(3) An application for a temporary protection order shall be made as part of the application and must state the grounds for the application for the temporary protection order.
-
-(4) In the case of temporary protection order, an application may be made ex parte.
-
-(5) Where possible evidence supporting the application should be taken under oath.
+(3) At a minimum, the petition must include the identity of the petitioner and the respondent, describe the relationship between the petitioner and the respondent, identify any other persons for whom protection is sought, describe the act(s) of domestic violence committed by the respondent, and identify the types of protection sought.[amended by P.L.2019-103.]
 
 Division 5 - Offense and Restitution.

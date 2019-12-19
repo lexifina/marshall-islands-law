@@ -1,9 +1,7 @@
-# §907. Condition of a protection order: General
+# §907. Mandatory Conditions of Protection Order.
 
-(1) if a court grants a protection order, it must include that:
+Each protection order shall:
 
-(a) the respondent must be of good behaviour towards the complainant and any person named in the order; and
+(1) require the respondent to be of good behaviour towards the petitioner and any other person identified in the protection order; and
 
-(b) the respondent must not commit an act of domestic violence.
-
-(2) the court may impose other conditions on the respondent in accordance with section 8 if it considers necessary in the circumstances, and or desirable in the interests of the complainant or any other family member.
+(2) require the respondent not to commit an act of domestic violence.[amended by P.L.2019-103.]

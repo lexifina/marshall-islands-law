@@ -1,15 +1,15 @@
-# §910. Further hearing by a Court.
+# §910. Further Hearing by a Court.
 
-(1) If a temporary protection order is granted by a Court in accordance with Section 9 (3), the court shall issue a summons for the respondent to appear at a specific date before expiration of the temporary protection order for a further hearing.
+(1) If the course issues a temporary protection order, the court shall include an order requiring the respondent to appear for a further hearing at a specific date and time before the expiration of the temporary protection order.
 
-(2) At a failure hearing, a Court may confirm:
+(2) At a future hearing the court may:
 
-(a) make the temporary protection order permanent;
+(a) issue a permanent protection order;
 
-(b) revoke the temporary protection order permanent;
+(b) modify or rescind the temporary protection order; or
 
-(c) continue the hearing and order that the temporary protection remain until completion of the next hearing;
+(c) continue the hearing and order that the temporary protection remain in effect until completion of the next hearing;
 
-(d) vary temporary protection order.
+(d) vary temporary protection order.[amended by P.L.2019-103.]
 
 Division 3 - Judicial Separation Orders and other Domestic Relation Orders.

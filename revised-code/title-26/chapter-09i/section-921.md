@@ -1,9 +1,5 @@
-# §921. Variation and revocation of orders.
+# §921. Modification and Rescission.
 
-(1) A court may vary or revoke a protection order upon application by any person whom the order applies.
+(1) A court may modify or rescind a protection order upon motion of any person to whom the order applies.
 
-(2) Before the court varies or revokes a protection order, it must:
-
-(a) in the case of protection order, have regard to conditions in section 7 and 8;
-
-(b) in the case of temporary protection order, consider whether the complainant is in danger of person injury.
+(2) Before the court modify or rescind a protection order, it must consider whether the complainant is in danger of person injury.[amended by P.L.2019-103.]
