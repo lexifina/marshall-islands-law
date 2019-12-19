@@ -1,9 +1,7 @@
-# §927. Central data collection, monitoring, reporting etc.
+# §927. Central Data Collection, Monitoring, Reporting.
 
-The Secretary of the Ministry of Internal Affairs shall be responsible for:
+The Secretary of the Ministry of Cultural and Internal Affairs shall be responsible for:
 
-(a) collection and maintaining data of reported domestic violence cases;
+(1) collecting and maintaining data of reported domestic violence cases; and
 
-(b) monitoring, evaluating and providing surveillance to domestic violence vases;
-
-(c) reporting and providing necessary activities relating to domestic violence cases.
+(2) monitoring, evaluating and reporting the progress and outcomes of, domestic violence cases.[amended by P.L.2019-103.]

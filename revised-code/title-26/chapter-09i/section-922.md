@@ -1,3 +1,3 @@
-# §922. Consent orders.
+# §922. Consent Orders.
 
-On application for protection order, a court may grant protection order with the consent of the complainant and the respondent.
+A court may issue a protection order pursuant to the consent of the petitioner and the respondent.[amended by P.L2019-103.]

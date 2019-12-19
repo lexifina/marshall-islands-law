@@ -1,13 +1,13 @@
 # §923. Collaborative Reporting.
 
-(1) Notwithstanding any other law or procedures concerning confidentiality to the contrary, any person, who in their professional or official capacity, have reason to believe that an act of domestic violence has occurred to a person or a child, or there is evidence to believe that such person is at risk to domestic violence, shall immediately report the matter to a Police, or bring the matter before the court pursuant to section 12.
+(1) Notwithstanding any other law or rule or procedure concerning confidentiality to the contrary, any person, who in his/her professional or official capacity, has reason to believe that an act of domestic violence has been committed, or who has evidence to believe that a person is at risk of domestic violence, shall immediately report the matter to the police or the court.
 
-(2) For the purposes of this section, “person in their professional or official capacity” includes:
+(2) The following persons have a duty to report pursuant to subsection (1):
 
-(a) licensed or registered health or medical professionals including medical examiners or coroners, counselors, social workers or case managers;
+(a) licensed or registered health care professionals including medical examiners or coroners, counselors, social workers or case managers;
 
-(b) employee or officers of public or private schools;
+(b) employees or officers of public or private schools;
 
-(c) employee or officers of law enforcement agencies or institutions;
+(c) employees or officers of law enforcement agencies or institutions; and
 
-(d) employee or officers of any public or private agency providing recreational, sports activities or spiritual welfare including churches.
+(d) employee or officers of any public or private agency providing recreational or sports activities except for those persons subject to a penitent-clergy privilege, employees or officers of a church.[amended by P.L.2019-103.]

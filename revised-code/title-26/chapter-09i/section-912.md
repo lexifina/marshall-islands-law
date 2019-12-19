@@ -1,15 +1,15 @@
-# §912. Who can apply for a Protection Order.
+# §912. Who can apply for a Protection Order. Who can File Petition.
 
-An application for Protection Order may be made by:
+A petition may be filed by:
 
-(a) the complainant; or
+(1) the petitioner;
 
-(b) other family member or a friend of the complainant if, the complainant has given his or her oral or written consent for that friend to make the application;
+(2) other family member or a friend of the complainant if, the complainant has given his or her oral or written consent for that friend to make the application a person authorized by the petitioner to file the petition;
 
-(c) a qualified legal practitioner on behalf of the complainant; or
+(3) a qualified legal practitioner on behalf of the petitioner;
 
-(d) any national or local police officer on behalf of the complainant; or
+(4) a local police officer on behalf of the petitioner;
 
-(e) any national or local government prosecutor; or
+(5) a prosecutor; or
 
-(f) any advocate or counselor or social worker from any crisis or rehabilitation center.
+(6) an advocate or counselor or social worker from any crisis or rehabilitation center.[amended by P.L.2019-103.]

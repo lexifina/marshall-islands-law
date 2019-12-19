@@ -1,11 +1,9 @@
 # §918. Service of Protection Orders.
 
-(1) If a Protection Order or a Temporary Protection Order is made by a court, the court must:
+If a temporary protection order or a protection order is issued, the court shall:
 
-(a) explain the order to the complainant and the respondent in the language that he or she understands;
+(1) if the petitioner or respondent are present, explain the order to them in a language they understand; and
 
-(b) cause a copy of the order to be served personally on the complainant and on the respondent: and
+(2) cause a copy of the order to be served personally on the respondent.[amended by P.L.2019-103.]
 
-(c) in the absence, cause a copy of the order to be given or forwarded to the police officer in charge to serve on the complainant or respondent, or to use alternative forms of service including radio.
-
-Division 2. - Evidence and burden of proof.
+Division 2. - Evidence and Burden of Proof.
