@@ -1,6 +1,6 @@
 # §108. Applications for license.
 
-An application for the grant of a license shall be made in writing to the Commissioner and shall in addition to the information that may be required under the regulations, contain the following particulars:
+An application for the grant of a license shall be made in writing to the Commissioner and shall in addition to the information that maybe required under the regulations, contain the following particulars:
 
 (1) domestic bank in the case of an application for a license by a domestic bank:
 
@@ -52,6 +52,4 @@ An application for the grant of a license shall be made in writing to the Commis
 
 (g) a copy of the certificate of corporate registration in the Republic;
 
-(h) evidence of insurance by the Federal Deposit Insurance Corporation of the United States of America, or other approved body under Section 151 of this Chapter, relating to deposits in the Republic; however, the Commissioner may, with the approval of the Cabinet, waive the requirement of such insurance, in the case of any bank of international repute, if there is no such requirement under the law of the country where such bank is incorporated; and
-
-(i) in the case where the application is with respect to an offshore license, the name and address of the Resident Agent and a letter of authority as required in Section 124(l)(b) of this Chapter. [P.L. 1987-9, §8; amended in its entirety by P.L. 1995-128, §2.]
+(h) evidence of insurance by the Federal Deposit Insurance Corporation of the United States of America, or other approved body under Section 151 of this Chapter, relating to deposits in the Republic; however, the Commissioner may, with the approval of the Cabinet, waive the requirement of such insurance, in the case of any bank of international repute, if there is no such requirement under the law of the country where such bank is incorporated.[P.L. 1987-9, §8; amended in its entirety by P.L. 1995-128, §2.][para (i) deleted by P.L.2019-114].

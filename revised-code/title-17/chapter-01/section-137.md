@@ -8,4 +8,4 @@
 
 (4) The Commissioner may require any report or return submitted to him pursuant to this Section to be accompanied by a certificate of the bank’s appointed auditor under this Chapter, giving an opinion on the correctness of the contents.
 
-(5) The Commissioner may from time to time, by notice in writing, require banks to advise details of their training program to enhance the banking skills and knowledge of their Marshallese employees. [P.L. 1987-9, §37, amended by P.L. . 1995-128, §2; amended by P.L. 1998-74, §2.]
+(5) The Commissioner may from time to time, by notice in writing, require banks to advise details of their training program to enhance the banking skills and knowledge of their Marshallese employees.[P.L. 1987-9, §37, amended by P.L. . 1995-128, §2; amended by P.L. 1998-74, §2.]

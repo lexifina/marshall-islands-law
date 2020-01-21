@@ -1,3 +1,5 @@
-# §182. Effective Date
+# §182. Financial Intelligence Unit and the Director.
 
-This Chapter shall take effect in accordance with Article VI, Section 21 of the Constitution. [Sections 166 -183 re-numbered to accommodate new provisions and to conform to new Code format P.L. 2002-59[Rev2003]
+(1) This Section hereby establishes the Financial Intelligence Unit which shall be referred to as the Unit in this Act.
+
+(2) The Unit shall be responsible for prohibiting money laundering with the instruction of the Commissioner of Banking as outlined under Section 167 of this Chapter.[inserted by P.L.2019-114].

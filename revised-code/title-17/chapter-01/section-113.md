@@ -26,7 +26,7 @@
 
 (1) which is a branch of a financial institution incorporated outside the Republic whose license to carry on business in that country has been suspended or withdrawn by the appropriate authority outside the Republic;
 
-(m) where the Commissioner is satisfied that there are reasonable grounds to believe that money laundering activity is taking place the Commissioner may, with the approval of the Cabinet, by notice given in writing, suspend the license and require the bank to show cause why the license should not be revoked or varied; or revoke the license.
+(m) where the Commissioner is satisfied that there are reasonable grounds to believe that money laundering activity is taking place the Commissioner may, with the approval of the Cabinet, by notice given in writing, suspend the license and require the bank to show cause why the license should not be revoked or varied; orrevoke the license.
 
 (2) A licensed bank may, within 30 days of the date of issue of notice of suspension of the license under subsection (l)(m) above, submit to the Commissioner reasons why the license should not be revoked or varied.
 
@@ -44,4 +44,4 @@
 
 (6) Notwithstanding the provisions of Subsections (2) and (4) above, no notice of intention to suspend or revoke a license in the circumstances in Subsection (l)(c), (d), (k) and (1) shall be required; in such case notice to be given shall comprise notice of suspension or revocation effective forthwith.
 
-(7) Forthwith upon revocation of a license under this Section, the licensed bank whose license is revoked shall cease to carry on banking business in any manner whatever while the revocation is in effect. [P.L. 198 7-9, §13; amended by P.L. 1998-74, §2.][P.L. 2000-20, §2(B)]
+(7) Forthwith upon revocation of a license under this Section, the licensed bank whose license is revoked shall cease to carry on banking business in any manner whatever while the revocation is in effect.[P.L. 198 7-9, §13; amended by P.L. 1998-74, §2.][P.L. 2000-20, §2(B)]

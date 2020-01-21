@@ -6,10 +6,12 @@
 
 (a) notes and coins in U.S. Dollars and in foreign currencies freely convertible into U.S. Dollars;
 
-(b) net balance at all and at short notice not exceeding ninety (90) days, in U.S. Dollars, held with other banks conducting a domestic banking business in the Republic;
+(b) net balance at all and at short notice not exceeding ninety (90) days, in U.S.Dollars, held with other banks conducting a domestic banking business in the Republic;
 
 (c) net balance at call and at short notice not exceeding ninety (90) days, held with recognized financial institutions outside the Republic and denominated in U.S. Dollars or in foreign currencies freely convertible into U.S. Dollars;
 
 (d) Treasury bills or other securities issued or guaranteed by the U.S. Government or a state of the United States and other foreign governments which are readily saleable in the money and capital markets;
 
-(e) such other assets as are defined. [P.L. 1987-9, §22.]
+(e) such other assets as are defined.[P.L. 1987-9, §22.]
+
+PROVIDERS

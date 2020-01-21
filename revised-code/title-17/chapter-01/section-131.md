@@ -14,10 +14,8 @@
 
 (3) In making an order under Subsection (1) of this Section the Commissioner shall, in consultation with licensed banks and subject to Subsection (4) of this Section, take into consideration the rates of interest charged or paid by banks in other countries prevalent at the time of making such order; and in any event the difference, if any, in the rates shall not exceed five percent (5%) of the prime rate of the New York money center.
 
-(4) The maximum rate of interest a licensed bank may charge for loans and other credit operations shall be twenty-four percent (24%).
+(4) The maximum rate of interest a licensed bank may charge for loans and other credit operations shall be twenty-four percent(24%).
 
-(5) The Commissioner shall review and make recommendations to the Cabinet every six (06) months on the maximum rates of interest which banks may charge under Subsection (1)(b) of this Section. [P.L. 1987-9, §31; P.L. 1995-128, §2 contains an amendment identical to the prior text.][New subsection
+(5) The Commissioner shall review and make recommendations to the Cabinet every six (06) months on the maximum rates of interest which banks may charge under Subsection (1)(b) of this Section.[P.L. 1987-9, §31; P.L. 1995-128, §2 contains an amendment identical to the prior text.][New subsection (5) added by P.L. 2006-63].
 
-(5) added by P.L. 2006-63].
-
-AND INSPECTION
+ANDINSPECTION

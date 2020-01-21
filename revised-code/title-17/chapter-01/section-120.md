@@ -4,4 +4,4 @@
 
 (2) A licensed bank shall not reduce its paid-up capital without the prior written approval of the Commissioner.
 
-(3) Where the capital of a licensed bank has become deficient in terms of the provisions of the preceding Subsections, the Commissioner may grant a reasonable period of time for making good such deficiency. [P.L. 1987-9, §20; amended by P.L. 1998-74, §2.]
+(3) Where the capital of a licensed bank has become deficient in terms of the provisions of the preceding Subsections, the Commissioner may grant a reasonable period of time for making good such deficiency.[P.L. 1987-9, §20; amended by P.L. 1998-74, §2.]

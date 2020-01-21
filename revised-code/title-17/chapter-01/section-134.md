@@ -14,7 +14,7 @@
 
 (6) It shall be the duty of the auditor to report forthwith to the Commissioner information relating to the affairs of the licensed bank obtained in the course of an audit, if he is of the opinion that:
 
-(a) the licensed bank is insolvent or likely to become unable to meet its obligations; or
+(a) the licensed bank is insolvent or likely to become unable to meet its obligations;or
 
 (b) the licensed bank is carrying on its business in a manner detrimental to the interests of its depositors or its creditors; and
 
@@ -28,4 +28,4 @@
 
 (10) Any additional remuneration payable to the auditor performing additional duties under subsections (6) and (7) above shall be determined by the Commissioner and paid by the licensed bank.
 
-(11) The Commissioner may, by notice in writing to a licensed bank, require it to submit a report, prepared by the auditor, on such matters as the Commissioner may determine which may include an opinion on asset quality, adequacy of provisions for losses, and the adequacy of the accounting system and internal controls of the licensed bank. [P.L. 198 7-9, §34, amended by P.L. 1998-74, §2.]
+(11) The Commissioner may, by notice in writing to a licensed bank, require it to submit a report, prepared by the auditor, on such matters as the Commissioner may determine which may include an opinion on asset quality, adequacy of provisions for losses, and the adequacy of the accounting system and internal controls of the licensed bank.[P.L. 198 7-9, §34, amended by P.L. 1998-74, §2.]

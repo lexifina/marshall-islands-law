@@ -16,6 +16,6 @@
 
 (a) the parent holds more than half (in nominal value) of the corporation’s equity share capital; or
 
-(b) the parent is a member of and controls the composition of the corporation’s Board of Directors. [P.L. 1987-9, §19.]
+(b) the parent is a member of and controls the composition of the corporation’s Board of Directors.[P.L. 1987-9, §19.]
 
 LIQUID ASSETS OF DOMESTIC LICENSED BANKS
