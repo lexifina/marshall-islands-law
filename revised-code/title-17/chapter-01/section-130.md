@@ -10,10 +10,10 @@
 
 (ii) to or on behalf of any partnership or private corporation in which any one or more of its directors, or officers, is interested as partner, director, officer or agent, or to or on behalf of any individual, partnership, or private corporation of which any one or more of its directors, or officers, is a guarantor.
 
-For the purpose of this Subsection the term “director” or “officer” includes the spouse, or children of a director or officer;
+For the purpose of this Subsection the term ‚director‛ or ‚officer‛ includes the spouse, or children of a director or officer;
 
 (c) grant or permit to be outstanding to its officers and employees unsecured loans or unsecured credit facilities which in aggregate amount, for any one officer or employee, exceed one year’s emoluments of such person.
 
-(2) In Subsection (1)(b) and (c) of this Section the expression “unsecured loans or unsecured credit facilities” means loans or credit facilities granted without security or collateral, or, with respect to any loan or credit facility granted with security, and any part thereof which at any time exceeds the market value of the assets constituting that security or collateral.
+(2) In Subsection (1)(b) and (c) of this Section the expression ‚unsecured loans or unsecured credit facilities‛ means loans or credit facilities granted without security or collateral, or, with respect to any loan or credit facility granted with security, and any part thereof which at any time exceeds the market value of the assets constituting that security or collateral.
 
-(3) Any bank which is in contravention of the provisions of this Section upon the commencement of this Chapter shall report the details to the Commissioner without revealing the names of the persons so involved. Such bank shall within twelve (12) months, or such further time as the Cabinet may determine, comply with the requirements of this Section. [P.L. 1987-9, §30.]
+(3) Any bank which is in contravention of the provisions of this Section upon the commencement of this Chapter shall report the details to the Commissioner without revealing the names of the persons so involved. Such bank shall within twelve (12) months, or such further time as the Cabinet may determine, comply with the requirements of this Section.[P.L. 1987-9, §30.]

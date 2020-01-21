@@ -6,4 +6,4 @@
 
 (3) In addition to the provisions of Subsection (2) above, the office of the Commissioner shall perform, upon assignment, the functions and duties of Registrar of Corporations, in which event such functions and duties shall not be in the office of the Attorney-General notwithstanding the provisions of the Corporations, Partnerships and Associations Act, 52 MIRC Parts I, II, II and IV.
 
-(4) The Commissioner shall be paid such remuneration as may be fixed by the Public Service Commission and shall function under the Minister of Finance who will act in consultation with the Cabinet. [P.L. 1987-9, §4.]
+(4) The Commissioner shall be paid such remuneration as may be fixed by the Public Service Commission and shall function under the Minister of Finance who will act in consultation with the Cabinet.[P.L. 1987-9, §4.]

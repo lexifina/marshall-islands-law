@@ -6,7 +6,7 @@
 
 (a) that the property was used in or in connection with the commission of the offense if it was in the person’s possession at the time of, or immediately after the commission of the offense for which the person was convicted; and
 
-(b) that the property was derived, obtained or realized as a result of the commission of the offense if it was acquired by the person before, during or within a reasonable time after the period of the commission of the offense of which the person was convicted, and the High Court is satisfied that the income of that person from sources unrelated to criminal activity of that person cannot reasonably account for the acquisition of that property.
+(b) that the property was derived, obtained or realized as a result ofthe commission of the offense if it was acquired by the person before, during or within a reasonable time after the period of the commission of the offense of which the person was convicted, and the High Court is satisfied that the income of that person from sources unrelated to criminal activity of that person cannot reasonably account for the acquisition of that property.
 
 (3) Where the High Court orders that property, other than money, be confiscated, the High Court shall specify in the order the amount that it considers to be the value of the property at the time when the order is made.
 
@@ -18,6 +18,6 @@
 
 (c) any hardship that may reasonably be expected to be caused to any victim or third party by the operation of the order, provided the victim or third party establishes no unlawful involvement or benefit from the transaction in which the person convicted was involved; and
 
-(d) the use that is ordinarily made of the property, or the use to which the property was intended to be put.
+(d) the use that is ordinarily made of the property, or the use to whichthe property was intended to be put.
 
 (5) Where the High Court makes a confiscation order, the High Court may give such directions as are necessary or convenient for giving effect to the order.

@@ -2,7 +2,7 @@
 
 (1) In granting a license to a bank (which license shall be in writing) the Commissioner, with the approval of the Cabinet:
 
-(a) shall specify whether the bank shall engage in local or offshore banking business; and
+(a) shall specify and confirm the bank’s engagement in local banking business; and
 
 (b) may specify any terms and conditions which shall be complied with by the bank.
 
@@ -12,7 +12,7 @@
 
 (4) A licensed bank shall not engage in any banking business other than the business specified in the license.
 
-(5) A domestic license granted under this Section shall remain valid unless revoked in accordance with Section 113. An offshore license granted under this Section shall initially be valid from the date of issue to the end of December of the same year and the offshore license shall thereafter be issued for a period of twelve (12) months beginning on the first day of January of each succeeding year.
+(5) A domestic license granted under this Section shall remain valid unless revoked in accordance with Section 113.
 
 (6) The application for renewal shall be made prior to the expiration of the current license along with the license fee and providing such information as may be required by the Commissioner under this Chapter or the regulations made thereunder.
 
@@ -26,4 +26,4 @@
 
 (9) Where the Commissioner intends to issue a notice under subsection
 
-(8) he shall inform the licensed bank of his intention to do so and afford it a period of 14 days in which to make representations in that regard; the Commissioner will take into account any such representations in deciding whether to proceed with the issue of the notice. [P.L. 198 7-9, §10, amended by P.L. 1998-74, §2.]
+(8) he shall inform the licensed bank of his intention to do so and afford it a period of 14 days in which to make representations in that regard; the Commissioner will take into account any such representations in deciding whether to proceed with the issue of the notice.[P.L. 198 7-9, §10, amended by P.L. 1998-74, §2.][amended by P.L.2019-114].

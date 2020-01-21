@@ -10,4 +10,4 @@ Each bank holding a domestic license shall:
 
 (d) upon receipt of shipping documents relating to the release of cargo, notify the cargo purchaser in simple and clear written language of all the fees and interest it may charge for holding or processing the documents; and
 
-(e) maintain a list of fees and charges for services provided, such list to be available for inspection by customers upon request. [P.L. 1987-9, §61 amended by P.L. 1998-74, §2.]
+(e) maintain a list of fees and charges for services provided, such list to be available for inspection by customers upon request.[P.L. 1987-9, §61 amended by P.L. 1998-74, §2.]

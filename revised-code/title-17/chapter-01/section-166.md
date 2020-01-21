@@ -12,7 +12,7 @@
 
 (c) nothing in this Act shall prevents a person that committed any other offense that generated the proceeds of crime from being convicted of an offense of money laundering in respect of those proceeds of crime;
 
-(d) a person who attempts, facilitates, comspires, or aids and abets any other person to commit an offence of money laundering commits an offense and is liable on conviction to the penalties specified under this section;
+(d) a person who attempts, facilitates, conspires, or aids and abets any other person to commit an offence of money laundering commits an offense and is liable on conviction to the penalties specified under this section;
 
 (e) for the purpose of this section, when proving that property is the proceeds of crime, it is not necessary that a person is convicted of the serious offence that generated the proceeds of crime;
 
