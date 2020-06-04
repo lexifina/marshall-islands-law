@@ -1,0 +1,5 @@
+# §208. Designation by the Minister.
+
+(1) The Minister must designate a person or entity for targeted financial sanctions if the Minister has reasonable grounds to believe that the criteria for designation prescribed by regulations has been met.
+
+(2) The designation of a person or entity by the Minister has immediate effect.
