@@ -6,4 +6,4 @@
 
 (a) under a contract of passenger carriage; or
 
-(b) who, with the consent of the carrier, is accompanying a vehicle or live animals which are covered by a contract for the carriage of goods. [P.L. 1990-92, §124.][Subsection (1) amended by P.L. 2006-53.]
+(b) who, with the consent of the carrier, is accompanying a vehicle or live animals which are covered by a contract for the carriage of goods.[P.L. 1990-92, §124.][Subsection (1) amended by P.L. 2006-53.]

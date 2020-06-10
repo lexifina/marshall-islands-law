@@ -8,4 +8,4 @@
 
 (4) Where the person liable or any other person establishes that he may be compelled to pay, at a later date, in whole or in part any such amount of compensation with regard to which such person would have enjoyed a right of subrogation pursuant to Subsections (2) and
 
-(3) of this Section, had the compensation been paid before the fund was distributed, the Court may order that a sufficient sum shall be provisionally set aside to enable such person at such later date to enforce his claim against the fund. [P.L. 1990-92, §129.]
+(3) of this Section, had the compensation been paid before the fund was distributed, the Court may order that a sufficient sum shall be provisionally set aside to enable such person at such later date to enforce his claim against the fund.[P.L. 1990-92, §129.]

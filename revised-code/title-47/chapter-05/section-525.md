@@ -6,4 +6,4 @@
 
 (a) air-cushion vehicles;
 
-(b) floating platforms constructed for the purpose of exploring or exploiting the natural resources of the sea-bed or the subsoil thereof. [P.L. 1990-92, §132.]
+(b) floating platforms constructed for the purpose of exploring or exploiting the natural resources of the sea-bed or the subsoil thereof.[P.L. 1990-92, §132.]
