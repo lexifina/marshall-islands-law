@@ -6,9 +6,9 @@ The Attorney-General may pursuant to the authorization granted under section 406
 
 (2) obtain and execute search warrants or other lawful instruments authorizing a search for things believed to be located in that foreign country, which may be relevant to investigations or proceedings in the RMI, and if found, seize them;
 
-(3) locate or restrain any property believed to be the proceeds of crime located in the foreign country;
+(3) locate or restrain any property suspected to be tainted property located in the foreign country;
 
-(4) confiscate any property believed to be located in the foreign country, which is the subject of a confiscation order made under any law in place in the RMI for the purpose of preventing money laundering or realizing proceeds of crime.
+(4) confiscate any property believed to be located in the foreign country, which is the subject of a confiscation order made under any law in place in the RMI for the purpose of preventing money laundering or realizing tainted property.
 
 (5) transmit to the RMI any such confiscated property or any proceeds realized therefrom, or any such evidence, documents, articles or things;
 
@@ -16,4 +16,4 @@ The Attorney-General may pursuant to the authorization granted under section 406
 
 (7) provide any other form of assistance in any investigation commenced or proceeding instituted in the RMI that involves or is likely to involve the exercise of a coercive power over a person or property believed to be in the foreign country; or
 
-(8) permit the presence of nominated persons during the execution of any request made under this Chapter . [P.L. 2002-67, §7.]
+(8) permit the presence of nominated persons during the execution of any request made under this Chapter . [P.L. 2002-67, §7.][P.L.2020-03, §3, §4]

@@ -4,7 +4,7 @@
 
 (a) foreign restraining order; or
 
-(b) foreign confiscation order, the Attorney-General may apply to the High Court of the RMI for entry and enforcement of the order under this Chapter or under any law in place in the RMI for the purpose of preventing money laundering or realizing proceeds of crime.
+(b) foreign confiscation order, the Attorney-General may apply to the High Court of the RMI for entry and enforcement of the order under this Chapter or under any law in place in the RMI for the purpose of preventing money laundering or realizing tainted property.
 
 (2) The High Court shall, on application by the Attorney- General, enter and enforce a foreign restraining order, if the Court is satisfied that at the time of entry and registration, the order is in force in the foreign country.
 
@@ -38,4 +38,4 @@
 
 (8) Entry and registration effected by means of a facsimile ceases to have effect at the end of the period of twenty-one (2l) days commencing on the date of entry and registration, unless a duly authenticated original of the order has been entered and registered by that time.
 
-(9) Where a foreign restraining order or a foreign confiscation order has been entered pursuant to this section, the order shall be deemed to apply in relation to the order as if the serious offense that is the subject of the order had been committed in the RMI, and the order had been made pursuant to the laws of the RMI. [P.L. 2002-67, §16.]
+(9) Where a foreign restraining order or a foreign confiscation order has been entered pursuant to this section, the order shall be deemed to apply in relation to the order as if the serious offense that is the subject of the order had been committed in the RMI, and the order had been made pursuant to the laws of the RMI. [P.L. 2002-67, §16.]P.L. 2020-03, §1(b)]
