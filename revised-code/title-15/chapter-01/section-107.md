@@ -1,10 +1,10 @@
-# §107. Criminal penalties; criminal complicity and inchoate offenses; no time limitation on prosecution; detention of suspected terrorists.
+# §107. Criminal penalties; criminal complicity and inchoate offenses;no time limitation on prosecution; detention of suspected terrorists.
 
 (1) Unless otherwise provided, any person convicted of an offence against this Act:
 
-(a) shall, where no other punishment is prescribed in respect of that offense, be punishable by a term of not less than 30 years and not more than life imprisonment, or a fine of not more than $100,000,000.00; or both;
+(a) shall, where no other punishment is prescribed in respect ofthat offense, be punishable by a term of not less than 30 years and not more than life imprisonment, ora fine of not more than $100,000,000.00; or both;
 
-(b) shall not be entitled to probation for an offense committed or have the term of imprisonment imposed on him run concurrently with any other term of imprisonment; and
+(b) shall not be entitled to probation for an offense committed or havethe term of imprisonment imposed on him run concurrently with any other term ofimprisonment; and
 
 (c) shall not be entitled to bail pending his trial or his appeal against conviction for the offense.
 
@@ -26,4 +26,4 @@ any crime established by this Act.
 
 (5) Where there is reasonable ground to believe that detention of any person is necessary for the purpose of preventing such person from engaging in acts of terrorism; or to prevent any person from interfering with an investigation relating to suspected terrorism, any law enforcement officer, immigration officer, or customs official in the Marshall Islands shall have the powers to detain such person for a period of 48 hours for purposes of investigation; provided, however, such period of detention may be extended by court order for an additional 7 days, without the filing of criminal charges against such person.
 
-(6) The court, in imposing sentence on any person convicted of a terrorism offense, shall order, in addition to any other sentence imposed, that the person forfeit to the Marshall Islands all property described in section 108. [P.L. 2002-65, §7]
+(6) The court, in imposing sentence on any person convicted of a terrorism offense, shall order, in addition to any other sentence imposed, that the person forfeit to the Marshall Islands all property described in section 108.[P.L. 2002-65, §7]

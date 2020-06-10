@@ -16,4 +16,4 @@
 
 (ii) to commit a theft or robbery of nuclear material in order to compel a natural or legal person, or an international organization, or country to do or to refrain from doing any act;
 
-commits a crime punishable by a term of not less than 30 years and not more than life imprisonment, or a fine of not more than $1,000,000,000.00; or both. [P.L. 2002-65, §36]
+commits a crime punishable by a term of not less than 30 years and not more than life imprisonment, ora fine of not more than $1,000,000,000.00; or both.[P.L. 2002-65, §36]

@@ -6,6 +6,6 @@ Any person who knowingly, directly or indirectly, delivers, places, discharges, 
 
 (2) with the intent to cause extensive destruction of such a place, facility or system, where such destruction results in or is likely to result in major economic loss;
 
-commits a crime punishable by a term of a term of not less than 30 years and not more than life imprisonment, or fine of not more than $1,000,000,000.00; or both. [P.L. 2002-65, §28]
+commits a crime punishable by a term of a term of not less than 30 years and not more than life imprisonment, orfine of not more than $1,000,000,000.00; or both.[P.L. 2002-65, §28]
 
 DIVISION 7 - PLASTIC EXPLOSIVES:

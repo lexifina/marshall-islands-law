@@ -2,11 +2,11 @@
 
 (1) “alleged offender” means a person as to whom there is sufficient evidence to determine prima facie that such person has engaged in terrorism;
 
-(2) “Attorney-General” means the Attorney-General of the Marshall Islands, and includes the Deputy Attorney-General or any Assistant Attorney-General to whom the Attorney -General delegates authority to carry out the duties and responsibilities of the Attorney-General established under this Act;
+(2) “Attorney-General” means the Attorney-General of the Marshall Islands,and includes the Deputy Attorney-General or any Assistant Attorney-General to whom the Attorney -General delegates authority to carry out the duties and responsibilities of the Attorney-General established under this Act;
 
-(3) “biological agent” means any micro-organism, virus, infectious substance, or biological product that may be engineered as a result of biotechnology, or any naturally occurring or bio-engineered component of any such micro-organism, virus, infectious substance, or biological product, capable of causing:
+(3) “biological agent” means any micro-organism, virus, infectious substance,or biological product that may be engineered as a result of biotechnology, or any naturally occurring or bio-engineered component of any such micro-organism, virus, infectious substance, or biological product, capable of causing:
 
-(a) death, disease, or other biological malfunction in a human, an animal, a plant, or another living organism; or
+(a) death, disease, or other biological malfunction in a human, an animal, a plant, oranother living organism; or
 
 (b) deterioration of food, water, equipment, supplies, or material of any kind; or
 
@@ -46,7 +46,7 @@ that has been developed, produced, transferred, acquired, retained, or possessed
 
 (9) “engage(s) in” with respect to terrorist acts, terrorism offenses and terrorism, means and includes, in an individual capacity or as a member of an organization:
 
-(a) to perpetrate, commit or carry out, or to incite to commit or carry out; or
+(a) to perpetrate, commit or carry out, or to incite to commit or carry out;or
 
 (b) to threaten, attempt, solicit, or conspire to carryout or commit; or
 
@@ -82,7 +82,7 @@ that has been developed, produced, transferred, acquired, retained, or possessed
 
 (a) any country other than the Marshall Islands;
 
-(b) every constituent part of such country, including a territory, dependency, or protectorate which administers its own laws;
+(b) every constituent part of such country, including a territory, dependency, orprotectorate which administers its own laws;
 
 (12) “foreign national” means a natural person who is a citizen of a country other than the Marshall Islands;
 
@@ -206,6 +206,8 @@ that has been developed, produced, transferred, acquired, retained, or possessed
 
 (c) biological weapon, or any other weapon involving a disease organism;
 
-(d) nuclear material, weapon or device, and any other weapon that is designed to release radiation or radioactivity at a level dangerous to human life. [P.L. 2002-65, §5]
+(d) nuclear material, weapon or device, and any other weapon that is designed to release radiation or radioactivity at a level dangerous to human life.[P.L. 2002-65, §5]
+
+PARTII-PROHIBITION, PUNISHMENT OF TERRORIST
 
 ACTIVITIES
