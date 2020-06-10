@@ -4,4 +4,4 @@
 
 (2) If limitation of liability is invoked without the constitution of a limitation fund, the provisions of Section 522 of this Chapter, shall apply correspondingly.
 
-(3) Questions of procedure shall be resolved in accordance with the lex fori. [P.L. 1990-92, §127]
+(3) Questions of procedure shall be resolved in accordance with the lexfori.[P.L. 1990-92, §127]

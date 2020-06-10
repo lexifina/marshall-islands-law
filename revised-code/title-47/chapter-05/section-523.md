@@ -12,4 +12,4 @@
 
 (d) in the state where the arrest is made.
 
-(3) The rules of Subsections (1) and (2) of this Section shall apply only if the claimant may bring a claim against the limitation fund before the Court administering that fund and the fund is actually available and freely transferable in respect of that claim. [P.L. 1990-92, §130.]
+(3) The rules of Subsections (1) and (2) of this Section shall apply only if the claimant may bring a claim against the limitation fund before the Court administering that fund and the fund is actually available and freely transferable in respect of that claim.[P.L. 1990-92, §130.]

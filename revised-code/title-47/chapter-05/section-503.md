@@ -14,4 +14,4 @@
 
 (f) claims of a person other than the person liable in respect of measures taken in order to avert or minimize loss for which the person liable may limit his liability in accordance with this Chapter, and further loss caused by such measures.
 
-(2) Claims set out in Subsection (1) of this Section, shall be subject to limitation of liability even if brought by way of recourse or for indemnity under a contract or otherwise. However, claims set out under Subsections 1(d), (e) and (f) of this Section, shall not be subject to limitation of liability to the extent that they relate to remuneration under a contract with the person liable. [P.L. 1990-92, §119.]
+(2) Claims set out in Subsection (1) of this Section, shall be subject to limitation of liability even if brought by way of recourse or for indemnity under a contract or otherwise.However, claims set out under Subsections 1(d), (e) and (f) of this Section, shall not be subject to limitation of liability to the extent that they relate to remuneration under a contract with the person liable.[P.L. 1990-92, §119.]

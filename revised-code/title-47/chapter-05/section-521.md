@@ -1,6 +1,6 @@
 # §521. Constitution of the fund.
 
-(1) Any person alleged to be liable may constitute a fund with the Court in respect of claims subject to limitation. The fund shall be constituted in the sum of such of the amounts set out in Sections 510 and 511 of this Chapter, as are applicable to claims for which that person may be liable, together with interest thereon from the date of the occurrence giving rise to the liability until the date of the constitution of the fund. Any fund thus constituted shall be available only for the payment of claims in respect of which limitation of liability can be invoked.
+(1) Any person alleged to be liable may constitute a fund with the Court in respect of claims subject to limitation. The fund shall be constituted in the sum of such of the amounts set out in Sections 510 and 511 of this Chapter, as are applicable to claims for which that person may be liable, together with interest thereon from the date of the occurrence giving rise to the liability until the date of the constitution of the fund.Any fund thus constituted shall be available only for the payment of claims in respect of which limitation of liability can be invoked.
 
 (2) A fund may be constituted, either by depositing the sum, or by producing a guarantee considered to be adequate by the Court.
 
