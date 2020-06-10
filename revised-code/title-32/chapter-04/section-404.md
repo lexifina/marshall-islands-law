@@ -56,12 +56,24 @@ Unless the subject or context otherwise requires, in this Chapter:
 
 (q) “serious offense” means an offense against a provision of:
 
-(i) any law of the RMI, which is a criminal offense punishable by imprisonment for a term of more than one year;
+(i) any law of the RMI, for which the maximum penalty is imprisonment or other deprivation of liberty for a period of not less than 12 months or imposition of a fine of $5,000 or more; or
 
-(ii) a law of a foreign country, in relation to acts or omissions, which had they occurred in the RMI, would have constituted a criminal offense punishable by imprisonment for a term of more than one year;
+(ii) a law of a foreign country, in relation to acts or omissions, which had they occurred in the RMI, would have constituted an offense for which the maximum penalty is imprisonment or other deprivation of liberty for a period of not less than 12 months or imposition of a fine of $5,000 or more; and
+
+(r) “tainted property” means:
+
+(i) property used, or intended to be used, in the commission of a
+
+serious offense, or in connection with the commission of a serious offense;
+
+(ii) proceeds of crime, as defined in paragraph (n) of this section;
+
+or
+
+(iii) property of corresponding value.
 
 (2) A reference in this Chapter to the law of:
 
 (a) the RMI; or
 
-(b) any foreign country, includes a reference to a written or unwritten law of, or in force in, any part of the RMI or that foreign country, as the case may be. [P.L. 2002-67, §5.]
+(b) any foreign country, includes a reference to a written or unwritten law of, or in force in, any part of the RMI or that foreign country, as the case may be. [P.L. 2002-67, §5.][para (q) (i)(ii) amended and para (r) inserted by P.L.2020-03]
