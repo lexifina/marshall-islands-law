@@ -1,6 +1,6 @@
 # §139. Implementing regulations.
 
-The Minister may prescribe such rules and regulations, as the Minister deems reasonably necessary to implement the provisions of this Act. [P.L. 2002-65, §39]
+The Minister may prescribe such rules and regulations, as the Minister deems reasonably necessarytoimplement the provisions of this Act.[P.L. 2002-65, §39]
 
 SCHEDULE
 

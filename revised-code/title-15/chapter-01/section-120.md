@@ -12,4 +12,4 @@ commits a crime punishable by the penalties established by section 107 (1) (a) o
 
 (2) For an act to constitute an offense under this section it shall not be necessary that the funds were actually used to commit or carry out a terrorism offense, or terrorist act.
 
-(3) Citizens and nationals of the Marshall Islands and any persons and entities within the Marshall Islands are prohibited from making any funds, financial assets or economic resources or financial or other related services available, directly or indirectly, to any person referred to in subsection 1(b) or 1(c). [P.L. 2002-65, §20]
+(3) Citizens and nationals of the Marshall Islands and any persons and entities within the Marshall Islands are prohibited from making any funds, financial assets or economic resources or financial or other related services available, directly or indirectly, to any person referred to in subsection 1(b) or 1(c).[P.L. 2002-65, §20]

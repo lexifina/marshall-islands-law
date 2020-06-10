@@ -4,4 +4,4 @@
 
 (2) Nothing in this Act entitles the Marshall Islands or any other country to undertake in the territory of the other the exercise of jurisdiction or performance of functions that are exclusively reserved for the authorities of that country by its domestic law.
 
-(3) Persons shall be immune from suit and civil liability for actions taken in good faith pursuant to and in accordance with this Act. [P.L. 2002-65, §37]
+(3) Persons shall be immune from suit and civil liability for actions taken in good faith pursuant to and in accordance with this Act.[P.L. 2002-65, §37]

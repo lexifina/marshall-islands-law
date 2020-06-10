@@ -8,4 +8,4 @@
 
 (4) No action shall be maintained under subsection (1) for injury or loss by reason of an act of war.
 
-(5) No action shall be maintained under subsection (1) against the Marshall Islands, an agency of the Marshall Islands, or an officer or employee of the Marshall Islands or any agency thereof, acting within his or her official capacity or under color of legal authority. [P.L. 2002-65, §11]
+(5) No action shall be maintained under subsection (1) against the Marshall Islands, an agency of the Marshall Islands, or an officer or employee of the Marshall Islands or any agency thereof, acting within his or her official capacity or under color of legal authority.[P.L. 2002-65, §11]

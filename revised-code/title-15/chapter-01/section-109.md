@@ -10,6 +10,6 @@
 
 (a) a director, officer or agent of a corporation or other legal person within the scope of his or her actual or apparent authority; or
 
-(b) any other person at the direction or with the consent or agreement (whether express or implied) of a director, officer or agent of the corporation or legal person, where the giving of such direction, consent or agreement is within the scope of the actual or apparent authority of the director, officer or agent;
+(b) any other person at the direction or with the consent or agreement(whether express or implied) of a director, officer or agent of the corporation or legal person, where the giving of such direction, consent or agreement is within the scope of the actual or apparent authority of the director, officer or agent;
 
-shall be deemed, for the purposes of this Act, to have also been engaged in by the corporation or legal person. [P.L. 2002-65, §9]
+shall be deemed, for the purposes of this Act, to have also been engaged in by the corporation or legal person.[P.L. 2002-65, §9]

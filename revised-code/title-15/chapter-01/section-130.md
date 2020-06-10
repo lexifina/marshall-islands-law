@@ -20,4 +20,4 @@ In any airspace or territory where any international civil aviation convention o
 
 (b) destroys or seriously damages the facilities of an airport serving international civil aviation or aircraft not in service located thereon or disrupts the services of the airport;
 
-commits an offense punishable under section 107 (1) (a); provide however that where in committing the offense, the person uses or deploys a weapon of mass destruction, the person shall be liable to a fine of up to $1,000,000,000.00. [P.L. 2002-65, §30]
+commits an offense punishable under section 107 (1) (a); provide however that where in committing the offense, the person uses or deploys a weapon of mass destruction, the person shall be liable to a fine of up to $1,000,000,000.00.[P.L. 2002-65, §30]

@@ -28,8 +28,8 @@
 
 (c) was directed towards or resulted in a crime committed in an attempt to compel the Marshall Islands to do or abstain from doing any act; and
 
-(d) was committed by a stateless person who has his or her habitual residence in the Marshall Islands.
+(d) was committed by a stateless person who has his or her habitual residence in theMarshall Islands.
 
 (4) Where a person is suspected to have engaged in terrorism and the alleged offender is present in the Marshall Islands, in a case where the Marshall Islands has jurisdiction, and the alleged offender is not extradited to a foreign country that has established jurisdiction over the offense or the alleged offender, the Attorney-General shall whether or not the offense was committed in the Marshall Islands, have authority to prosecute the person in accordance with any law that is for the time being in force in the Marshall Islands.
 
-(5) Application of any provisions of this Act, relating to or implementing the provisions of any international terrorism convention or protocol, shall conform to and meet the requirements of the particular convention or protocol, and shall be subject to the exclusions and jurisdictional requirements contained therein. [P.L. 2002-65, §4]
+(5) Application of any provisions of this Act, relating to or implementing the provisions of any international terrorism convention or protocol, shall conform to and meet the requirements of the particular convention or protocol, and shall be subject to the exclusions and jurisdictional requirements contained therein.[P.L. 2002-65, §4]

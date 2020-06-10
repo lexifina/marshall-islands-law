@@ -8,4 +8,4 @@ The Attorney-General, and other law enforcement authorities and officers of the 
 
 (3) the United States, in accordance with the duties and responsibilities of the Marshall Islands under the Compact of Free Association with the United States;
 
-(4) any other foreign country that is a member of the United Nations. [P.L. 2002-65, §16]
+(4) any other foreign country that is a member of the United Nations.[P.L. 2002-65, §16]
