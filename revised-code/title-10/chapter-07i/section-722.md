@@ -1,3 +1,3 @@
 # §722. Transition.
 
-Upon the commencement of this Act, all rights, duties and obligations, assets and liabilities, and all acts, transactions, matters and things done, determined or entered into by the Kwajalein Atoll Atoll Development Authority established under the Kwajalein Atoll Development Authority Restoration Act 2008, shall be transferred and vest in the Kwajalein Atoll Development Authority established under this Act.
+Upon the commencement of this Act, all rights, duties and obligations, assets and liabilities, and all acts, transactions, matters and things done, determined or entered into by the Kwajalein Atoll Development Authority established under the Kwajalein Atoll Development Authority Restoration Act 2008, shall be transferred and vest in the Kwajalein Atoll Development Authority established under this Act.

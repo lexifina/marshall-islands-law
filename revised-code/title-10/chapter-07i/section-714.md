@@ -6,7 +6,7 @@
 
 (c) Notwithstanding anything to the contrary, there shall be paid into the Fund:
 
-(i) the sum of $1.9 million annually, as adjusted for inflation as a Subgrantee of the Government under the subsection 211(b)(2) of the Compact, as Amended, provided pursuant to pursuant to Paragraph 4(b) of Article X of the Military Use and Operating Rights Agreement between the Government of the United States and the Government of the Republic of the Marshall Islands, as may be allocated pursuant to the Fiscal Procdures Agreement or other agreement to the Compact;
+(i) the sum of $1.9 million annually, as adjusted for inflation as a Subgrantee of the Government under the subsection 211(b)(2) of the Compact, as Amended, provided pursuant to pursuant to Paragraph 4(b) of Article X of the Military Use and Operating Rights Agreement between the Government of the United States and the Government of the Republic of the Marshall Islands, as may be allocated pursuant to the Fiscal Procedures Agreement or other agreement to the Compact;
 
 (ii) any money appropriated by Nitijela for the purposes of the Authority, either generally or relating to any particular purpose; and
 
