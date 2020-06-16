@@ -22,4 +22,6 @@ the term shall not include taxes imposed on gross revenue, and sales taxes which
 
 (9) ‚retail store‛ means a location at which essential commodities are regularly offered for sale at retail to ultimate consumers;
 
-(10) ‚sale‛ means the transfer of title or possession of an essential commodity to a person whether for a monetary consideration or by means of barter. ‚Sale‛ does not include a casual sale by a person not regularly engaged in the trade or business of offering commodities for sale. [P.L. 1992-12, §3.]
+(10) ‚sale‛ means the transfer of title or possession of an essential commodity to a person whether for a monetary consideration or by means of barter. ‚Sale‛ does not include a casual sale by a person not regularly engaged in the trade or business of offering commodities for sale.
+
+(11) ‚police prosecutor‛ shall have the same meaning as the term Police Prosecutor in Section 502 of the Legal Profession Act 1991.[P.L. 1992-12, §3.][Subsection 11 inserted as new by P.L.2020-13]
