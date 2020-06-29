@@ -2,7 +2,7 @@
 
 (1) The Commissioner, amongst other duties:
 
-(a) shall receive, analyze, and disseminate reports of transactions issued by financial institutions or cash dealers pursuant to Section 170 and Section 170A of this Act.
+(a) shall receive, analyze, and disseminate reports of transactions issued by banks, DNFBPs, and financial services providers pursuant to Section 170 and Section 170A of this Act;
 
 (b) shall send any such report to the appropriate law enforcement authorities, if there are reasonable grounds to suspect that the transaction is suspicious;
 
