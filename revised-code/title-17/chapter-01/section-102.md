@@ -80,7 +80,7 @@ In this Chapter
 
 (s) ‚nonresident‛ means an individual, corporation, or other juridical person or any unincorporated body not included in the definition of ‚resident‛;
 
-(t) ‚financial services providers‛ means any person who carries on a business as a domestic financial institution ,other than a bank, or cash dealer as defined in section 102(e), including a person who offers financial products, which may include virtual assets, or advises, provides mediation services, provides reinsurance mediation services, or moneylenders or acts as an authorized agent in respect of financial product such as fund managers, pension or retirement funds, credit unions, financial advisers, insurers, development finance institutions privately operated or government-owned, finance companies;
+(t) ‚financial services providers‛ means any person, other than a bank, who carries on a business as a domestic financial institution as defined in section 102(n) or who carries on a business as a cash dealer as defined in section 102(e), including a person who offers financial products, which may include virtual assets, or advises, provides mediation services, provides reinsurance mediation services, or moneylenders or acts as an authorized agent in respect of financial products such as fund managers, pension or retirement funds, credit unions, financial advisers, investment managers or providers, insurers, development finance institutions privately operated or government-owned, finance companies;
 
 (u) ‚person‛ means an individual, company, corporation, partnership or any-body incorporate or unincorporated and includes every director, manager, agent or secretary of such person;
 
@@ -108,9 +108,9 @@ In this Chapter
 
 (dd) ‚serious offense‛ means an offense against a provision of:
 
-(i) Any other law in the Republic of the Marshall Islands, for whichthe maximum penalty is imprisonment or other deprivation of liberty for a period of not lessthan 12 months;
+(i) any law in the Republic for which the maximum penalty is imprisonment or other deprivation of liberty for a period of not less than 12 months or imposition of a fine of $5,000 or more; or
 
-(ii) a law of a foreign State, in relation to acts or omissions, which had they occurred in the Republic of the Marshall Islands, would have constituted an offense for which the maximum penalty imprisonment or other deprivation of liberty for a period of not less than 12 months.
+(ii) a law of a foreign State, in relation to acts or omissions which, had they occurred in the Republic, would have constituted an offense for which the maximum is penalty imprisonment or other deprivation of liberty for a period of not less than 12 months or imposition of a fine of $5,000 or more.
 
 (ee) ‚substantial interest‛:
 
@@ -118,6 +118,14 @@ In this Chapter
 
 (ii) in relation to a firm, means the beneficial interest held therein by an individual or his close relation, whether individually or taken together, exceeding twenty-five percent (25%) of the total capital subscribed by all the partners of the said firm, or the existence of a guarantee or indemnity given by an individual or his close relation on behalf of such firm.
 
-(ff) ‚tainted property‛ means any property obtained in whole or in part from the proceeds of a criminal offense or from the proceeds of money laundering.
+(ff) ‚tainted property‛ means:
 
-(gg) ‚trust business‛ means the business of acting for the benefit of another in a fiduciary capacity whether as trustee, executor, administrator or any similar capacity. [P.L. 1987-9, §2.][paragraphs re-numbered to accommodate additional definitions added by P.L. 2000-20]][amended by P.L.2019-114].
+(i) property used, or intended to be used, in the commission of a
+
+serious offense, or in connection with the commission of a serious offense;
+
+(ii) proceeds of crime, as defined in paragraph (x) of this section;
+
+(iii) property of corresponding value;
+
+(gg) ‚trust business‛ means the business of acting for the benefit of another in a fiduciary capacity whether as trustee, executor, administrator or any similar capacity. [P.L. 1987-9, §2.][paragraphs re-numbered to accommodate additional definitions added by P.L. 2000-20]][Amended by P.L.2019-114][Amended by P.L.2020-07]
