@@ -4,7 +4,9 @@
 
 (a) The reserves of the Fund in excess of the requirements for the current operations shall be invested and reinvested by or under the Authority of the Administration. The Administration shall invest its reserves to ensure the greatest return commensurate with sound financial policies.
 
-(b) The Administration shall have the full power to manage the investments as in its considered judgment seems most appropriate to the requirements and objectives of the Administration, including but not limited to the power to hold, sell, purchase, convey, assign, transfer, dispose of, lease, subdivide, or partition any asset held or proceeds thereof; to execute or cause to be executed relevant documents; to enter into protective agreements, execute proxies, or grant consents; and to do all other things necessary or appropriate to its position as an owner or creditor.
+(b) The Administration shall have the full power to manage the investments as in its considered judgment seems most appropriate to the requirements and objectives of the Administration, including but not limited to the power to hold, sell, purchase, convey, assign, transfer, dispose of, lease, subdivide, or partition any asset held or proceeds thereof; to execute or cause to be executed relevant documents; to enter into protective agreements, execute proxies, or grant consents;
+
+and to do all other things necessary or appropriate to its position as an owner or creditor.
 
 (c) All proceeds and income from investments, of whatever nature, shall be credited to the account of the Fund. Transactions in marketable securities shall be carried out at the prevailing market prices.
 

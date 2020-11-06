@@ -10,7 +10,9 @@
 
 (A)October 1, 2017: the amount shall be equal to two-
 
-thirds (2/3) of the reductions stated in Section 134 (c) and 134 (d); and (B)October 1, 2018: the amount shall be equal to one-
+thirds (2/3) of the reductions stated in Section 134 (c) and 134 (d); and
+
+(B)October 1, 2018: the amount shall be equal to one-
 
 third (1/3) of the reductions stated in Section 134(c) and 134(d).
 
