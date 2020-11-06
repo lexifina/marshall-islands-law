@@ -8,6 +8,16 @@
 
 (3) Subject to Sections 140 and 144 of this Chapter, the monthly amount of the benefit a surviving child is entitled to receive shall be twenty-five percent (25%) of the amount of the basic benefit computed on the earnings of the deceased worker or self-employed worker.
 
-(4) For purposes of this Section, a child shall be deemed to be or have been, at any relevant time, dependent upon a worker or self-employed worker if the worker or self-employed worker provided regular and substantial support to or on behalf of the child. A natural or legally adopted child is presumed to be dependent upon the worker parent, absent evidence to the contrary. A customarily adopted child or a stepchild is dependent upon the worker or self-employed worker only if at the time of the worker’s death the child had lived in the worker’s home continuously for one year and during that time the customarily adopting parent or step-parent was contributing at least one-half of the child’s support.
+(4) For purposes of this Section, a child shall be deemed to be or have been, dependent upon a worker or self-employed worker if the worker or self-employed worker provided regular and substantial support to or on behalf of the child when the worker was less than 50 years of age after March 6, 2017.
 
-(5) A child’s benefits shall be paid to the individual upon whom the child is currently dependent. [P.L. 1990-75, §39: amended by P.L. 1991-141, §2(7); P.L. 1994-104, §2(3).]
+(5) A natural or legally adopted child is presumed to be dependent upon worker’s parent, absent evidence to the contrary.
+
+(6) Unless restricted by law, a customarily adopted child, or a stepchild upon the worker or self-employed worker only if:
+
+(a) at the time of the worker’s death the child had lived in the worker’s home continuously for few years;
+
+(b) during those times the customarily adopting parent or step-parent was contributing at least one-half of the child’s support;
+
+(c) during those times a parent and child relationship existed between the adopting parent or step parent and the child exclusively of the natural parents.
+
+(7) A child’s benefits shall be paid to the individual upon whom the child is currently dependent. [P.L. 1990-75, §39: amended by P.L. 1991-141, §2(7); P.L. 1994-104, §2(3).][amended by P.L.2019-30]

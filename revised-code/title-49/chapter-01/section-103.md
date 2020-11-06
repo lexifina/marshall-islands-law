@@ -36,7 +36,7 @@ In this Chapter, unless the context otherwise requires:
 
 (q) ‚Early Retirement‛ means retirement when a worker or a self-employed worker elects to retire before meeting the requirements for normal retirement. A worker or self-employed worker must have attained the age of fifty-five (55) and be service insured to be entitled to early retirement as set forth in Paragraph 136(1)(a) of this Chapter prior to March 6, 2017. Effective March 6, 2017 this section shall no longer be applied.
 
-(r) ‚Earnings‛ means compensation of any kind, including without limitation any salary, wage, bonus, tip, stipend, allowance or fee, paid by the employer to or on behalf of the worker in cash or in any other form, but not including:
+(r) ‚Earnings‛ means compensation of any kind, including without limitation any salary, wage, bonus, tip, allowance or fee, paid by the employer to or on behalf of the worker in cash or in any other form, but not including:
 
 (i) payments made by the employer as a result of an accident or sickness of the worker (other than sick leave);
 
@@ -62,11 +62,13 @@ In this Chapter, unless the context otherwise requires:
 
 (xii) reasonable session allowances for elected officials; and
 
-(xiii) payments made in cash, or any form other than cash, for casual labor not exceeding one week in any month of a quarter if the work is not performed in the course of the employer’s trade or business.
+(xiii) payments made in cash, or any form other than cash, for casual labor not exceeding one week in any month of a quarter if the work is not performed in the course of the employer’s trade or business, except for taxi drivers. For purposes of this Chapter, earnings shall be computed to the nearest cent;
 
-For purposes of this Chapter, earnings shall be computed to the nearest cent.
+(xiv) payment to account of sickness or accident disability, or any payment of medical or hospitalization expenses, made by the employer, provided however, that normal wages or salaries paid to an employee for a period of time during which he is excused from work because of sickness shall not be excluded from wages and salaries under this paragraph; and
 
-(s) ‚Employee‛ means any natural person who, under the common law rules applicable in determining the employer-employee relationship, has entered into or works under a contract with an employer in any capacity, excluding that of an independent contractor, whether the contract is express or implied, oral or written, requiring the personal execution of any work or labor and includes all employees of the Government of the Republic of the Marshall Islands, Local Governments, any firm, company, partnership, corporation, association, joint venture, religious organization or other entity, and all elected officials and self-employed workers.
+(xv) any payment made to or on behalf of an employee or to his beneficiary from a trust or annuity including distributions from qualified pension or deferred compensation plan trusts and annuities that are funded in whole or part by taxable wages.
+
+(s) ‚Employee‛ means any natural person who, under the common law rules applicable in determining the employer-employee relationship, has entered into or works under a contract with an employer in any capacity, excluding that of an independent contractor except for taxi-driver, whether the contract is express or implied, oral or written, requiring the personal execution of any work or labor and includes all employees of the Government of the Republic of the Marshall Islands, Local Governments, any firm, company, partnership, corporation, association, joint venture, religious organization or other entity, and all elected officials and self-employed workers.
 
 (t) ‚Employer‛ means any natural person, self-employed worker, the Government of the Republic of the Marshall Islands, Local Governments, any firm, company, partnership, corporation, association, joint venture, religious organization or other entity that employs or on whose behalf are employed any employee.
 
@@ -90,7 +92,7 @@ For purposes of this Chapter, earnings shall be computed to the nearest cent.
 
 (dd) ‚Minister‛ means the Minister responsible for health services.
 
-(ee) ‚Normal Retirement‛ means retirement when a worker or self-employed worker attains the age of sixty (60) years and is fully insured as set forth in Paragraph 136(1)(b) of this Chapter prior to March 6, 2017.
+(ee) ‚Normal Retirement‛ means retirement when a worker or self-employed worker attains the age of sixty (60) years prior to March 6, 2017, and is fully insured as set forth in Paragraph 136(1)(b) of this Chapter.
 
 (ff) ‚Parent‛ means a person’s natural, legally adoptive, customarily adoptive or step parent; provided that parental rights have not been terminated by law or custom.
 
@@ -116,4 +118,4 @@ For purposes of this Chapter, earnings shall be computed to the nearest cent.
 
 (oo) ‚United States‛ means the United States of America.
 
-(pp) ‚Worker‛ means an employee covered by this Chapter pursuant to Section 104. [P.L. 1990-75 §3; amended by P.L. 1990-103, 2(1)-(8); P.L. 1991-141, §2(1) and2(2); P.L. 1992-29, §2(1) and 2(2); P.L. 1993-73,§2(1).][para (k) amended by P.L 2016-26]
+(pp) ‚Worker‛ means an employee covered by this Chapter pursuant to Section 104. [P.L. 1990-75 §3; amended by P.L. 1990-103, 2(1)-(8); P.L. 1991-141, §2(1) and2(2); P.L. 1992-29, §2(1) and 2(2); P.L. 1993-73,§2(1).][para (k) amended by P.L 2016-26][amended by P.L.2017-30][para (s) and (r), taxi-driver is inserted by P.L.2018- 98].
