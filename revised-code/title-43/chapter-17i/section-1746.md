@@ -1,0 +1,3 @@
+# §1746. Obstruction in the Performance of official Duties.
+
+(1) The obstruction of the Passport Officers, the Director, members of the Passport Review Panel, the Attorney General or any other officer performing pertinent duties under this Act is hereby prohibited. Any person who knowingly and intentionally obstructs these officers in the execution of their duties by threatening, assaulting, or intentionally hindering these officers in the exercise of their functions is guilty of an offence and, upon conviction, is liable to a fine not exceeding five thousand dollars ($5,000), or imprisonment for a term not exceeding three (3) years, or both.
