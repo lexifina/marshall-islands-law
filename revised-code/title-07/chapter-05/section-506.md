@@ -22,4 +22,4 @@
 
 (g) Seafood, meat, or vegetable broths, or soups, but not juices; and
 
-(h) Milk and all other dairy-derived products, except tea and coffee drinks with trace amounts of these products.
+(h) Milk and all other dairy-derived products, except tea and coffee drinks, regardless of diary-derived product content. [amended by P.L 2018-54]

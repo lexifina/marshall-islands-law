@@ -34,24 +34,22 @@
 
 (p) “Prescribeddateforprohibition” means the five (5) months after promulgation of regulations.
 
-(q) "Redeemer" means a person, other than a dealer or distributor, who demands the refund value in exchange for the empty deposit beverage container;
+(q) “Recyclable” means an article designed to be recycled;
 
-(r) “Recyclable” means an article designed to be recycled;
+(r) “Recycled paper bag” means a paper bag that is manufactured from recycled content and displays the words made from recycled material and/or is recyclable;
 
-(s) “Recycled paper bag” means a paper bag that is manufactured from recycled content and displays the words made from recycled material and/or is recyclable;
+(s) "Redeemer" means a person, other than a dealer or distributor, who demands the refund value in exchange for the empty deposit beverage container;
 
-(t) "Redeemer" means a person, other than a dealer or distributor, who demands the refund value in exchange for the empty deposit beverage container;
+(t) “Republic” means the Republic of the Marshall Islands;
 
-(u) “Republic” means the Republic of the Marshall Islands;
+(u) “Reusable” means an article designed to be reused again repeatedly recyclable means an article designed to be recycled Prescribed date for prohibition’ means the five (5) months after promulgation of regulations;
 
-(v) “Reusable” means an article designed to be reused again repeatedly recyclable means an article designed to be recycled Prescribed date for prohibition’ means the five (5) months after promulgation of regulations;
+(v) “Reusable shopping bag” means shopping bags which are not plastic that can be reused many times, including local baskets; this is an alternative to plastic shopping bags;
 
-(w) “Reusable shopping bag” means shopping bags which are not plastic that can be reused many times, including local baskets; this is an alternative to plastic shopping bags;
+(w) “Sells” means to give or hand over something in exchange plastic bags for money cash or other items. “Sale” shall have a corresponding definition;
 
-(x) “Sells” means to give or hand over something in exchange plastic bags for money cash or other items. “Sale” shall have a corresponding definition;
+(x) “Plastic shopping bags” mean a carryout bag composed primarily of thermoplastic synthetic polymeric material, which is provided by a store to a customer at the point of sale and incidental to the purchased of other goods;
 
-(y) “Shopping Plastic shopping bags” mean a carryout bag composed primarily of thermoplastic synthetic polymeric material, which is provided by a store to a customer at the point of sale and incidental to the purchased of other goods;
-
-(z) “Styrofoam” means any goods that contain plastic foam which are formed with the use of any gas or volatile liquid introduced into liquid plastic to make polystyrene bubbles.
+(y) “Styrofoam” means any goods that contain plastic foam which are formed with the use of any gas or volatile liquid introduced into liquid plastic to make polystyrene bubbles. [amended by P.L 2018-54]
 
 PLATES, AND PLASTIC SHOPPING BAGS

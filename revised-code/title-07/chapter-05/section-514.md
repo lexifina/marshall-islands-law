@@ -1,6 +1,6 @@
-# §514. Environment Fund.
+# §514. Recycling Fund.
 
-(1) The Environmental Fund is hereby established as a special revenue account within the National Treasury and under the control and supervision of the Ministry of Finance, which must provide for its administration in accordance with the Financial Management Act of 1990.
+(1) The Recycling Fund is hereby established as a special revenue account within the National Treasury and under the control and supervision of the Ministry of Finance, which must provide for its administration in accordance with the Financial Management Act of 1990.
 
 (2) The sources of the Fund consist of:
 
@@ -26,4 +26,4 @@
 
 (6) Fines payable under this Act are to be paid to the Ministry of Finance and deposited into the General Fund of the Marshall Islands.
 
-(7) The Secretary of Finance shall maintain proper accounts and records of the Fund, and the accounts are to be provided to the Nitijela by the Minister of Finance pursuant to Article VIII, Section 5(4), of the Constitution.
+(7) The Secretary of Finance shall maintain proper accounts and records of the Fund, and the accounts are to be provided to the Nitijela by the Minister of Finance pursuant to Article VIII, Section 5(4), of the Constitution. [amended by P.L 2018-54]
