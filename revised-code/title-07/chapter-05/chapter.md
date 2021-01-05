@@ -6,7 +6,7 @@ CHAPTER 5 - STYROFOAM CUPS AND PLATES, AND PLASTIC
 
 AN ACT toban the importation, manufacturing, sale or distribution of Styrofoam cups and plates, disposable plastic cups and plates and plastic shopping bags and to implement container deposits provisions.
 
-Commencement: Oct 18, 2016 Source: P.L. 2016-17
+Commencement: Oct 18, 2016 Source: P.L. 2016-17 P.L 2018-54
 
 PART I - PRELIMINARY
 
