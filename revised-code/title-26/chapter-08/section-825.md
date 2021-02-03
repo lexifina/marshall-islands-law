@@ -1,16 +1,8 @@
-# §825. Best interest of child and other Considerations.
+# §825. Best Interest of the Child.
 
-(1) No adoption shall be granted unless the court, based on clear and convincing evidence, is satisfied:
+(1) No adoption shall be granted unless the court, based on clear and convincing evidence, is satisfied that granting the adoption is in the best interest of the child.
 
-(a) that the necessary consents have been obtained;
-
-(b) that the consents were given voluntarily and not coerced by conduct prohibited under this or any other Act;
-
-(c) that the natural parent(s) or guardian(s) fully understand the consequences of an adoption;
-
-(d) most importantly, that granting the adoption is in the best interest of the child;
-
-(2) In determining the issue of what is in the best interests of the child, the Court may, in addition to other considerations, consider, inter alia:
+(2) In determining the best interests of the child, the court may, in addition to other considerations, consider:
 
 (a) the child’s safety, health and welfare, and the resources available to meet those needs;
 
@@ -22,4 +14,4 @@
 
 (e) the child’s views toward being adopted; and
 
-(f) the resources available to meet the child’s natural needs. [P.L. 2004-64, §25.]
+(f) the resources available to meet the child’s l needs. [P.L. 2004-64, §25.][amended by P.L. 2018-92.]

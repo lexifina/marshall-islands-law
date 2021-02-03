@@ -1,23 +1,21 @@
 # §813. Consent to Adoption.
 
-(1) Unless consent is specified as unnecessary under respective subsections hereof, a petition to adopt a child may be granted only if the following written consents have been obtained. [P.L 2016-21, §13.]
+(1) Unless consent is not required pursuant to Section 816, a petition to adopt a child may be granted only if the following written consents have been obtained; [P.L 2016-21, §13.]
 
-(a) consent of the natural parents(s);
+(a) consent of the birth parents;
 
-(b) if the child to be adopted is not in the custody or care of either parent, consent of the person(s) who have primary guardianship or custody of the child pursuant to a court Order or to Marshallese culture. [P.L. 2004-64, §13.]
+(b) if the child to be adopted is not in the custody or care of either birth parent, consent of the person(s) who have primary guardianship or custody of the child pursuant to a court order or pursuant to Marshallese culture; and
 
-(2) Such consent shall be based on the following factors:
+(c) if the child to be adopted is older than 12 years of age, consent of the child. [P.L. 2004-64, §13.][P.L. 2018-92.]
 
-(a) Consent was not induced by payment or compensation of any kind;
+(2) In order for a consent to be valid, it must shown:
 
-(b) Consent of the mother, where required, was given only after the birth of the child(ren);
+(a) that the consent was not induced by payment or compensation of any kind;
 
-(c) With regard to the age and degree of maturity of the child:
+(b) that the person giving consent was not under the influence of mind altering drugs, alcohol or other chemicals which impaired that person’s judgement or clarity of thought at the time consent was given;
 
-(i) he/she has been counselled and duly informed of the effects of the adoption and of his/her consent thereto;
+(c) that the consent was freely and knowingly and voluntarily given;
 
-(ii) consideration was given to his/her wishes and opinions; and
+(d) for a birth mother’s consent, that the consent was given only after the birth of the child; and
 
-(iii) his/her consent where required, have been freely given and expressed in writing.
-
-(3) Subsection (1) of this Section is subject to the determination by the Central Adoption Authority that, after possibilities for placement of the child within the Republic have been given due consideration, an inter-country adoption is in the child’s best interest. [subsection 2 and 3 are inserted as new of Sections 13 by P.L 2016-21, §13.]
+(e) for a child’s consent, that the child was counselled and duly informed of the effects of the adoption and of his/her consent thereto; and that consideration was given to the child’s wishes and opinions. [subsection 2 and 3 are inserted as new of Sections 13 by P.L 2016-21, §13.][amended by P.L. 2018-92 and [Subsection 3 repealed]]

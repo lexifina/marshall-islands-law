@@ -1,9 +1,9 @@
-# §821. Certification of Readiness for Final Hearing.
+# §821. Certificate of Readiness for Final Hearing.
 
-(1) Upon complete filing of the contents of the petition and the accompanying documents as required in Section 812 above, the Court may, upon motion of the petitioner(s):
+(1) Upon filing of the petition and documents required by this Chapter, the Court may, upon motion of the petitioner(s):
 
-(a) Issue a Certification of Readiness for Final Hearing; or
+(a) Issue a Certificate of Readiness for Final Hearing; or
 
-(b) Order further investigation on specified matters.
+(b) order further investigation of specified matters.
 
-(2) The issuance of a Certificate for Readiness for Hearing is not a substitute for competent proof of all required evidence at final adoption hearing. [P.L. 2004-64, §21.]
+(2) The issuance of a Certificate for Readiness for Final Hearing is not a substitute for competent proof of all required evidence at the final adoption hearing. [P.L. 2004-64, §21.]
