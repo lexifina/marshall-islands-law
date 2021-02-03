@@ -1,57 +1,63 @@
 # §812. Adoption Petition.
 
-(1) All proceedings for adoption shall be commenced by a petition signed and sworn to by the petitioner(s).
+(1) All proceedings for adoption shall be commenced by the filing of a petition signed and sworn to by the petitioner(s).
 
-(2) An adoption petition shall contain, at the minimum, the following information:
+(2) Each adoption petition shall contain, at a minimum, the following information:
 
-(a) name and address of the petitioner(s);
+(a) the name(s) and address of the petitioner(s);
 
-(b) the names of the child and biological parents(s);
+(b) the name of the child to be adopted;
 
-(c) date and place of the child’s birth;
+(c) the names of the child’s birth parents, if known, and if the child does not live with either of the birth parents, the names of the child’s guardian(s);
 
-(d) date and place of marriage of the petitioners, if applicable; and
+(d) the date and place of the child’s birth;
 
-(e) the requested new name for the child, if any.
+(e) the date and place of marriage of the petitioners, if applicable; and
 
-(3) The adoption petition shall be accompanied by the following documents:
+(f) the requested new name for the child, if any.
 
-(a) a certified copy of the Certificate of Live Birth of the Child;
+(3) Each petition shall be accompanied by the following documents:
 
-(b) an Affidavit of Parentage, executed by one or both of the natural parents.
+(a) a certified copy of the Child’s Certificate of Live Birth;
 
-When the child to be adopted does not live with at least one of the biological parents, the names of the guardian(s) shall be set out in the affidavit.
+(b) an Affidavit of Parentage executed by one or both of the birth parents or guardian(s);
 
-(c) an Affidavit of Relinquishment of Parental Rights and Consent signed by the natural parent(s) (or guardian(s)where applicable).
+(c) an Affidavit of Relinquishment of Parental Rights and Consent to Adoption signed by the birth parent(s) or guardian(s);
 
-(d) an Affidavit executed by the Head of the Central Adoptions Authority or his/her designee, certifying that the natural parent(s) or guardian(s) have been counselled in all aspects of the adoption process, and its full legal ramification have been explained to them clearly, in the appropriate language.
+(d) an Affidavit executed by the Director of the Central Adoption Authority or his/her designee, certifying that the birth parent(s) or guardian(s) have been counselled in all aspects of the adoption process, and that its full legal ramification have been explained to them clearly in a language they understand;
 
-(e) a properly conducted home study evaluation of the adoptive family which, at minimum, shall include:
+(e) a home study evaluation of the adoptive family which, at minimum, shall include:
 
-(i) the educational background and any future plans for further education;
+(i) the adoptive parents’ the educational background and any future plans for further education;
 
-(ii) employment history, current status and any changes in the foreseeable future;
+(ii) the adoptive parents’ employment history, current employment status and any employment changes anticipated in the foreseeable future;
 
-(iii) income history and future projections, if available;
+(iii) the adoptive parents’ income history, and future projections if available;
 
-(iv) history of prior marriages, if any, including the basis for divorce, the age and gender of each child, the history of child support for and current relationship with those children;
+(iv) the adoptive parents’ history of prior marriages, if any, including the basis for divorce, the age and gender of each child from each prior marriage, and the history of child support for and current relationship with those children;
 
-(v) history of current marriage, if applicable; age and gender of each child already in the home; and detailed report of any prior adoption experiences;
+(v) the adoptive parents’ history of current marriage, if applicable;
 
-(vi) participation in any civic or religious activity of prospective parents; and
+(vi) the age and gender of each child already in the home;
 
-(vii) A nation wide criminal background search in the country of residence or citizenship of the prospective parent(s), and locally in the Republic of the Marshall Islands jurisdiction;
+(vii) a detailed report of any prior adoption experiences;
 
-(viii) an original child abuse records search on the petitioners; or, where such is not available, a report by the local child welfare agency.
+(viii) the adoptive parents’ participation in any civic or religious activities;
 
-(f) a certified copy of the petitioner’s marriage certificate, if married, regardless of whether petitioning jointly or individually;
+(ix) a nationwide criminal background search in the country of residence and country of citizenship of the prospective parents; and
 
-(g) a certified birth certificate of each petitioner;
+(x) a child abuse records search on the petitioners, or, where such is not available, a report by the local child welfare agency.
+
+(f) a certified copy of each petitioner’s marriage certificate, if married, regardless of whether petitioning jointly or individually;
+
+(g) a certified copy of each petitioner’s birth certificate;
 
 (h) a photocopy of each petitioner’s passport;
 
-(i) an original signed letter from the petitioner’s primary physician who has a history of treating the petitioner for at least 10 years, attesting to the physical and mental health and capability of the petitioner to adopt and raise a child and clearing the adoptive parents of any communicable diseases. [P.L 2016-21, §12.]
+(i) an original signed letter from each petitioner’s primary physician who either has a history of treating the petitioner for at least five years or who has reviewed the petitioner’s medical history for the most recent five years, attesting to the physical and mental health and capability of the petitioner to adopt and raise a child and clearing the petitioner of any communicable diseases; and
 
-(4) In the case where the prospective parents are citizens and domiciles of a foreign country, the Home Study Report anticipated by section 12(3)(e) herein, shall be conducted by the appropriate or responsible state or government agency in their country of citizenship or domicile.
+(j) a written determination by the Central Adoption Authority that, after possibilities for placement of the child within the Republic have been given due consideration, an international adoption is in the child’s best interest. [P.L 2016-21, §12.][amended by P.L. 2018-92.]
 
-(5) In the case of a resident adoption, the Home Study Report anticipated by section 812 (3)(e) herein, shall be conducted by the Central Adoption Authority. [P.L. 2004-64, §12.]
+(4) If the petitioners are citizens and domiciles of a foreign country, the home study evaluation required by Section 812(3)(e) shall be conducted by an agency in the petitioners’ country of citizenship or domicile.
+
+(5) In the case of a resident adoption, the Home Study Report anticipated by section 812 (3)(e) herein, shall be conducted by the Central Adoption Authority. [P.L. 2004-64, §12.][amended by P.L. 2018-92.]
