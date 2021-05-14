@@ -1,0 +1,9 @@
+# §227. Sanctions for Violations.
+
+(1) If any person fails to comply with, or otherwise violates, any of the provisions in this Act, the Registrar may, at any time after thirty (30) days of such default or violation, impose penalties, including a fine of up to $50,000 per default violation, or suspend the domestic non-profit entity’s corporate charter or take steps to dissolve the entity pursuant to §226 above or in a manner prescribed by regulations.
+
+(2) If any domestic non-profit entity fails to take steps to conform to this Act, the Registrar may deregister the entity as a domestic non-profit entity, or suspend its non-profit status for a specified time period to be determined by the Registrar, or impose penalties.
+
+(3) On failure to file an annual disclosure form, or to maintain a registered agent for a period of six (6) months, the Registrar shall cause a notification to be sent to the domestic non-profit entity through its last recorded registered agent that its articles of incorporation will be revoked unless within ninety (90) days of the date of the notice, the relevant report has been submitted and filed or a registered agent has been appointed.
+
+(4) If an domestic non-profit entity abuses or misuses its corporate powers, privileges or agreements, including activities stated in this Act and its regulations, the Registrar may issue a proclamation declaring that the domestic non-profit entity’s articles of incorporation have been revoked and the domestic non-profit entity dissolved as of the date stated in the proclamation. The proclamation of the Registrar shall be filed and the date of revocation and dissolution shall be marked on the record of the articles of incorporation of the non-profit entity named in the proclamation. Notice of such shall be given to the last recorded registered agent and the affairs of the domestic non-profit entity shall be wound up in accordance with §105 of the BCA.
