@@ -6,9 +6,9 @@
 
 (b) where the trustee has failed to pay his/her debts generally as they become due, or has declared bankruptcy;
 
-(c) where a trustee has ceased to do trust business;
+(c) where a trustee has ceased performing the trustee or trustee-equivalent functions for which the license was granted;
 
-(d) who violates any of the provisions of this Chapter or the regulations made thereunder;
+(d) who violates any of the provisions of this Chapter or the regulations made thereunder or fails to comply with the Trust Act (50 MIRC Ch.1) or any other written law;
 
 (e) who fails to pay the license fee when due;
 
@@ -26,4 +26,4 @@ the Commissioner may, by notice given in writing, suspend the license and requir
 
 (a) either revoke or vary the license; or
 
-(b) withdraw the suspension unconditionally. [P.L. 1994-111, §7.]
+(b) withdraw the suspension unconditionally. [P.L. 1994-111, §7.][amended by P.L.2020-21.]
