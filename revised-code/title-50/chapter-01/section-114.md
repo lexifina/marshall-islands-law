@@ -32,6 +32,14 @@
 
 (iii) on his own account enter into any transaction with the trustees or relating to the trust property which may result in such profit.
 
-(5) A trustee shall keep accurate accounts and records of his trusteeship.
+(5) A trustee shall keep accurate accounts and records of his trusteeship. A trustee shall keep such accounts and records for a period of not less than six (6) years from the date of termination of the trust or the trusteeship, whichever occurs earlier.
 
-(6) A trustee shall keep trust property separate from his personal property and separately identifiable from any other property of which he is a trustee. [P.L. 1994-109, §14.]
+(6) A trustee shall keep trust property separate from his personal property and separately identifiable from any other property of which he is a trustee.
+
+(7) Every trustee of a trust governed by the laws of the Marshall Islands, and every trustee operating in or from within the Marshall Islands, shall obtain and hold:
+
+(a) adequate, accurate, and current information on the identity of the settlor, the trustee(s), the protector (if any), the beneficiaries or class of beneficiaries, and any other natural person exercising ultimate effective control over the trust; and
+
+(b) basic information on other regulated agents of, and service providers to, the trust, including investment advisors or managers, accountants, and tax advisors.
+
+Information held pursuant to this subsection (7) shall be kept accurate and as up to date as possible, shall be updated on a timely basis, and shall be maintained for at least six (6) years after the trustee’s involvement with the trust ceases.[P.L. 1994-109, §14.][subsection 5 is amended by P.L.2020-19; subsection 7 is inserted as new by the same.]
