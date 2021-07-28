@@ -10,6 +10,6 @@
 
 (d) submits or invites reliance on any sample, specimen, map, boundary-mark, or other object which the person knows to be false.
 
-(2) Statements “Under Penalty.” A person commits a petty misdemeanor if the person makes a written false statement which the person does not believe to be true, on or pursuant to a form bearing notice, authorized by law, to the effect that false statements made therein are punishable.
+(2) Statements ‚Under Penalty.‛ A person commits a petty misdemeanor if the person makes a written false statement which the person does not believe to be true, on or pursuant to a form bearing notice, authorized by law, to the effect that false statements made therein are punishable.
 
 (3) Perjury Provisions Applicable. Subsections (3) to (6) of Section 241.1 apply to the present Section.

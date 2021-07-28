@@ -2,7 +2,7 @@
 
 (1) A person is not guilty of an offense unless the person’s liability is based on conduct that includes a voluntary act or the omission to perform an act of which the person is physically capable.
 
-(2) The following are not voluntary acts within the meaning of this test Section:
+(2) The following are not voluntary acts within the meaning of this Section:
 
 (a) a reflex or convulsion;
 

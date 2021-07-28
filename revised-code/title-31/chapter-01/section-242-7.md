@@ -4,4 +4,4 @@ A person commits a misdemeanor if the person unlawfully introduces within a dete
 
 An inmate commits a misdemeanor if the inmate unlawfully procures, makes, or otherwise obtains, or has in the inmate’s possession, any such implement of escape.
 
-“Unlawfully” means surreptitiously or contrary to law, regulation or order of the detaining authority.
+‚Unlawfully‛ means surreptitiously or contrary to law, regulation or order of the detaining authority.
