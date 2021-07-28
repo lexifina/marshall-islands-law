@@ -22,7 +22,7 @@ An application for the grant of a license shall be made in writing to the Commis
 
 (i) the date the financial year ends;
 
-(j) the full names, addresses, nationalities and trust administration experience of the principal officer and his deputy;
+(j) the full names, addresses, nationalities and trust administration experience of theprincipal officer and his deputy;
 
 (k) the name of each subsidiary corporation of the applicant, address of its registered office and principal place of business, and the type of business engaged in;
 

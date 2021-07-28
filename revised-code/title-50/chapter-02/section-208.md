@@ -12,4 +12,16 @@
 
 (6) The application for renewal shall be made prior to the expiration of the current license along with the license fee and providing such information as may be required by the Commissioner under this Chapter or the regulations made thereunder.
 
-(7) A copy of the license granted to the trust company under this Chapter shall be kept displayed conspicuously in all places of business of the trust company in the Republic. [P.L. 1994-110, §8.]
+(7) A copy of the license granted to the trust company under this Chapter shall be kept displayed conspicuously in all places of business of the trust company in the Republic.
+
+(8) No license shall be issued or renewed under this Chapter unless the Commissioner is satisfied that:
+
+(a) the applicant satisfies the capital requirements set forth in Part III of this Chapter;
+
+(b) the applicant’s directors and officers satisfy the requirements set forth in Part V of this Chapter;
+
+(c) the applicant has retained any insurance cover required by the Commissioner pursuant to Section 228 of this Chapter;
+
+(d) the applicant has established adequate systems for maintaining and updating the information and records required under this Chapter, the Trust Act of 1994 (50 MIRC Ch. 1), Part XIII of the Banking Act 1987 (17 MIRC Ch. 1) and its associated regulations, and any other applicable law; and
+
+(e) if the applicant is a foreign trust company, the foreign trust company is established or incorporated in a jurisdiction approved by the Commissioner.[P.L. 1994-110, §8.][subsection 8 inserted as new by P.L.2020-20.]
