@@ -6,7 +6,7 @@ CHAPTER 2 - TRUST COMPANIES
 
 AN ACT to govern the establishment, operation and licensing of trust companies in the Republic of the Marshall Islands.
 
-Commencement: October 10, 1994 Source: P.L. 1994-110
+Commencement: October 10, 1994 Source: P.L. 1994-110 P.L. 2020-20
 
 PART I - PRELIMINARY
 

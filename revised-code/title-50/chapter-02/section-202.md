@@ -10,13 +10,13 @@ In this Chapter:
 
 (d) “license” means a license issued to conduct trust business in the Republic;
 
-(e) “licensed trust company” means a trust company licensed under the provisions of this Chapter;
+(e) “licensed trust company” means a trust company licensed under theprovisions of this Chapter;
 
 (f) “nonresident” means an individual, corporation, or other juridical person;
 
 (g) “person” means an individual, company, corporation, partnership or any body incorporate or unincorporate and includes every director, manager, agent or secretary of such person;
 
-(h) “place of business” means any branch or office of a licensed trust company in the Republic including a mobile office;
+(h) “place of business” means any branch or office of a licensed trust companyin the Republic including a mobile office;
 
 (i) “qualified auditor” means a Certified Public Accountant, or firm of Accountants being a member of an institute approved or recognized by law possessing a certificate to practice as an Accountant issued by the council of such institute;
 
@@ -30,4 +30,4 @@ In this Chapter:
 
 (k) “trust company” means a trust company established or incorporated in the Republic;
 
-(l) “trust business” means the business of acting for the benefit of another in a fiduciary capacity whether as trustee, executor, administrator or any similar capacity. [P.L. 1994-110, §2.][paragraphs numbered to conform to the format of the Code (Rev.2003)]
+(l) “trust business” means the business of acting for the benefit of another in a fiduciary capacity whether as trustee, executor, administrator or any similar capacity.[P.L. 1994-110, §2.][paragraphs numbered to conform to the format of the Code (Rev.2003)]

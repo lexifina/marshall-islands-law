@@ -4,4 +4,4 @@
 
 (2) Each licensed trust company referred to in Subsection (1) of this Section shall provide for the inspection by an officer appointed by the Commissioner, at such time as the officer specifies, all books, minutes, accounts, cash, securities, documents and vouchers relating to its business and shall supply all information concerning its business as requested by such officer.
 
-(3) If any books, minutes. accounts, cash. securities, documents, and vouchers are not produced or information is not supplied, or if any item produced is false in any material particular, the defaulting trust company or affiliate or both, shall be guilty of an offense and shall upon conviction be liable to a fine not exceeding $ ____ [P.L. 1994-110, §24.]
+(3) If any books, minutes. accounts, cash. securities, documents, and vouchers are not produced or information is not supplied, or if any item produced is false in any material particular, the defaulting trust company or affiliate or both, shall be guilty of an offense and shall upon conviction be liable to a fine not exceeding $ $10,000.[P.L. 1994-110, §24.][Amended by P.L.2020-20.]
