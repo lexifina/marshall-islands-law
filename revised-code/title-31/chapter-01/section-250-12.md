@@ -8,7 +8,7 @@
 
 (c) installs or uses outside a private place any device for hearing, recording, amplifying or broadcasting sounds originating in such place which would not ordinarily be audible or comprehensible outside, without the consent of the person or persons entitled to privacy there.
 
-“Private place” means a place one may reasonably expect to be safe from casual or hostile intrusion or surveillance, but does not include a place to which the public or a substantial group thereof has access.
+‚Private place‛ means a place one may reasonably expect to be safe from casual or hostile intrusion or surveillance, but does not include a place to which the public or a substantial group thereof has access.
 
 (2) Breach of Privacy of Messages. A person commits a misdemeanor if, except as authorized by law, the person:
 
