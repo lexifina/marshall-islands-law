@@ -1,8 +1,8 @@
 # §309. Insurance.
 
-(1) The Commissioner may require a licensee to effect a policy of insurance with a reputable insurance company against:
+(1) The Commissioner may require a licensee to effect a policy of insurance with areputable insurance company against:
 
-(a) losses arising out of claims of negligence or breach of duty by the licensee or any employee;
+(a) losses arising out of claims of negligence or breach of duty by the licenseeor any employee;
 
 (b) the dishonesty of employees or of the licensee;
 
