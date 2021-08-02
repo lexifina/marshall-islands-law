@@ -12,9 +12,7 @@
 
 (e) may instruct any banks, DNFBPs and financial services provider to take such steps as may be appropriate to facilitate any investigation anticipated by the Commissioner;
 
-(f) may compile statistics and records, disseminate information within the Republic of the Marshall Islands or elsewhere, make recommendations arising out of any information received;
-
-issue guidelines to Banks, DNFBPs, and financial service providers and advise the appropriate officials;
+(f) may compile statistics and records, disseminate information within the Republic of the Marshall Islands or elsewhere, make recommendations arising out of any information received; issue guidelines to Banks, DNFBPs, and financial service providers and advise the appropriate officials;
 
 (g) shall create training requirements and provide such training for any banks, DNFBPs, and financial services provider with respect to transaction record-keeping and reporting obligations provided for in this Act;
 
@@ -32,4 +30,6 @@ issue guidelines to Banks, DNFBPs, and financial service providers and advise th
 
 (n) shall conduct, in association with law enforcement authorities, investigations into the proceeds of crime, money laundering, and or the financing of terrorism, only where the Commissioner has reasonable grounds to suspect money the proceeds of crime, money laundering activity, and or the financing of terrorism is occurring.
 
-(o) shall prepare annually, a report of the activities of the Domestic Financial Intelligence Unit that shall include statistics, typologies and trends as well as information regarding the activities of the Domestic Financial Intelligence Unit, which shall be submitted to Cabinet before the end of each financial year. [paragraphs (a), (d), (i), (k), (l) and (n) amended by P.L.2009-20; amended by P.L. 2011-57.][amended by P.L.2019-114].
+(o) shall prepare annually, a report of the activities of the Domestic Financial Intelligence Unit that shall include statistics, typologies and trends as well as information regarding the activities of the Domestic Financial Intelligence Unit, which shall be submitted to Cabinet before the end of each financial year.
+
+(p) upon request of domestic competent authorities conducting investigations of money laundering, associated predicate offenses, and terrorist financing, shall provide all relevant information held by the Unit. [paragraphs (a), (d), (i), (k), (l) and (n) amended by P.L.2009-20; amended by P.L. 2011-57.][amended by P.L.2019-114.][(p) is inserted by P.L.2020-24.]
