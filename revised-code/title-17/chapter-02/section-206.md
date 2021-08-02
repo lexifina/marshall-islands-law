@@ -1,6 +1,6 @@
 # §206. Seizure of currency.
 
-(1) An authorised officer may seize currency, if he or she has reasonable ground for suspecting that the currency is, in whole or in a part:
+(1) An authorised officer may seize currency where there is a false declaration or where he or she has reasonable ground for suspecting that the currency is, in whole or in a part:
 
 (a) recoverable currency;
 
@@ -16,4 +16,4 @@
 
 (a) obtain a search warrant prior to seizure of currency, if there is adequate time to obtain one; and
 
-(b) exercise such powers so far as it is reasonable required for the purposes of this Chapter.
+(b) exercise such powers so far as it is reasonable required for the purposes of this Chapter.[Amended by P.L. 2020-25.]

@@ -6,7 +6,7 @@ CHAPTER 2 - CURRENCY DECLARATION
 
 AN ACT to provide for the seizure, detention or forfeiture of currency which is derived from, or intended to be used in criminal conduct.
 
-Commencement: May 11, 2009 Source: P.L. 2009-29 P.L. 2019-101
+Commencement: May 11, 2009 Source: P.L. 2009-29 P.L. 2019-101 P.L. 2020-25
 
 PART I - PRELIMINARY
 
