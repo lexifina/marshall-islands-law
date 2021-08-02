@@ -128,4 +128,18 @@ serious offense, or in connection with the commission of a serious offense;
 
 (iii) property of corresponding value;
 
-(gg) ‚trust business‛ means the business of acting for the benefit of another in a fiduciary capacity whether as trustee, executor, administrator or any similar capacity. [P.L. 1987-9, §2.][paragraphs re-numbered to accommodate additional definitions added by P.L. 2000-20]][Amended by P.L.2019-114][Amended by P.L.2020-07]
+(gg) ‚trust business‛ means the business of acting for the benefit of another in a fiduciary capacity whether as trustee, executor, administrator or any similar capacity.
+
+(hh) ‚virtual asset‛ means a digital representation of value (other than digital representations of fiat currencies, securities, and other financial assets that are already covered elsewhere in this Chapter) that can be digitally traded, or transferred, and can be used for payment or investment purposes;
+
+(ii) ‚virtual asset service provider‛ means any natural or legal person, other than a bank, who as a business conducts one or more of the following activities or operations for or on behalf of another natural or legal person:
+
+(i) exchange between virtual assets and fiat currencies;
+
+(ii) exchange between one or more forms of virtual assets;
+
+(iii) transfer of virtual assets (i.e., conducting a transaction on behalf of another natural or legal person that moves a virtual asset from one virtual asset address or account to another);
+
+(iv) safekeeping and/or administration of virtual assets or instruments enabling control over virtual assets; and
+
+(v) participation in and provision of financial services related to an issuer's offer and/or sale of a virtual asset. [P.L. 1987-9, §2.][paragraphs re-numbered to accommodate additional definitions added by P.L. 2000-20]][Amended by P.L.2019-114][Amended by P.L.2020- 07][Amended by P.L.2020-24.]
