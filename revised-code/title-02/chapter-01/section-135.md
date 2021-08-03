@@ -6,6 +6,6 @@
 
 (a) changes his name; or
 
-(b) wishes to exercise, or to exercise again, the choice of electoral districts referred to in Section 105(2)(a) of this Chapter, or if any other particular m the Register concerning a registered voter changes, he shall reapply under Section 132 of this Chapter for registration.
+(b) wishes to exercise, or to exercise again, the choice of electoral districts referred to in Section 105(2)(a) of this Chapter, or if any other particular m the Register concerning a registered voter changes, he shall reapply under Section and Section 132 of this Chapter for registration.
 
-(3) If any entry in the Register has been deleted under Section 127(2) of this Chapter on the grounds that the person concerned has ceased to be an eligible voter and the person again becomes an eligible voter, he shall reapply under Section 132 of this Chapter for registration. [P.L. 1980-20, §35; amended by P.L. 1992-9 §6.]
+(3) If any entry in the Register has been deleted under Section 127(2) of this Chapter on the grounds that the person concerned has ceased to be an eligible voter and the person again becomes an eligible voter, he shall reapply under Section 132 of this Chapter for registration. [P.L. 1980-20, §35; amended by P.L. 1992-9 §6.][Amended by P.L.2021-31.]
