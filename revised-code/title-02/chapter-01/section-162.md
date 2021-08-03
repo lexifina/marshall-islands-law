@@ -24,4 +24,4 @@
 
 (d) enclose the ballot envelope and the affidavit in the covering reply envelope.
 
-(3) The covering reply envelope must be placed in the mail and be postmarked on or before the date of the election; provided, however, that in no event will a covering reply envelope that is received through the mail be accepted on or after seven (7) days after the date of the election. [P.L. 1983-25, §3, introducing new §59C which has been renumbered to §162; amended by P.L. 1992-9, §9.][§162(3) amended by P.L. 2016-28].
+(3) The covering reply envelope must be placed in the mail and be postmarked on or before the date of the election; provided, however, that in no event will a covering reply envelope that is received through the mail be accepted on or after fourteen (14) days after the date of the election. [P.L. 1983-25, §3, introducing new §59C which has been renumbered to §162; amended by P.L. 1992-9, §9.][§162(3) amended by P.L. 2016-28.][Amended by P.L.2021-31.]
