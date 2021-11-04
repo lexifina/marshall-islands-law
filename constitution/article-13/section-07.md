@@ -1,0 +1,3 @@
+# §7. Residual Responsibility of the Constitutional Convention.
+
+If at any time before the effective date of this Constitution transitional provisions for all or any of the purposes referred to in Section 3 of this Article are adopted by or pursuant to a resolution of the Constitutional Convention, in the exercise of its responsibility to make adequate provision for the exercise of governmental functions, those transitional provisions shall have effect for all intents and purposes as part of this Constitution, and shall prevail over any inconsistent provisions made as described in Section 5 of this Article.
