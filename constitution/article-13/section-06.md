@@ -1,0 +1,3 @@
+# §6. Implementation of a Compact of Free Association with the United States.
+
+For the purpose of achieving consistency between this Constitution and any provision of a Compact of Free Association between the Government of the Republic of the Marshall Islands and the Government of the United States, and only for so long as that provision is in force, this Constitution shall have effect, notwithstanding any of its other provisions, subject to such provisions for that purpose as may be made by Act and be duly certified by the Speaker as having been approved by a majority of the votes validly cast in any plebiscite in which the people of the Marshall Islands also approve that Compact of Free Association.
