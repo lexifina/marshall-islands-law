@@ -1,3 +1,3 @@
 # §404. Recognition and Enforcement.
 
-Except as provided in Section 405, a foreign judgment meeting the requirements of section 403 is conclusive between the parties to the extent that it grants or denies recovery of a sum of money. [P.L. 1996-23, §4.]
+Except as provided in Section 405, a court of the Republic shall recognize and enforce a foreign judgment to which this Chapter applies. [P.L. 1996-23, §4.][amended by P.L.2021-40]
