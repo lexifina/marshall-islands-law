@@ -1,3 +1,3 @@
-# §408. Uniformity of Interpretation.
+# §408. Statute of Limitations.
 
-This Chapter shall be so construed as to effectuate its general purpose to make uniform the law of those jurisdictions which enact it. [P.L. 1996-23, §8.]
+An action to recognize a foreign judgment shall be commenced within the earlier of the time during which the foreign judgment is effective in the foreign country or fifteen years from the date that the foreign judgment became effective in the foreign country.[Inserted by P.L.2021-40][amendment by P.L.2021-40]
