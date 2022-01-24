@@ -4,4 +4,4 @@
 
 (2) Any property taken or seized shall be promptly delivered to a policeman or an official authorized to issue a warrant, to be disposed of according to law.
 
-(3) No search warrant shall be required for the actions authorized by this Section. [TTC 1966, §460; 12 TTC 1970, §101; 12 TTC 1980, §101.]
+(3) No search warrant shall be required for the actions authorized by this Section.[TTC 1966, §460; 12 TTC 1970, §101; 12 TTC 1980, §101.]
