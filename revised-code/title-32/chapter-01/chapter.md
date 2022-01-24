@@ -6,7 +6,7 @@ CHAPTER 1 - CRIMINAL PROCEDURES ACT
 
 AN ACT to establish criminal procedure in the Republic and for matters connected therewith.
 
-Commencement: Not Specified Source: TTC 1966 Amended By: 12 TTC 1970 COM P.L. 7-4 (1977) 12 TTC 1980 P.L. 1995-129 P.L. 2005-33
+Commencement: Not Specified Source: TTC 1966 Amended By: 12 TTC 1970 COM P.L. 7-4 (1977) 12 TTC 1980 P.L. 1995-129 P.L. 2005-33 P.L. 2020-17
 
 PART I - GENERAL PROVISIONS
 
