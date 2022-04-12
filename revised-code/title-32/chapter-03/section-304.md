@@ -14,6 +14,6 @@
 
 (3) Any vacancy in an unexpired term of a member which exists through death, incapacity or resignation, shall be filled by appointment in the same manner as the original appointment for the remainder of the unexpired term of the member concerned.
 
-(4) The appointment of the members of the Parole Board shall be on a part-time basis, and except a member who otherwise holds a salaried office under the Government of the Republic, members shall be entitled to receive a sitting fee in the amount of $200.00 such compensation for their services.
+(4) The appointment of the members of the Parole Board shall be on a part-time basis, and shall be entitled to receive a sitting fee in the amount of $200.00 such compensation for their services.
 
-(5) The quorum of the Board shall be four (4) members.[P.L. 2001-41, §4.][Amended by P.L. 2007-79.][Board composition amended by P.L. 2018- 70]
+(5) The quorum of the Board shall be four (4) members.[P.L. 2001-41, §4.][Amended by P.L. 2007-79.][Board composition amended by P.L. 2018- 70][amended by P.L. 2021-34]
