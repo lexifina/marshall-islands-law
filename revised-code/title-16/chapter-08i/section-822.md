@@ -1,0 +1,3 @@
+# §822. Violators Not Entitled to Benefits of Certain Sections.
+
+Any employer, employee, or labor organization who has violated any of the provisions of this Act with respect to any labor dispute shall not be entitled to any of the benefits of this Act respecting such labor disputes and such employer, employee, or labor organization shall not be entitled to maintain in any court an action for injunctive relief with respect to any matters growing out of that labor dispute, until good faith use is made of all means available under the laws of the Republic for the peaceable settlement of the dispute.
