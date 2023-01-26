@@ -1,3 +1,13 @@
-# §516. Purpose and Scope.
+# §516. Establishment and Management of PAN Fund.
 
-The government of the Republic of the Marshall Islands recognizes the need for outside funding to fund the Protected Area Network. It is therefore the intent of the government to establish an entity, which will administer, manage, invest and disburse funding from all sources, including the Micronesian Conservation Trust, to operate the PAN and the PAN office related responsibilities. This entity shall be independent and free from government influence and perpetual in existence. This entity shall be known as the Protected Areas Network Fund (“PANF”) and shall act as the financial trustee for all money received for the PAN. The PANF, as the financial trustee for the PAN, shall use all funds given to its administration for the sole purpose of the continuing operation of the PAN. The Board of Directors of the PANF shall be charged with receiving and managing funds generated or received through all sources of financing and shall disburse such funds to the PAN sites and PAN office according to rules and regulations established by the Board in consultation with the Technical Advisory Committee. Those responsible for the administration and management of the PANF shall serve as financial trustees of the PAN, with all legal responsibilities, liabilities and duties of a fiduciary.
+(1) There is established a PAN Fund to support the administration and implementation of the Activities of the PAN in the Republic of the Marshall Islands.
+
+(2) The Fund shall consist of different sources, including:
+
+(a) revenues from the Marshall Islands Micronesia Challenge Endowment Fund; and
+
+(b) any appropriation from the Nitijela and or contributions from the RMI Government, and any other sources of funding;
+
+(3) In addition to expenditures authorized under Section 124 of the Marshall Islands Marine Resources Authority Act 1997, the MIMRA Board may approve an annual contribution to the PAN Office for the purposes of this Act.
+
+(4) Funds received through all sources of funding as described under subsection (2) and (3) above shall be administered by the PAN Office and disbursed for the management of the PAN sites and other conservation efforts, through the PAN Office according to rules and regulations established and in consultation with the MIMRA Board.[amended by P.L.2019-110].

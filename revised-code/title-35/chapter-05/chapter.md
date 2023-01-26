@@ -6,7 +6,7 @@ CHAPTER 5 - PROTECTED AREAS NETWORK (PAN)
 
 AN ACT to amend Title 35 of the MIRC by inserting a new Chapter 5, to create the Protected Areas Network for the purposes of conservation and management of natural resources in the Marshall Islands.
 
-Commencement: October 19, 2015 Source: P.L. 2015-48
+Commencement: October 19, 2015 Source: P.L. 2015-48 P.L. 2019-110
 
 PART I - PRELIMINARY
 

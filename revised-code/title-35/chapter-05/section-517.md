@@ -1,5 +1,7 @@
-# §517. PANF: Creation, Relationship and Funds.
+# §517. Audit.
 
-(1) The Minister of Resources and Development shall identify three representatives and together the three shall act as incorporators to establish the entity known as the Protected Areas Network Fund (“PANF”). The PANF shall be established under all applicable laws of the Republic of the Marshall Islands. The PANF shall not issue any stock or like instruments. The PANF, through a Board of Directors, shall administer and manage all funds received for the sustainable operation of the PAN and disburse these revenues to provide financial support for the administration of the PAN system and the management and planning of individual protected areas. The Board shall receive, manage, and disburse all funds generated through all sources according to the rules, regulations and procedures established by the Board and in the Articles and By-Laws of the PANF.
+(1) The PAN Office shall maintain proper accounts and records of the
 
-(2) Relationship of PAN and PANF. The PANF shall serve as the Finance Trustee entity for the PAN. The PANF shall be limited to the administration, management, and investment of the fund. The disbursement of funds for the continuing operation of the PAN shall be done through the PANF on advice from the PAN office.
+disposition of all monies paid into or out of the Fund.
+
+(2) The accounts and records of the Fund shall be audited annually by such auditor as the MIMRA Board shall appoint.[amended by P.L.2019-110].
