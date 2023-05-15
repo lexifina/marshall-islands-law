@@ -1,0 +1,3 @@
+# §729. Fees for Legal or Other Services.
+
+(1) No claim for legal services or for any other services rendered in respect of a claim or award for compensation, to or on account of any person, shall be valid for more than fifteen (15) percent of the total award of disability benefits and unless approved by the Administrator, or if proceedings for review of the order of the Administrator in respect of such claim or award are had before any court, unless approved by such court. Any claim so approved shall, in the manner and to the extent fixed by the Administrator or such court, be a lien upon such disability benefits.
