@@ -1,0 +1,5 @@
+# §321. Abolition of mortgage endorsement.
+
+(1) Except as provided in Subsection (2) of this Section, nothing previously contained in the Maritime Act 1987, as amended, P.L. 1987-17, (the “Maritime Act 1987”) or in any other provision of law, shall require, permit or be construed as requiring or permitting, endorsements upon any vessel’s document in connection with the validity, recording, designation as a Preferred Mortgage, or preferred status of any mortgage in respect of any such vessel, or the clearance to be given to such vessel following the recording of any such mortgage.
+
+(2) Notwithstanding the provisions of Subsection (1) of this Section any vessel’s document issued or reissued prior to the effective date of this Title and any instrument made, recorded and endorsed prior to the effective date of this Title shall remain subject to the endorsement requirements previously contained in the Maritime Title 1987, until such time as the vessel’s document is surrendered or reissued or a new document is issued, as the case may be. [P.L. 1990-92, §84.]
