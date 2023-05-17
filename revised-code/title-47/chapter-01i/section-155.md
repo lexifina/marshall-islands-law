@@ -1,0 +1,3 @@
+# §155. Implementation and Compliance.
+
+The international conventions and agreements to which the Republic is or may become a State Party, shall be complied with by all vessels documented under the laws of the Republic which are engaged in foreign trade and, to the extent determined applicable, to domestic watercraft as defined in Chapter 9 of this Title, fishing vessels and yachts. The foregoing international conventions and agreements, as may be amended, shall have effect as if specifically enacted by statute and fully set forth herein. [section added by P.L. 2001-27, §155.][Amended by P.L 2009-16]

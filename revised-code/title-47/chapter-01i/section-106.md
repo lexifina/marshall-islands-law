@@ -1,0 +1,3 @@
+# §106. Special Agents.
+
+The Maritime Administrator, the Commissioner or any Deputy Commissioner may from time to time appoint one or more special agents (hereinafter sometimes referred to as “the Special Agents”) to act on its or his behalf in connection with the registration and documentation of vessels, the formation and maintenance of corporations or other entities and the recordation of instruments in relation thereto. The signature of the Special Agents will have the same status as a notarial act or acknowledgment. The Special Agents acknowledgment shall be admissible as evidence in the High Court of the Republic. [P.L. 1990-92, §6.][Amended by P.L. 2005-36]
