@@ -1,0 +1,3 @@
+# §152. Penalty for violation of rules by pilot, engineer, mate or Master.
+
+Every pilot, engineer, mate, Master or other person in charge of any vessel, yacht, boat, canoe, or nondescript local craft who neglects or refuses to observe the provisions of this Part shall be subject to a penalty of not more than ten thousand US dollars (US $10,000), and for all damages sustained by any passenger to his person or baggage resulting from such neglect or refusal; provided, that nothing herein shall relieve any vessel, owner, corporation, or other person from any liability incurred by reason of such neglect or refusal. [P.L. 1990-92, §138.][Penalty increased by P.L. 2001-27, §152.][Penalty increased by P.L.2013-7].
