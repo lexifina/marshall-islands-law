@@ -1,0 +1,9 @@
+# §316. Foreclosure and default; jurisdiction and procedure.
+
+(1) The lien of a Preferred Mortgage may be enforced in the Republic by a suit in rem in the High Court of the Republic, sitting in Admiralty, upon default of any term or condition. In addition to any notice by publication, actual notice of the commencement of suit shall be given by the libellant, in such manner as the Court directs, to the Master, other ranking officer, or caretaker of the vessel, and to any person who has recorded a notice of claim of an undischarged lien upon the vessel, unless after search by the libellant satisfactory to the Court such person is not found within the Republic. Failure to give such notice shall not constitute a jurisdictional defect, but the libellant shall be liable to such person for damages in the amount of his interest in the vessel terminated by the suit.
+
+(2) The lien of a Preferred Mortgage may also be enforced by a suit in rem in Admiralty or otherwise in any foreign country in which the vessel shall be found, pursuant to the procedure of said country for the enforcement of ship mortgages constituting maritime liens on vessels documented under the laws of said country.
+
+(3) Notwithstanding anything in this Chapter, the mortgagee may, in addition to all other remedies granted by this Chapter, bring suit in personam against the mortgagor, maker, co-maker, or guarantor in any court of competent jurisdiction for the amount of the outstanding mortgage indebtedness or for any deficiency in the full payment thereof.
+
+(4) The enforcement by suit in rem in Admiralty of the rights of the mortgagee with respect to a vessel or vessels covered by a Preferred Mortgage shall not be precluded or impaired, notwithstanding the enforcement of any rights that the mortgagee may have under the said mortgage to property that is not a vessel. [P.L. 1990-92, §79; amended by P.L. 1992-32, §4.]

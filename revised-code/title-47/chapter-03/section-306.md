@@ -1,0 +1,3 @@
+# §306. Bill of sale; recording.
+
+The central office of the Maritime Administrator in the United States of America or its duly authorized agent elsewhere may accept for recording any bill of sale or other conveyance of a vessel or a facsimile thereof, the original of which has been received by a Commissioner, any Deputy Commissioner or any Special Agent, which recites the interest of the seller in the vessel and the interests sold or conveyed, provided it has previously been acknowledged or is submitted with such other proof of due execution as may be required by Regulation. [P.L. 1990-92, §69; amended by P.L. 1992-32, §4; P.L. 2001-27, §306.] [amended by P.L. 2023-60]

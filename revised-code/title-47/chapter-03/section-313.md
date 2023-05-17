@@ -1,0 +1,7 @@
+# §313. Priority; disclosure of liens; penalty.
+
+(1) The mortgagor, before executing a Preferred Mortgage, shall disclose to the mortgagee in writing the existence of any maritime lien, prior mortgage, or other obligation or liability upon the vessel to be mortgaged which is known to the mortgagor.
+
+(2) After the execution of such Mortgage and before the mortgagee has had a reasonable time in which to record it, the mortgagor, without the consent of the mortgagee, shall not incur any contractual obligation creating a lien upon the vessel, other than liens for wages of stevedores when employed directly by the owner, operator, Master, ship’s husband, or agent of the vessel, for wages of the crew of the vessel, for general average or for salvage, including contract salvage, tonnage taxes and other charges of the Maritime Administrator in respect of the vessel.
+
+(3) Whoever, being a mortgagor or the president or principal officer of a corporate mortgagor, violates this Section with intent to hinder, delay, or defraud any existing or future creditor of the mortgagor or any lien or of the mortgaged vessel, shall be subject to a penalty of not more than twenty-five thousand US dollars (US$25,000), or imprisonment for a term not exceeding two (2) years, or both. The mortgage indebtedness shall thereupon become immediately due and payable at the election of the mortgagee.[P.L. 1990-92, §76][Subsection (3) amended by P.L.2013-7]
