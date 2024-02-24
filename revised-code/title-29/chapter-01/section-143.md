@@ -1,0 +1,3 @@
+# §143. Single publication to give rise to one cause of action only.
+
+No person shall have more than one cause of action for damages for libel or slander or invasion of privacy or any other tort founded upon any single publication or exhibition or utterance, such as any one edition of a newspaper or book or magazine or any one presentation to an audience or any one broadcast over radio or television or any one exhibition of a motion picture. Recovery in any action shall include all damages for any such tort suffered by the plaintiff. Nothing in this Section shall be construed as creating a cause of action which does not otherwise exist. [COM P.L. 4C-20, §1 (1972); 6TTC 1980, §501, modified.]
