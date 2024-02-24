@@ -1,0 +1,3 @@
+# §140. Additional Costs may be taxed.
+
+The court may allow and tax any items of cost or actual disbursement in addition to those provided for in this Part or by court rule, other than fees of counsel, which it deems just and finds them to have been necessarily incurred for services which were actually and necessarily performed; provided, that no costs or actual disbursement shall be taxed against the Republic or any of its agencies or local governments. [TTC 1966, §265; 6TTC 1970, §408; 6TTC 1980, §408, modified.][Sections 139 & 140 reversed by P.L. 2003-102, original §139 now codified as §140 and vice versa.]

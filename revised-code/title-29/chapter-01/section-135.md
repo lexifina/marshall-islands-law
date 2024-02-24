@@ -1,0 +1,3 @@
+# §135. Effect of failure to tender sufficient witness fees.
+
+The failure to tender the sums specified in Sections 133 and 134 of this Part for mileage or subsistence, or any part of either or both, however, shall not exempt the witness from complying with the summons if he has the means to comply. Any question as to the sufficiency of the amount tendered shall be brought promptly to the attention of the Court or official before whom appearance is required, and the same is hereby authorized to make such order as to payment of the witness fees as is just. [TTC 1966, §261; 6TTC 1970, §403; 6TTC 1980, §403.]

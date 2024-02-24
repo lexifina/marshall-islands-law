@@ -1,0 +1,3 @@
+# §139. Allocation of costs.
+
+All fees and expenses paid or incurred under this Part or by court rule by any party prevailing in any matter, other than a criminal proceeding, shall be taxed as part of the costs against the losing party or parties unless the Court shall otherwise order; provided, that no fees paid to a witness who is a party-in-interest and is called and examined on his own behalf or on behalf of others jointly interested with him shall be allowed or taxed as costs; and provided further that no costs shall be taxed against the Republic or any of its agencies or local governments. [TTC 1966, §265; 6TTC 1970, §407; 6TTC 1980, §407, modified.][ Sections 139 & 140 reversed by P.L. 2003-102, original §139 now codified as §140 and vice versa]
