@@ -1,0 +1,5 @@
+# §704. Usurious interest reduced; null and void; actions to recover usurious amounts.
+
+(1) The provisions of any agreement entered into prior to the effective date of this Chapter, which provide for the payment of interest at a rate higher than is allowed under this Chapter, shall be deemed amended to provide for interest at the rate of twenty-four percent per annum. Further, no action to recover interest above that allowed under this Chapter shall be maintained, and the debt cannot be declared due as a result of the reduction of interest pursuant to this Section.
+
+(2) The provisions of any agreement entered into on or after the effective date of this Chapter, which provide for the payment of interest at a rate higher than is allowed under this Chapter, shall be null and void. Further, no action to recover interest shall be maintained, and the debt cannot be declared due as a result of the non-payment of said interest. [P.L. 1989-54, §4, Subsections were renumbered to conform to the format and style of the Code.]

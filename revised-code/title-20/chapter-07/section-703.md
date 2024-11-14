@@ -1,0 +1,3 @@
+# §703. Limit on contract rates, compound interest.
+
+No person shall directly or indirectly take or receive as interest, in money, goods or things in action, or in any other manner whatsoever, any greater sum or any greater value for the loan or forbearance of money, goods or things in action than at an annual effective interest rate of twenty-four percent. In the computation of interest upon any bond, note, or other instrument or agreement, interest shall not be compounded nor shall the interest thereon be construed to bear interest, unless an agreement to that effect is clearly expressed in writing and is signed by the party to be charged therewith. [P.L. 1989-54, §3.]
