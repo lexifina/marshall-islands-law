@@ -6,7 +6,7 @@ CHAPTER 1 - MOTOR TRAFFIC
 
 AN ACT to amend and consolidate the law relating to motor traffic, and to provide for matters connected therewith or incidental thereto.
 
-Commencement: March 6, 1986 Source: P. L. 1986-5 Amended By: P. L. 1988-15 P. L. 1990-104 P. L. 1993-46 P. L. 1996-2 P. L. 2004-18 P. L. 2005-32 P. L. 2007-83 P. L. 2007-96 P. L. 2010-46 P. L. 2011-50 P. L. 2011-53 P. L. 2013-27 P.L 2017-36 P.L. 2017-50
+Commencement: March 6, 1986 Source: P. L. 1986-5 Amended By: P. L. 1988-15 P. L. 1990-104 P. L. 1993-46 P. L. 1996-2 P. L. 2004-18 P. L. 2005-32 P. L. 2007-83 P. L. 2007-96 P. L. 2010-46 P. L. 2011-50 P. L. 2011-53 P. L. 2013-27 P.L 2017-36 P.L. 2017-50 P.L. 2023-82
 
 PART I - PRELIMINARY
 
