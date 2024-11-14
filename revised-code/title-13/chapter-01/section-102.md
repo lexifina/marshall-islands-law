@@ -8,7 +8,7 @@ In this Chapter, unless the context otherwise requires:
 
 (ii) any motor vehicle in use as a passenger-carrying conveyance for hire.
 
-(b) “Chief of Police” means the Chief of Police of the Republic;
+(b) “Commissioner” means the Commissioner appointed under Public Safety Act of 1988;
 
 (c) “crosswalk” means that portion of a roadway included within the prolongation or connection of curb lines or lateral boundary lines of highways and property lines at intersections, or any other portion of a roadway clearly indicated for pedestrian crossing by lines or other marking on the surface;
 
@@ -52,4 +52,4 @@ In this Chapter, unless the context otherwise requires:
 
 (u) “vehicle” means any device in, upon or by which any person or property is or may be transported or drawn upon a public highway, except devices moved by human power or used exclusively upon stationary rails or tracks.
 
-(v) “you” includes a natural person, firm, partnership, corporation, association, or any legal entity.[P.L. 1986-5, §2, amended by P.L. 1993-46, §1.][new paragraphs (o) and (p) inserted by P.L. 2004-18,+*“new (l) operators license” inserted by P.L. 2005-32, subsequent paragraphs re-lettered]
+(v) “you” includes a natural person, firm, partnership, corporation, association, or any legal entity.[P.L. 1986-5, §2, amended by P.L. 1993-46, §1.][new paragraphs (o) and (p) inserted by P.L. 2004-18,+*“new (l) operators license” inserted by P.L. 2005-32, subsequent paragraphs re-lettered][referenced of Chief of Police is now changed to Commissioner by P.L.2023-82].

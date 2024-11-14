@@ -1,6 +1,6 @@
 # §113. Non-eligibility for license generally.
 
-(1) No operator’s license shall be issued by the Chief of Police to any person:
+(1) No operator’s license shall be issued by the Commissioner to any person:
 
 (a) who is under the age of seventeen (17) years;
 

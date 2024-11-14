@@ -1,6 +1,6 @@
 # §105. Transfer; owner’s duty.
 
-(1) An owner upon transferring a registered vehicle shall endorse the name and address of the transferee and the date of transfer upon the reverse side of the registration card issued for such vehicle and shall immediately forward such card to the Chief of Police.
+(1) An owner upon transferring a registered vehicle shall endorse the name and address of the transferee and the date of transfer upon the reverse side of the registration card issued for such vehicle and shall immediately forward such card to the Commissioner.
 
 (2) The transferee of such vehicle as is referred to in Subsection (1) of this Section shall, before operating or permitting operation of such vehicle upon a highway, apply and obtain the registration thereof as upon an original registration.
 
