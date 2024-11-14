@@ -28,4 +28,4 @@
 
 (a) Except as otherwise provided for by law or in the following paragraph, a lawyer and/or a trial assistant shall not charge interest on outstanding fees.
 
-(b) A lawyer and/or a trial assistant shall charge interest on outstanding fees, if there is a prior written agreement with the client to that effect, setting out the rate and period of interest. [added by P.L. 1993-64, §9.][Subsections (2) and (8) deleted by P.L. 2006-81.]
+(b) A lawyer and/or a trial assistant shall charge interest on outstanding fees, ifthere is a prior written agreement with the client to that effect, setting out the rate and period of interest.[added by P.L. 1993-64, §9.][Subsections (2) and (8) deleted by P.L. 2006-81.]

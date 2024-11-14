@@ -20,4 +20,4 @@ In this Chapter, unless the context otherwise requires:
 
 (f) “practice of law” means to engage in the delivery of legal services to or for the benefit of others;
 
-(g) “trial assistant” means an adult citizen of the Republic of the Marshall Islands, who is not a graduate of an approved law school, but has been admitted to practice law in the Courts of the Trust Territory for the Marshall Islands District prior to March 3, 1982, or by the Court of the Republic of the Marshall Islands after that date. [P.L. 1991-117, §2][Amended by P.L. 2014-36]
+(g) “trial assistant” means an adult citizen of the Republic of the Marshall Islands, who is not a graduate of an approved law school, but has been admitted to practice law in the Courts of the Trust Territory for the Marshall Islands District prior to March 3, 1982, or by the Court of the Republic of the Marshall Islands after that date.[P.L. 1991-117, §2][Amended by P.L. 2014-36]
