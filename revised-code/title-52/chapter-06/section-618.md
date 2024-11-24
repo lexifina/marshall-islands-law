@@ -8,11 +8,9 @@
 
 (3) public officials with the approval of the Cabinet whose experience, education and qualifications shall have significant contributions to the economic and general well-beings of the people of the Republic.
 
-(4) The Minister must not appoint an employee of the Public Service to be a director of a State-owned enterprise if the employee is employed in the department or ministry of the Public Service with policy or operational responsibility for the principal business of the State-owned enterprise.
+(4) The Cabinet is to appoint 1 of the directors of a State-owned enterprise to be Chairperson of the Board of the State-owned enterprise. The directors must appoint one (1) amongst the number to be the Deputy Chairman.
 
-(5) The Cabinet is to appoint 1 of the directors of a State-owned enterprise to be Chairperson of the Board of the State-owned enterprise. The directors must appoint one (1) amongst the number to be the Deputy Chairman.
-
-(6) Anything done by or in relation to a person purporting to act under an appointment as director of a State-owned enterprise is not invalid merely because:
+(5) Anything done by or in relation to a person purporting to act under an appointment as director of a State-owned enterprise is not invalid merely because:
 
 (a) the occasion for the appointment had not arisen; or
 
@@ -20,4 +18,4 @@
 
 (c) the appointment had ceased to have effect; or
 
-(d) the occasion to act had not arisen or had ceased. [amended subsection (3) by P.L 2016-04] [this section is amended by P.L 2016-24)
+(d) the occasion to act had not arisen or had ceased. [amended subsection (3) by P.L 2016-04] [this section is amended by P.L 2016-24][Subsection 4 repealed by P.L.2020-11]

@@ -10,7 +10,7 @@ STATE-OWNED ENTERPRISES
 
 Air Marshall Islands, Inc.
 
-Kwajaleing Atoll Joint Utility Resources Inc
+Kwajalein Atoll Joint Utility Resources Inc
 
 Majuro Atoll Waste Corporation
 
@@ -20,12 +20,10 @@ Majuro Water and Sewer Company
 
 Marshall Islands Development Bank
 
-Marshall Islands Ports Authority
-
 Marshall Islands Shipping Corporation
 
 Marshalls Energy Company, Inc
 
-National Telecommunication Authority
-
 Tobolar Copra Processing Authority
+
+Office of Commerce, Investment and Tourism

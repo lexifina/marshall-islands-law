@@ -18,8 +18,6 @@ but may be reappointed in accordance with this Act.
 
 (c) is, in any jurisdiction, disqualified from acting as a director of a body corporate under a law relating to companies.
 
-(4) A director of a State-owned enterprise ceases to hold office immediately if he or she becomes a public official. This sub Section comes into effect at the end of 3 years after the other provisions of this Act take effect.
+(4) The Minister may, at any time, by written instrument, remove a director of a State-owned enterprise from office for any reason.
 
-(5) The Minister may, at any time, by written instrument, remove a director of a State-owned enterprise from office for any reason.
-
-(6) The Minister must table in the Nitijela notice of each appointment of a director of a State-owned enterprise, and of a director ceasing to hold office as a director of a State-owned enterprise. The notice must be tabled within 15 sitting days after the event to which it relates occurs.
+(5) The Minister must table in the Nitijela notice of each appointment of a director of a State-owned enterprise, and of a director ceasing to hold office as a director of a State-owned enterprise. The notice must be tabled within 15 sitting days after the event to which it relates occurs.[Subsection (4) repealed by P.L.2020-11]
