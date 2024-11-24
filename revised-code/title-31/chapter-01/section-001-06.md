@@ -14,6 +14,4 @@
 
 (5) The period of limitation does not run:
 
-(a) during any time when the accused is continuously absent from the Republic or has no reasonably ascertainable place of abode or work within the Republic, but in no case shall this provision extend the period of limitation otherwise applicable by more than three years; or
-
-(b) during any time when a prosecution against the accused for the same conduct is pending in the Republic. [Amended by P.L.2013- 28]
+(a) during any time when the accused is continuously absent from the Republic or has no reasonably ascertainable place of abode or work within the Republic. [Amended by P.L.2013-28][paragraph (a) is amended and paragraph (b) is repealed by P.L. 2022-45]
