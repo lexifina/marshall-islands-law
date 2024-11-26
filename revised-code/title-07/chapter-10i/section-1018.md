@@ -1,4 +1,4 @@
-# §118. Declaration of state of disaster
+# §1018. Declaration of state of disaster
 
 (1) The Cabinet, or if the Cabinet cannot be convened with sufficient urgency, the President, may, on the advice of the Chairperson of the National Disaster Council, by executive order declare a state of disaster, if a disaster has occurred or the threat thereof is imminent.
 

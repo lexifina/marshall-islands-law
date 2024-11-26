@@ -1,6 +1,6 @@
-# §103. Objectives
+# §1003. Objectives
 
-(1) The objectives of this Act are to:
+(1) The objectives of this Act are to
 
 (a) establish an institutional structure for the delivery of disaster management and climate and disaster risk reduction measures throughout the Republic, including by promoting cooperation amongst government agencies, and with local governments, non government organizations and the private sector;
 

@@ -1,4 +1,4 @@
-# §122. Disaster Assistance Account
+# §1022. Disaster Assistance Account
 
 (1) The Disaster Assistance Account is hereby established as a special revenue account within the National Treasury and under the control and supervision of the Ministry of Finance, which shall provide for its administration in accordance with the Public Financial Management Act of 2023.
 

@@ -1,6 +1,6 @@
-# §104. Principles
+# §1004. Principles
 
-(1) This Act shall be interpreted in accordance with the following statements of principle:
+(1) This Act shall be interpreted in accordance with the following statements of principle
 
 (a) Actions and decisions addressing climate and disaster risks, and disaster management, shall support self-reliance, and avoid creating dependence on external interventions, at both the national and the local levels.
 

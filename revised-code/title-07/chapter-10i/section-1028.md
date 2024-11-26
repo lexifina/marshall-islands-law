@@ -1,4 +1,4 @@
-# §128. Regulations
+# §1028. Regulations
 
 (1) The Cabinet may make regulations to give effect to this Act, including but not limited to:
 
@@ -10,4 +10,4 @@
 
 (d) setting standards, prohibitions, procedures, forms and waivers relating to international assistance and personnel; and
 
-(e) providing streamlined procedures for procurement of goods, equipment, services and personnel that are or may be required for the purpose of disaster response and disaster recovery, consistent with Section 119 of the Procurement Act 2023, and the Procurement Regulation 2023.
+(e) providing streamlined procedures for procurement of goods, equipment, services and personnel that are or may be required for the purpose of disaster response and disaster recovery, consistent with Section 1019 of the Procurement Act 2023, and the Procurement Regulation 2023.

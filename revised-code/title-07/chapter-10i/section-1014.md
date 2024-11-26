@@ -1,4 +1,4 @@
-# §114. National Disaster Plans
+# §1014. National Disaster Plans
 
 (1) A National Disaster Risk Management Plan and a National Emergency Response Plan shall be prepared and approved in accordance with this Act.
 
