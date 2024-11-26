@@ -18,6 +18,6 @@
 
 (iv) for all documents and filings made pursuant to the provisions of the Associations Law under 52 MIRC and any regulations promulgated pursuant thereto.
 
-(2) The Secretary of Finance is hereby authorized to deposit into the Fund an amount equal to $400,000 of all collections made during a fiscal year. [P.L. 1989-70, §3.][Amended by P.L. 2005-47.][Amended by P.L. 2007-80.][Amended by P.L.2010-49; P.L. 2011-56][§2 amended by P.L. 2018-82].
+(2) The Secretary of Finance is hereby authorized to deposit into the Fund all collections made during a fiscal year. [P.L. 1989-70, §3.][Amended by P.L. 2005-47.][Amended by P.L. 2007-80.][Amended by P.L.2010-49; P.L. 2011-56][§2 amended by P.L. 2018-82][Subsection 2 is further amended by P.L.2023-84].
 
 §803A.[ Deleted in its entirety by P.L.2010-49]
