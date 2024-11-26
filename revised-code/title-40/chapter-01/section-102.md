@@ -10,6 +10,6 @@
 
 (d) “the Minister” means the Minister in charge of the subject of telecommunications;
 
-(e) “the President” means the President of the Republic of the Marshall Islands; and
+(e) “the President”means the President of the Republic of the Marshall Islands; and
 
-(f) “telecommunication services” include without limitation; telephone, telegram, telex, data transfer, facsimile, video text, and audio visual services, both as available to the general public and as provided by lease arrangement for the exclusive use of lessees. [P.L. 1990-105, §2.]
+(f) “telecommunication services” include without limitation; telephone, telegram, telex, data transfer, facsimile, video text, and audio visual services, both as available to the general public and as provided by lease arrangement for the use of lessees.[P.L. 1990-105, §2.][Exclusive (f) is omitted by P.L. 2022-46].

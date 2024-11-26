@@ -18,7 +18,7 @@
 
 (e) As used in this Section:
 
-(i) “citizen” and its grammatical variations means the citizen of the Republic of the Marshall Islands as defined in the Constitution and any other laws of the Republic;
+(i) “citizen” and its grammatical variations means the citizen of the Republic of the Marshall Islands as defined in the Constitution andany other laws of the Republic;
 
 (ii) “legal resident” and its grammatical variations means a person who is not a citizen of the Republic, but who has during the period of ten (10) consecutive years prior to the date of request to purchase or own shares, ordinarily and lawfully resided in the Republic;
 
@@ -26,7 +26,7 @@
 
 (10) years prior to the request to purchase or own shares and is up to date in the payment of all its taxes; and
 
-(iv) “entity” and its grammatical variations includes the RMI, local governments, government agencies or authorities, local schools, churches, unincorporated partnerships, business or concerns, that have been established and operating in the Marshall Islands for a minimum period of ten (10) years prior to the date of request to purchase or own shares, and is up to date in the payment of all its taxes.
+(iv) “entity”and its grammatical variations includes the RMI, local governments, government agencies or authorities, local schools, churches, unincorporated partnerships, business or concerns, that have been established and operating in the Marshall Islands for a minimum period of ten (10) years prior to the date of request to purchase or own shares, and is up to date in the payment of all its taxes.
 
 (5) Monies received by the Authority with respect to the sale of capital stock under subsection (4) of this Section, shall, to the extent of the par value of the stock sold, be paid into the Marshall Islands General Fund or otherwise credited to the Government as soon as practicable after their receipt.
 
@@ -34,6 +34,8 @@
 
 (7) Until the Government owns less than twenty-five percent (25%) of the authorized capital stock, the amount of the authorized capital stock can only be amended with the consent of the Government.
 
-(8) Each share of stock of the Authority shall be entitled to one vote stand in any shareholder election or action for any purpose; provided, however, shareholders shall be permitted to accumulate their votes in the election of directors.
+(8) Each share of stock of the Authority shall be entitled to one vote stand in any shareholder election or action for any purpose;
 
-(9) Only persons in whose names shares entitled to vote stand on the stock records of the Authority on the day of any meeting of the shareholders, shall be entitled to vote at such meeting, unless some other day be fixed by the Board for the determination of shareholders of record, and then on such other day. Provided, however, until the initial authorized capital stock is fully sold to the private sector, the Government shall be entitled to vote the shares remaining unsold. [P.L. 1990-105, §12.][amended by P.L. 2001-33 §2(B).][PL2002-56 amending (4)(c) and (e)(iv) of this section]
+provided, however, shareholders shall be permitted to accumulate their votes in the election of directors.
+
+(9) Only persons in whose names shares entitled to vote stand on the stock records of the Authority on the day of any meeting of the shareholders, shall be entitled to vote at such meeting, unless some other day be fixed by the Board for the determination of shareholders of record, and then on such other day. Provided, however, until the initial authorized capital stock is fully sold to the private sector, the Government shall be entitled to vote the shares remaining unsold.[P.L. 1990-105, §12.][amended by P.L. 2001-33 §2(B).][PL2002-56 amending (4)(c) and (e)(iv) of this section]

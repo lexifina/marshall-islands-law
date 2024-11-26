@@ -8,4 +8,4 @@ The objectives of the Authority shall be:
 
 (c) to the extent that it is reasonable and practicable, to provide telecommunication services to the widest practical number of users; and
 
-(d) to encourage and enlist private sector participation in the Authority. [P.L. 1990-105, §5.]
+(d) to encourage and enlist private sector participation in the Authority.[P.L. 1990-105, §5.]

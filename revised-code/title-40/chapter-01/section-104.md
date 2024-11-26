@@ -14,4 +14,4 @@
 
 (t) for the purposes of its functions, has all the powers, functions, duties, and responsibilities of a corporation.
 
-(2) To the extent that the provisions of the Association Law, P.L. 1990-91, as amended, (18 MIRC 1A) are not inconsistent with this Chapter, they shall apply to the Authority and its activities. [P.L. 1990-105, §4.]
+(2) To the extent that the provisions of the Association Law, P.L. 1990-91, as amended, (18 MIRC 1A) are not inconsistent with this Chapter, they shall apply to the Authority and its activities.[P.L. 1990-105, §4.]

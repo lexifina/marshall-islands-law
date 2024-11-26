@@ -4,7 +4,7 @@
 
 (2) At the shareholder’s meeting described in subsection 112(6) of this Chapter, and until the Government owns less than twenty five percent (25%) of the authorized capital stock of the Authority:
 
-(a) the Board shall be comprised of eight (8) directors and the quorum for any meeting of the Board shall be five (5);
+(a) the Board shall be comprised of eight (8) directors and the quorum for anymeeting of the Board shall be five (5);
 
 (b) the directors shall be elected by ballot at the annual meeting of the shareholders, to serve for one year or until their successors are elected and qualified; their term of office shall begin immediately after election; and
 
@@ -12,4 +12,4 @@
 
 (3) At such time as the Government owns less than twenty-five percent (25%) of the authorized capital stock of the Authority, the number, selection, and qualification of directors as set forth in subsection (2) of this Section, may be changed by the amendment of the bylaws of the Authority.
 
-(4) If a director has a personal interest in the subject matter of any question before a meeting of the Board, he shall disclose his interest in the meeting and shall take no part in the deliberations (except as directed by the Board) or in the decision of the Board on the question. Any such disclosure shall be recorded in the minutes. [P.L. 1990-105, §9.]
+(4) If a director has a personal interest in the subject matter of anyquestion before a meeting of the Board, he shall disclose his interest in the meeting and shall take no part in the deliberations (except as directed by the Board) or in the decision of the Board on the question. Any such disclosure shall be recorded in the minutes. [P.L. 1990-105, §9.]
