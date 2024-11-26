@@ -1,0 +1,7 @@
+# §509. Confidentiality.
+
+(1) The Income Tax Act, 48 MIRC Chapter 1, Banking Act, 17 MIRC Chapter 1, or any other law relating to confidentiality shall not apply to the disclosure of information by a reporting financial institution to the Secretary that is required to be included in an information return filed under this Chapter or the regulations made pursuant to this Chapter and, accordingly, this section shall apply to information to which, but for this subsection, the said Acts or other law would apply.
+
+(2) Every person – having an official duty or being employed in the administration or enforcement of this Chapter or the regulations made under this Chapter or any person who formerly had a duty or was formerly so employed in the administration or enforcement of this Chapter or the regulations made under this Chapter – shall treat information received from a reporting financial institution under this Chapter or those regulations as confidential and shall only disclose such information as may be necessary for the purpose of the administration or enforcement of the agreement, this Chapter, or under those regulations.
+
+(3) A person who discloses or divulges any information or produces any document relating to the information received from a reporting financial institution under this Chapter or the regulations made pursuant to this Chapter in contravention of subsection (2) commits an offence and is liable to a fine of $1,000, or to a term of imprisonment not exceeding one year, or both.
