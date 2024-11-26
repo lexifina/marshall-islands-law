@@ -6,4 +6,4 @@
 
 (3) Every business shall be liable for the payment of tax required to be deducted and paid by it to the Government of the Republic.
 
-(4) Failure to comply with the provisions of this Section shall be punishable by the penalties prescribed by this Chapter. [P.L 1991- 134, §2(4).][amended by P.L. 2004-15]
+(4) Failure to comply with the provisions of this Section shall be punishable by the penalties prescribed by this Chapter. [P.L 1991- 134, §2(4).][Amended by P.L. 2004-15]
