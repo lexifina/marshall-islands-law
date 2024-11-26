@@ -1,4 +1,4 @@
-# §112. Disaster Coordinator
+# §1012. Disaster Coordinator
 
 (1) The role of Disaster Coordinator is established.
 
@@ -12,7 +12,7 @@
 
 (c) coordinate the overall disaster response in accordance with the National Emergency Response Plan;
 
-(d) upon a declaration under Section 118 of this Act, order evacuations and closures of roads or public spaces where such actions are necessary to maintain public safety;
+(d) upon a declaration under Section 1018 of this Act, order evacuations and closures of roads or public spaces where such actions are necessary to maintain public safety;
 
 (e) coordinate and provide direction to the clusters, their member entities, and other agencies and entities with functions under the National Emergency Response Plan;
 

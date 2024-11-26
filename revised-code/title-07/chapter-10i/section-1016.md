@@ -1,4 +1,4 @@
-# §116. Agency disaster plans
+# §1016. Agency disaster plans
 
 (1) Every ministry, office or agency of the National Government, with guidance from the National Disaster Management Office, shall prepare an agency disaster response plan and an agency disaster resilience plan.
 

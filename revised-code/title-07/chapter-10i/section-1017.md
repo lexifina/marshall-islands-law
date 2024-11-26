@@ -1,4 +1,4 @@
-# §117. Local government disaster plans
+# §1017. Local government disaster plans
 
 (1) Each local government disaster committee shall prepare a local government disaster plan in accordance with this Act.
 

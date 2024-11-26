@@ -1,4 +1,4 @@
-# §106. National Emergency Operations Committee
+# §1006. National Emergency Operations Committee
 
 (1) The National Emergency Operations Committee is established.
 
@@ -18,7 +18,7 @@
 
 (g) other persons representing national government or international agencies appointed to the National Emergency Operations Committee by the National Disaster Council.
 
-(3) The National Emergency Operations Committee is responsible to:
+(3) The National Emergency Operations Committee is responsible to
 
 (a) ensure disaster preparedness is undertaken in accordance with the National Emergency Response Plan; and
 

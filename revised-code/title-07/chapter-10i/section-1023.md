@@ -1,6 +1,6 @@
-# §123. Offences
+# §1023. Offences
 
-(1) A person commits an offence who fails to comply with any declaration, notice, direction or order lawfully made under:
+(1) A person commits an offence who fails to comply with any declaration, notice, direction or order lawfully made under –
 
 (a) this Act;
 

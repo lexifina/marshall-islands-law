@@ -1,4 +1,4 @@
-# §108. Disaster Resilience Committee.
+# §1008. Disaster Resilience Committee.
 
 (1) The Disaster Resilience Committee is established.
 
@@ -10,6 +10,6 @@
 
 (c) other persons representing national government agencies and international agencies, appointed to the Disaster Resilience Committee by the National Disaster Council.
 
-(3) The Disaster Resilience Committee is responsible to direct and promote resilience planning through the adoption of measures to identify, assess and reduce climate and disaster risks in accordance with Sections 114, 116 and 117 of this Act and the National Disaster Risk Management Plan.
+(3) The Disaster Resilience Committee is responsible to direct and promote resilience planning through the adoption of measures to identify, assess and reduce climate and disaster risks in accordance with Sections 1014, 1016 and 1017 of this Act and the National Disaster Risk Management Plan.
 
 (4) The Chairperson may delegate to the Deputy Chairperson the responsibility for calling and chairing any meeting of the Committee.
