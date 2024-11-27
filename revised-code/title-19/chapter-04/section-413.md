@@ -18,4 +18,4 @@ Every notary public, except as provided in Section 414 of this Chapter, shall be
 
 (h) taking any acknowledgment: fifty cents for each party signing; and
 
-(i) affixing to each duplicate original, beyond one of any instrument acknowledged before him, his certificate of acknowledgment, twenty-five cents for each person making such acknowledgment. [TTC 1966, §1087; 31 TTC 1970, §255; 31 TTC 1980, §255, modified.]
+(i) affixing to each duplicate original, beyond one of any instrument acknowledged before him, his certificate of acknowledgment, twenty-five cents for each person making such acknowledgment.[TTC 1966, §1087; 31 TTC 1970, §255; 31 TTC 1980, §255, modified.]
