@@ -18,7 +18,7 @@ The Secretary of Health shall, subject to the approval of the Cabinet, have powe
 
 (h) cemeteries and burying grounds;
 
-(i) laundries, and the laundering and sterilization of all articles of linen and uniforms used by or in the following businesses and professions: barber shops, manicure shops, beauty parlors, restaurants, soda fountains, hotels, rooming and boarding houses, bakeries, butcher shops, public bathhouses, midwives, masseurs, and others in similar calling, public or private hospitals, and canneries and bottling works where food or beverages are canned or bottled for public consumption or sale; provided, that nothing contained in this Section shall be construed as authorizing the prohibiting of such laundering and sterilization by those conducting any of such businesses or professions where such laundering or sterilization is done in an efficient and sanitary manner;
+(i) laundries, and the laundering and sterilization of all articles of linen and uniforms used by or in the following businesses and professions: barber shops, manicure shops, beauty parlors, restaurants, soda fountains, hotels, rooming and boarding houses, bakeries, butcher shops, public bathhouses, midwives, masseurs, and others in similar calling, public or privatehospitals, and canneries and bottling works where food or beverages are canned or bottled for public consumption or sale; provided, that nothing contained in this Section shall be construed as authorizing the prohibiting of such laundering and sterilization by those conducting any of such businesses or professions where such laundering or sterilization is done in an efficient and sanitary manner;
 
 (j) hospitals, maternity homes, convalescent homes, children’s boarding homes and old folk’s homes;
 
@@ -44,6 +44,6 @@ The Secretary of Health shall, subject to the approval of the Cabinet, have powe
 
 (u) extermination of insects on aircraft entering or within the Republic as may be necessary to prevent the introduction, transportation or spread of disease or the introduction or spread of any insect or other vector of significance to health.
 
-The Secretary of Health may require such certificates, permits or licenses as he may deem necessary adequately to regulate the conditions or businesses referred to in this Section. [TTC 1966, §612; 63 TTC 1970, §3; COM P.L. 5-2, §2 (1973); 63 TTC 1980, §3, modified.]
+The Secretary of Health may require such certificates, permits or licenses as he may deem necessary adequately to regulate the conditions or businesses referred to in this Section.[TTC 1966, §612; 63 TTC 1970, §3; COM P.L. 5-2, §2 (1973); 63 TTC 1980, §3, modified.]
 
 DIVISION 2 - VITAL STATISTICS; AUTOPSIES
