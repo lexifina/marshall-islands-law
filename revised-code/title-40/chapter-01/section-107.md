@@ -10,7 +10,7 @@
 
 (c) may borrow money and issue bonds, notes, debentures or other obligations of this corporation from time to time for any of the objectives or purposes of this corporation, and may secure the same by mortgage, deed of trust, pledge, or otherwise, or may issue the same unsecured; may purchase or otherwise acquire its own bonds, debentures, or other evidences of its indebtedness or obligations; and may purchase, hold, sell, and transfer the shares of its own capital stock to the extent and in the manner provided by the laws of the Republic as the same are now in force or as may be hereafter amended;
 
-(d) shall have the exclusive right to engage in the erection, construction, installation, maintenance, operation, and management of domestic and international telecommunications services in the Republic, subject to the authority that has been granted to others by the Republic to engage in such activities or that may be granted; provided that any such future grant of authority:
+(d) shall have the right to engage in the erection, construction, installation, maintenance, operation, and management of domestic and international telecommunications services in the Republic, subject to the authority that has been granted to others by the Republic to engage in such activities or that may be granted; provided that any such future grant of authority:
 
 (i) does not adversely affect the financial ability of the Authority to serve the outer islands; and
 
