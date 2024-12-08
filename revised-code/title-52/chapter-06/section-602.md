@@ -40,7 +40,7 @@
 
 (o) “LLC Act” means the Limited Liability Companies Act 1996 (52 MIRC Part IV);
 
-(p) “Minister” means the Minister to whom this Act is allocated;
+(p) “Minister” means the Minister responsible to whom this Act is allocated;
 
 (q) “primary objectives”, for a State-owned enterprise, means the objectives set out in Section 610;
 
@@ -82,4 +82,4 @@
 
 (b) the consent or approval of the Government or a Minister is needed for the appointment of a person to be a member or director of the body corporate; or
 
-(c) the Government or a Minister otherwise has the capacity to determine the outcome of decisions about the body corporate’s management or its financial and operating policies.
+(c) the Government or a Minister otherwise has the capacity to determine the outcome of decisions about the body corporate’s management or its financial and operating policies.[Amended by P.L. 2024-2]

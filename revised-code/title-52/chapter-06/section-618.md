@@ -4,9 +4,7 @@
 
 (2) The Minister shall be responsible for the appointment of a person to be a director of a State-owned enterprise unless the Minister has reason to believe that the person is not a fit and proper person to be a director of the State-owned enterprise.
 
-(3) The Minister may appoint a public official to be a director of a State-owned enterprise by merits, at least one (1) but not more than three
-
-(3) public officials with the approval of the Cabinet whose experience, education and qualifications shall have significant contributions to the economic and general well-beings of the people of the Republic.
+(3) The Minister may appoint a public official to be a director of a State-owned enterprise by merits, at least one (1) but not more than four (4) public officials with the approval of the Cabinet whose experience, education and qualifications shall have significant contributions to the economic and general well-beings of the people of the Republic.
 
 (4) The Cabinet is to appoint 1 of the directors of a State-owned enterprise to be Chairperson of the Board of the State-owned enterprise. The directors must appoint one (1) amongst the number to be the Deputy Chairman.
 
