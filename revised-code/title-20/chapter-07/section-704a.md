@@ -6,4 +6,4 @@
 
 (3) Financial institutions shall develop and implement conditions in relation to the non-refundable credit life insurance fee and related matters.
 
-(4) This Chapter shall define “financial institutions” as provided under the Banking Act 1987. [New Subsection 704A inserted by P.L. 2023-59]
+(4) This Chapter shall define “financial institutions” as provided under the Banking Act 1987. [New Subsection 704A is inserted by P.L. 2023-59]
