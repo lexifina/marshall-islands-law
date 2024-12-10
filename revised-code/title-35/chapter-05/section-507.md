@@ -1,10 +1,10 @@
 # §507. Establishment of PAN Office
 
-(1) There is hereby established a PAN Office within the Ministry of Resources and Development that shall assist with the implementation of this Act pursuant to Section 510.
+(1)There is hereby established a PAN Office within the Ministry of
 
-(2) The PAN Office shall receive, manage and disburse funds the same in accordance with the recommendations of the Board. [Subsection (2) is inserted by P.L. 2019-110].
+Resources and Development that shall assist with the implementation of this Act pursuant to Section 510.
 
-(3) The PAN Office shall coordinate with the MIMRA Board, and work with CMAC
+(2)The PAN Office shall receive, manage and disburse funds the same in accordance with the recommendations of the Board. [Subsection (2) is inserted by P.L. 2019-110].
 
 507A. Powers and Duties of the PAN Office.
 
