@@ -1,6 +1,6 @@
 # §15. Procedure of the Nitijela.
 
-(1) Subject to this Section and to any Act, the Nitijela may from time to time make Rules for the regulation and orderly conduct of its proceedings and the despatch of its official business.
+(1) Subject to this Section and to any Act, the Nitijela may from time to time make Rules for the regulation and orderly conduct of its proceedings and the dispatch of its official business.
 
 (2) The Rules of the Nitijela shall ensure that, in the conduct of its official business, there is an opportunity for all points of view represented in the Nitijela to be fairly heard.
 

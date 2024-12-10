@@ -14,4 +14,4 @@
 
 (4) The President may at any time tender his resignation from office by writing signed by him, addressed to the Speaker.
 
-(5) Where the President has tendered or is deemed to have tendered his resignation from office, that tender may not be withdrawn. [By way of Constitutional Amendment #1, the term “Marshall Islands”as that term is first used herein, was replaced with the term “Republic of the Marshall Islands”]
+(5) Where the President has tendered or is deemed to have tendered his resignation from office, that tender may not be withdrawn. [By way of Constitutional Amendment #1, the term “Marshall Islands” as that term is first used herein, was replaced with the term “Republic of the Marshall Islands”]
