@@ -1,4 +1,4 @@
-# §107. Amendment or Restatement of Certificate of Formation or Limited Liability Company Agreement.
+# §707. Amendment or Restatement of Certificate of Formation or Limited Liability Company Agreement.
 
 Certificate of formation or limited liability company agreement shall be amended when:
 
