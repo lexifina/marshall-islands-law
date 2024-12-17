@@ -4,4 +4,6 @@
 
 (2) Any domestic non-profit entity established prior to the effective date of this Act shall, within 180 days, subject itself to the provisions of this Act either by filing with the Registrar articles of incorporations that comply with §213 of this Act or, by amending its articles of incorporation to comply with §213 of this Act in the manner prescribed by the BCA for resident domestic corporations.
 
-(3) Unless otherwise specified in this Act, all other laws of general application to corporations, including the BCA shall apply to domestic and foreign non-profit entities. Unless otherwise specified in this Act or regulations, the form of instruments, filing, service of process, and registered agent provisions of the BCA, apply to this Act.
+(3) Unless otherwise specified in this Act, all other laws of general application to corporations and LLCs, including the BCA and the LLC Act shall apply to domestic and foreign non-profit entities.
+
+Unless otherwise specified in this Act or regulations, the form of instruments, filing, service of process, and registered agent provisions of the BCA or LLC Act, apply to this Act.[Amended by P.L. 2021- 39].

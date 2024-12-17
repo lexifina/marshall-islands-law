@@ -4,15 +4,17 @@
 
 (2) A person shall not be eligible to serve as a director or officer of a domestic non-profit entity if the person is:
 
-a. convicted of any offense involving dishonesty or fraud or any fraudulent behaviour including misrepresentation and/or identity theft;
+a. a member of the Nitijela;
 
-b. involved in or has been removed or disqualified as a trustee by another entity or a regulator, for acts or actions against, or abuse of, tax systems;
+b. convicted of any offense involving dishonesty or fraud or any fraudulent behaviour including misrepresentation and/or identity theft;
 
-c. involved in designing and/or promoting tax avoidance schemes;
+c. involved in or has been removed or disqualified as a trustee by another entity or a regulator, for acts or actions against, or abuse of, tax systems;
 
-d. exhibiting behaviour or character traits that may be perceived as undesirable or adverse to the purpose of the non-profit entity; or
+d. involved in designing and/or promoting tax avoidance schemes;
 
-e. not a fit and proper person for any other reason.
+e. exhibiting behaviour or character traits that may be perceived as undesirable or adverse to the purpose of the non-profit entity; or
+
+f. not a fit and proper person for any other reason.
 
 (3) Subject to the articles of incorporation, the bylaws and any other law, each domestic non-profit entity shall require directors and officers to disclose any conflicts of interest, apparent or actual, where an engagement(s) involves funds received from or expended to, a family member, a business or other legal entity, in which the director or officer is a beneficiary.
 
