@@ -1,4 +1,4 @@
-# §106. Certificate of Formation or Limited Liability Company Agreement.
+# §706. Certificate of Formation or Limited Liability Company Agreement.
 
 (1) The certificate of formation or limited liability company agreement of a decentralized autonomous organization shall include a statement that the organization is a decentralized autonomous organization, pursuant to and shall set forth the matters required by the Limited Liability Act, Title 52 MIRC Chapter 4 §9.
 

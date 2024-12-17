@@ -1,6 +1,6 @@
-# §104. Definition and Election of Decentralized Autonomous Organization Status.
+# §704. Definition and Election of Decentralized Autonomous Organization Status.
 
-(1) A decentralized autonomous organization is a resident domestic limited liability company whose certificate of formation or limited liability company agreement contain a statement that the company is a decentralized autonomous organization as described in subsection
+(1) A decentralized autonomous organization is a resident domestic limited liability company whose certificate of formation or limited liability company agreement contains a statement that the company is a decentralized autonomous organization as described in subsection
 
 (3) of this section.
 

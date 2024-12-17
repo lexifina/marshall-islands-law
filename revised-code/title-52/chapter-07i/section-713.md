@@ -1,4 +1,4 @@
-# §113. Withdrawal of Members.
+# §713. Withdrawal of Members.
 
 (1) Except as provided in subsection (4) of this section, a member may only withdraw from a decentralized autonomous organization in accordance with the terms set forth in the certification of formation, the smart contracts or, if applicable, the limited liability company agreement.
 
