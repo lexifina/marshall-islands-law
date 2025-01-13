@@ -12,4 +12,4 @@ A certificate of formation shall be canceled upon the dissolution and completion
 
 (5) in the case of the conversion of a domestic limited liability company, the name of the entity to which the domestic limited liability company has been converted; and;
 
-(6) any other information the person filing the certificate of cancellation determines.[P.L. 1996-4, §11; amended by P.L. 1998-65, §11;[amended by P.L. 2000-14, §11.][amended by P.L. 2017-39.]
+(6) any other information the person filing the certificate of cancellation determines.[P.L. 1996-4, §11 amended by P.L. 1998-65, §11;[amended by P.L. 2000-14, §11.][amended by P.L. 2017-39.]
