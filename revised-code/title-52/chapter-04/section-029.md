@@ -1,5 +1,9 @@
-# §29. Reliance on reports and information by member or manager.
+# §29. Powers and rights of bondholders.
 
-A member or manager of a limited liability company shall be fully protected in relying in good faith upon the records of the limited liability company and upon such information, opinions, reports or statements presented to the limited liability company by any of its other managers, members, officers, employees, or committees of the limited liability company, or by any other person as to matters the member or manager reasonably believes are within such other person’s professional or expert competence and who has been selected with reasonable care by or on behalf of the limited liability company, including information, opinions, reports or statements as to the value and amount of the assets, liabilities, profits or losses of the limited liability company or any other facts pertinent to the existence and amount of assets from which distributions to members might properly be paid. [P.L. 1996-14, §29.]
+The articles of incorporation may confer upon the holders of any bonds, debentures, or other obligations issued or to be issued by the corporation, whether secured by mortgage or otherwise or unsecured, any one or more of the following powers and rights:
 
-DIVISION5 - FINANCE
+(a) the power to vote on the election of directors, or other matters specified in the articles;
+
+(b) the right of inspection of hooks of account. minutes, and other corporate records;
+
+(c) any other rights to information concerning the financial condition of the corporation which its shareholders have or may have.[P.L. 1990-91, §4.5.]

@@ -1,3 +1,7 @@
-# §39. Right to distribution.
+# §39. Payment for shares.
 
-Subject to sections 40 and 49 of this Act, and unless otherwise provided in a limited liability company agreement, at the time a member becomes entitled to receive a distribution, he has the status of, and is entitled to all remedies available to, a creditor of a limited liability company with respect to the distribution. A limited liability company agreement may provide for the establishment of a record date with respect to allocations and distributions by a limited liability company. [P.L. 1996-14, §39.]
+(1) Obligations for future payments or services not payment. Neither obligations of the subscriber for future payments not future service shall constitute payment or part payment for shares of a corporation.
+
+(2) Payment necessary before issuance of certificates. Certificates for shares may not be issued until the full amount of the consideration therefore has been paid.
+
+(3) Rights of subscriber on full payment. When the consideration for shares has been paid in full and, the subscriber shall be entitled to all rights and privileges of a holder of such shares and to a certificate representing his shares, and such shares shall be deemed fully paid and non-assessable. [P.L. 1990-91, §5.5.][amended by P.L 2018-39]

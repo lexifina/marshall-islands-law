@@ -1,3 +1,3 @@
-# §66. Severability.
+# §66. Waiver of notice.
 
-If any provision of this Act or its application to any person or circumstances is held invalid, the invalidity does not affect other provisions or applications of the Act which can be given effect without the invalid provision or application, and to this end, the provisions of this Act are severable. [P.L. 1996-14, §66.]
+Notice of a meeting need not be given to any shareholder has waived notice in accordance with section 10 of this Act. [P.L. 1990-91, §7.3.][amended by P.L.2017-52.]
