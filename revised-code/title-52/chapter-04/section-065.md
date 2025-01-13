@@ -1,13 +1,11 @@
-# §65. Construction and application of Act and limited liability company agreement.
+# §65. Notice of meetings of shareholders.
 
-(1) The rule that statutes in derogation of the common law are to be strictly construed shall have no application to this Act.
+(1) Requirement. Whenever under the provisions of this Act shareholders are required or permitted to take any action at a meeting, written notice shall state the place, date and hour of the meeting and, unless it is the annual meeting, indicate that it is being issued by or at the direction of the person or persons calling the meeting. Notice of a special meeting shall also state the purpose for which the meeting is called.
 
-(2) It is the policy of this Act to give the maximum effect to the principle of freedom of contract and to the enforceability of limited liability company agreements.
+(2) Manner of giving notice to registered shareholders. A copy of the notice of any meeting shall be given personally or sent by mail or by electronic transmission, not less than fifteen (15) nor more than sixty
 
-(3) To the extent that, at law or in equity, a member or manager has duties (including fiduciary duties) and liabilities relating thereto to a limited liability company or to another member or manager:
+(60) days before the date of the meeting, to each registered shareholder entitled to vote at such meeting. If mailed, such notice is given when deposited in the mail, directed to the shareholder at his address as it appears on the record of shareholders, or, if he shall have filed with the secretary of the corporation a written request that notices to him be mailed to some other address, then directed to him at such other address.
 
-(a) any such member or manager acting under a limited liability company agreement shall not be liable to the limited liability company or to any such other member or manager for the member’s or manager’s good faith reliance on the provisions of the limited liability company agreement; and
+(3) Manner of giving notice to bearer shareholders. Notice of any meeting shall be given to shareholders of bearer shares, subject to the provisions of section 42 of this Act, in accordance with the provisions of section 1l of this Act. The notice shall include a statement of the conditions under which shareholders may attend the meeting and exercise the right to vote.
 
-(b) the member’s or manager’s duties and liabilities may be expanded or restricted by provisions in a limited liability company agreement.
-
-(4) Unless the context otherwise requires, as used herein, the singular shall include the plural and the plural may refer to only the singular. The use of any gender shall be applicable to all genders. The captions contained herein are for purposes of convenience only and shall not control or affect the construction of this Act. [P.L. 1996 -14, §65.]
+(4) Adjournments. When a meeting is adjourned to another time or place, it shall not be necessary, unless the meeting was adjourned for lack of a quorum or unless the bylaws require otherwise, to give any notice of the adjourned meeting if the time and place to which the meeting is adjourned are announced at the meeting at which the adjournment is taken, and at the adjourned meeting any business may be transacted that might have been transacted on the original date of the meeting. However, if after the adjournment the board fixes a new record date for the adjourned meeting, a notice of the adjourned meeting shall be given to each shareholder of record on the new record date entitled to notice under subsection (1) of this section. [P.L. 1990-91, §7.2.]

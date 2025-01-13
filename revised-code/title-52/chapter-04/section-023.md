@@ -1,9 +1,3 @@
-# §23. Remedies for breach of limited liability company agreement by member.
+# §23. Records and certificates of Attorney-General.
 
-A limited liability company agreement may provide that:
-
-(1) a member who fails to perform in accordance with, or to comply with the terms and conditions of, the limited liability company agreement shall be subject to specified penalties or specific consequences; and
-
-(2) at the time or upon the happening of events specified in the limited liability company agreement, a member shall be subject to specified penalties or specified consequences. [P.L. 1996-14, §23.]
-
-DIVISION4 - MANAGERS
+The Government or its designee shall keep a record of each process served upon the Attorney-General under this division, including the date of service. It shall, upon request made within five (5) years of such service, issue a certificate under its seal certifying as to the receipt of the process by an authorized person, the date and place of such service, and the receipt of the statutory fee.[P.L. 1990-91, §3.4.]

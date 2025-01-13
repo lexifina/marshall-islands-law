@@ -1,15 +1,7 @@
-# §56. Doing business without registration.
+# §56. Meetings of the board.
 
-(1) A foreign limited liability company doing business in the Republic of the Marshall Islands may not maintain any action, suit or proceeding in the Republic of the Marshall Islands until it has registered in the Republic of the Marshall Islands, and has paid to the Republic of the Marshall Islands all fees and penalties for the years or parts thereof, during which it did business in the Republic of the Marshall Islands without having registered.
+(1) Time and place. Meetings of the board, regular or special, may be held at any place within or without the Republic, unless otherwise provided by the articles of incorporation or the bylaws. The time and place for holding meetings of the board may be fixed by or under the bylaws, or if not so fixed, by the board.
 
-(2) The failure of a foreign limited liability company to register in the Republic of the Marshall Islands does not impair:
+(2) Notice of meetings. Unless otherwise provided by the bylaws, regular meetings of the board may be held without notice if the time and place of such meetings are fixed by the bylaws or the board. Special meetings of the board may be called in the manner provided in the bylaws and shall be held upon notice to the directors. The bylaws may prescribe what shall constitute notice of meeting of the board. A notice or waiver of notice need not specify the purpose of any regular or special meeting of the board, unless required by the bylaws.
 
-(a) the validity of any contract or act of the foreign limited liability company;
-
-(b) the right of any other party to the contract to maintain any action, suit or proceeding on the contract; or
-
-(c) prevent the foreign limited liability company from defending any action, suit or proceeding in any court of the Republic of the Marshall Islands.
-
-(3) A member or a manager of a foreign limited liability company is not liable for the obligations of the foreign limited liability company solely by reason of the limited liability company’s having done business in the Republic of the Marshall Islands without registration.
-
-(4) Any foreign limited liability company doing business in the Republic of the Marshall Islands without first having registered shall be fined and shall pay to the Registrar of Corporations two hundred dollars (U.S. $200) for each year or part thereof during which the foreign limited liability company failed to register in the Republic of the Marshall Islands. [P.L. 1996-14, §56.]
+(3) Waiver of notice. Notice of a meeting need not be given to any director who has waived notice in accordance with section 10 of this Act.[P.L. 1990-91, §6.9.][amended by P.L.2017-52.]

@@ -1,21 +1,5 @@
-# §21. Events of bankruptcy.
+# §21. Attorney-General as agent for service of process.
 
-A person ceases to be a member of a limited liability company upon the happening of any of the following events:
+(1) When Attorney- General is agent for service. Whenever a domestic corporation or foreign corporation, partnership, trust, unincorporated association or other entity authorized to do business in the Republic or a foreign maritime entity registered pursuant to Division 13 of this Act or a corporation which has transferred its domicile out of the Republic into another jurisdiction fails to maintain a registered agent in the Republic, or whenever its registered agent cannot with reasonable diligence be found at his business address, then the Attorney-General shall be an agent of such corporation or other entity upon whom any process or notice or demand required or permitted by law to be served may be served upon.
 
-(1) Unless otherwise provided in a limited liability company agreement, or with the written consent of all members, a member:
-
-(a) makes an assignment for the benefit of creditors;
-
-(b) files a voluntary petition in bankruptcy;
-
-(c) is adjudged bankrupt or insolvent, or has entered against him an order for relief, in any bankruptcy or insolvency proceeding;
-
-(d) files a petition or answer seeking for himself any reorganization, arrangement, composition, readjustment, liquidation, dissolution or similar relief under any statute, law or regulation;
-
-(e) files an answer or other pleading admitting or failing to contest the material allegations of a petition filed against him in any proceeding of this nature;
-
-(f) seeks, consents to or acquiesces in the appointment of a trustee, receiver or liquidator of the member or of all or any substantial part of his properties; or
-
-(2) Unless otherwise provided in a limited liability company agreement, or with the written consent of all members, one hundred and twenty
-
-(120) days after the commencement of any proceeding against the member seeking reorganization, arrangement, composition, readjustment, liquidation, dissolution or similar relief under any statute, law or regulation, if the proceeding has not been dismissed, or if within ninety (90) days after the appointment without his consent or acquiescence of a trustee, receiver or liquidator of the member or of all or any substantial part of his properties, the appointment is not vacated or stayed, or within ninety (90) days after the expiration of any such stay, the appointment is not vacated. [P.L. 1996-14, §21.]
+(2) Manner of service. Service of the Attorney-General as agent of a domestic or foreign corporation or other entity authorized to do business or on a foreign maritime entity registered under section 119 of this Act, shall be made by personally delivering to and leaving with him or his deputy or with any person authorized by the Attorney-General to receive such service, at the office of the Attorney-General in Majuro Atoll, duplicate copies of such process together with the statutory fee. The Attorney-General shall promptly send one of such copies by registered mail return receipt requested, to such corporation at the business address of its registered agent, or if there is no such office, the Attorney-General shall mail such copy, in the case of a resident domestic corporation, in care of any director named in its articles of incorporation at his address stated therein, or in the case of a non-resident domestic corporation or other entity, at the address of the corporation without the Republic, or if none, at the last known address of a person at whose request the corporation was formed; or in the case of a foreign corporation authorized to do business, to such corporation at its address as stated in its application for authority to do business, or, in the case of a foreign maritime entity registered pursuant to Division 13 of this Act, to its principle place of business; or in the case of a corporation which has transferred its domicile out of the Republic, to such corporation’s registered agent as shown in the certificate of transfer of domicile.[P.L. 1990-91, §3.2.]

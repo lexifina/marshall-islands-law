@@ -1,7 +1,7 @@
-# §70. Annual fees associated with limited liability companies.
+# §70. Quorum of shareholders.
 
-(1) Every domestic limited liability company and every foreign limited liability company registered to do business in the Republic of the Marshall Islands shall pay an annual fee.
+(1) Number constituting quorum. Unless otherwise provided in the articles of incorporation or bylaws, a majority of shares entitled to vote, represented in person or by proxy, shall constitute a quorum at a meeting of shareholders, but in no event shall a quorum consist of fewer than one-third of the shares entitled to vote at a meeting.
 
-(2) The annual fee shall be due and payable on the anniversary day of the filing of a certificate of formation. The Registrar of Corporations shall receive the annual fee.
+(2) Withdrawal of shareholders after quorum present. When a quorum is once present to organize a meeting, it is not broken by the subsequent withdrawal of any shareholders.
 
-(3) Government fees shall be the same as those outlined in Division 1 of the Business Corporations Act and non-resident domestic limited liability companies shall be exempt from all forms of taxation as provided in section 12 of the Business Corporations Act.[P.L. 1996-14, §70.][Subsection (3) amended by P.L. 2005-29.]
+(3) Adjournment by less than quorum. The shareholders present may adjourn the meeting despite the absence of a quorum.[P.L. 1990-91, §7.7.][Amended subsection 1 by P.L 2015-40]

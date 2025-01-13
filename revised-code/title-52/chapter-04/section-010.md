@@ -1,13 +1,3 @@
-# §10. Amendment to certificate of formation.
+# §10. Waiver of notice.
 
-(1) A certificate of formation is amended by filing a certificate of amendment thereto in the Office of the Registrar of Corporations. The certificate of amendment shall set forth:
-
-(a) the name of the limited liability company and date of the original filing of the certificate of formation; and
-
-(b) the amendment to the certificate of formation.
-
-(2) A manager or, if there is no manager, then any member who becomes aware that any statement in a certificate of formation is false in any material respect, shall promptly amend the certificate of formation.
-
-(3) A certificate of formation may be amended at any time for any proper purpose.
-
-(4) Unless otherwise provided in this division or unless a later effective date or time (which shall be a date or time certain) is provided for in the certificate of amendment, a certificate of amendment shall be effective at the time of its filing with the Registrar of Corporations. [P.L. 1996-14, §10.]
+Whenever any notice is required to be given to any shareholder or director or bondholder of a corporation or to any other person under the provisions of this Act or under the provisions of the articles of incorporation or bylaws of the corporation, a waiver thereof in writing, signed by the person or persons entitled to such notice, whether before or after the time stated therein, shall be equivalent to the giving of such notice. Whenever notice is require to be given under any provision of this Act, or the articles of incorporation or bylaws, a written waiver, signed by the person entitled to notice, or a waiver by electronic transmission by the person entitled to notice, whether before or after the time stated therein, shall constitute a waiver of notice of such meeting, except when the person attends a meeting for the express purpose of objecting at the beginning of the meeting, to the transaction of any business because the meeting is not lawfully called or convened. Neither the business to be transacted at, nor the purpose, of, any regular or special meeting of the shareholders, directors or members of a committee of directors need to specified in any written waiver of notice or any waiver by electronic transmission unless so required by the articles of incorporation or the bylaws. [P.L. 1990-91, §1.10.][amended by P.L.2017-52.]

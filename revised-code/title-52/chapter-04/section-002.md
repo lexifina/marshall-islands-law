@@ -1,53 +1,75 @@
 # §2. Definitions.
 
-As used in this Act unless the context otherwise requires:
+As used in this Act, unless the context otherwise requires, the term:
 
-(1) ‚bankruptcy‛ means an event that causes a person to cease to be a member as provided in section 21 of this Act;
+(a) “articles of incorporation” includes:
 
-(2) ‚certificate of formation‛ means the certificate referred to in section 9 of this Act, and the certificate as amended;
+(i) the original articles of incorporation or any other instrument filed or issued under any statute to form a domestic or foreign corporation, amended, supplemented, corrected or restated by articles of amendment, merger, or consolidation or other instruments filed or issued under any statute; or
 
-(3) ‚contribution‛ means any cash, property, services rendered or a promissory note or other obligation to contribute cash or property or to perform services, which a person contributes to a limited liability company in his capacity as a member;
+(ii) a special act or charter creating a domestic or foreign corporation, as amended, supplemented or restated;
 
-(4) ‚foreign limited liability company‛ means a limited liability company formed under the laws of any foreign country or other foreign jurisdiction and denominated as such under the laws of a foreign country or other foreign jurisdiction;
+(b) “board” means board of directors;
 
-(5) ‚High Court‛ means the High Court of the Republic of the Marshall Islands;
+(c) “corporation” or “domestic corporation” means a corporation for profit formed under this Act, or existing on its effective date and theretofore formed under any other general statute or by any special act of the Republic or which has transferred to the Republic pursuant to Division 14 of this Act;
 
-(6) ‚knowledge‛ means a person’s actual knowledge of a fact, rather than the person’s constructive knowledge of the fact;
+(d) “electronic transmission” means any form of communication, not directly involving the physical transmission of paper, including the use of, or participation in, one (1) or more distributed electronic networks or databases), that creates a record that may be retained, retrieved and reviewed by a recipient thereof, and that may be directly reproduced in paper form by such a recipient through an automated process;
 
-(7) ‚limited liability company‛ and ‚domestic limited liability company‛ means a limited liability company formed under the laws of the Republic of the Marshall Islands and having one (1) or more members;
+(e) “foreign corporation” means a corporation for profit formed under laws of a foreign jurisdiction. “Authorized” when used with respect to a foreign corporation means having authority under Division 12 of this Act to do business in the Republic;
 
-(8) ‚limited liability company agreement‛ means any agreement, written or oral, of the member or members as to the affairs of a limited liability company and the conduct of its business. A written limited liability company agreement or another written agreement or writing:
+(f) “foreign maritime entity” means a foreign entity registered pursuant to the provisions of Division 13 of this Act;
 
-(a) may provide that a person shall be admitted as a member of a limited liability company, or shall become an assignee of a limited liability company interest or other rights or powers of a member to the extent assigned, and shall become bound by the limited liability company agreement:
+(g) “government” means the Government of the Republic;
 
-(i) if such person (or a representative authorized by such person orally, in writing or by other action such as payment for a limited liability company interest) executes the limited liability company agreement or any other writing evidencing the intent of such person to become a member or assignee; or
+(h) “insolvent” means being unable to pay debts as they become due in the usual course of the debtor’s business;
 
-(ii) without such execution, if such person (or a representative authorized by such person orally, in writing or by other action such as payment for a limited liability company ‘interest) complies with the conditions for becoming a member or assignee as set forth in the limited liability company agreement or any other writing; and
+(i) “legislature” means the Nitijela of the Republic;
 
-(b) shall not be unenforceable by reason of its not having been signed by a person being admitted as a member or becoming an assignee as provided in subsection (a) of this section, or by reason of its having been signed by a representative as provided in this Act.
+(j) “non-resident corporation, partnership, trust, unincorporated association or other entity” means either a domestic corporation or a foreign corporation, partnership, trust, unincorporated association or other entity not doing business in the Republic;
 
-(9) ‚Limited liability company interest‛ means a member’s share of the profits and losses of a limited liability company and a member’s right to receive distributions of the limited liability company’s assets;
+(k) “publicly traded-company” means a company with equity securities that are listed (i) on a securities exchange, (ii) on an automated quotation system or (iii) otherwise on a regulated securities or commodities market that is subject to disclosure requirements consistent with international standards which ensure adequate transparency of ownership information, or that is formed in contemplation of becoming so publicly traded or listed and shall be so publicly traded or listed within 364 days of the company’s formation, and shall include all direct and indirect subsidiaries thereof. An entity is a subsidiary of another entity if (i) the parent holds, directly or indirectly, a beneficial interest in a majority or more of the shares, or majority or more of the voting rights, in the subsidiary or (ii) such entity is consolidated in the financial statements of the parent that are publicly available or will be made publicly available within 364 days;
 
-(10) ‚liquidating trustee‛ means a person carrying out the winding up of a limited liability company;
+(l) “resident domestic corporation” means a domestic corporation doing business in the Republic;
 
-(11) ‚manager‛ means a person who is named as a manager of a limited liability company in, or designated as a manager of a limited liability company pursuant to, a limited liability company agreement or similar instrument under which the limited liability company is formed;
+(m) “Registrar of Corporations” or “Registrars of Corporations” means the person or persons appointed by or pursuant to this Act with respect to the type of filing designated herein or their deputy or deputies;
 
-(12) ‚member‛ means a person who has been admitted to a limited liability company as a member as provided in section 18 of this Act or in the case of a foreign limited liability company, in accordance with the laws of the state or foreign country or other foreign jurisdiction under which the foreign limited liability company is organized;
+(n) “Republic” means the Republic of the Marshall Islands;
 
-(13) ‚non-resident limited liability company‛ means either a domestic limited liability company or a foreign limited liability company not doing business in the Marshall Islands. ‚Not doing business in the Marshall Islands‛ will have the same meaning as found in the Marshall Islands Business Corporations Act (BCA), 52 MIRC Part I;
+(o) “treasury shares” means shares which have been issued, have been subsequently acquired, and are retained uncanceled by the corporation;
 
-(14) ‚person‛ means a natural person, partnership (whether general or limited and whether domestic or foreign), limited liability company, foreign limited liability company, trust, estate, association, corporation, custodian, nominee or any other individual or entity in its own or any representative capacity;
+(p) “Trust Company” means The Trust Company of the Marshall Islands, Inc,;
 
-(15) ‚personal representative‛ means, as to a natural person, the executer, administrator, guardian, conservator, or other legal representative thereof and, as to a person other than a natural person, the legal representative or successor thereof;
+(q) Solely for the purposes of this Act, “doing business in the Republic” means the corporation, partnership, trust, unincorporated association or other entity is carrying on business or conducting transactions in the Republic. A non-resident corporation, partnership, trust, unincorporated association or other entity shall not be deemed to be doing business in the Republic merely because it engages in one or more or all of the following activities:
 
-(16) ‚publicly-traded company‛ means a company with equity securities that are listed (i) on a securities exchange, (ii) on an automated quotation system or (iii) otherwise on a regulated securities or commodities market that is subject to disclosure requirements consistent with international standards which ensure adequate transparency of ownership information, or that is formed in contemplation of becoming so publicly traded or listed and shall be so publicly traded or listed within 364 days of the company’s formation, and shall include all direct and indirect subsidiaries thereof. An entity is a subsidiary of another entity if (i) the parent holds, directly or indirectly, a beneficial interest in a majority or more of the shares, or a majority or more of the voting rights, in the subsidiary or (ii) such entity is consolidated in the financial statements of the parent that are publicly available or will be made publicly available within 364 days;
+(i) maintains an administrative, management, executive, billing or statutory office in the Republic;
 
-(17) ‚publicly traded limited liability company interest‛ means any limited liability company interest that is:
+(ii) has officers or directors who are residents or citizens of the Republic; provided, however, that any income derived therefrom and received by such resident officers or directors shall be deemed domestic income;
 
-(a) listed on a securities exchange; or
+(iii) maintains bank accounts or deposits, or borrows from licensed financial institutions carrying on business within the Republic;
 
-(b) authorized for quotation on an inter-dealer quotation system of a registered national securities association;
+(iv) makes or maintains professional contact with or uses the services of attorneys, accountants, bookkeepers, trust companies, administration companies, investment advisors, or other similar persons carrying on business within the Republic:
 
-(18) ‚Registrar of Corporations‛ means the Registrar of domestic limited liability companies. The Registrar for resident limited liability companies is the Registrar of Corporations responsible for resident domestic and authorized foreign corporations. The Registrar of Corporations for non-resident domestic limited liability companies shall be the Trust Company of the Marshall Islands;
+(v) prepares or maintains books and records of accounts, minutes, and share registries within the Republic;
 
-(19) ‚resident domestic limited liability company‛ means a domestic limited liability company doing business in the Marshall Islands.[P.L. 1996-14, §2; amended byP.L. 1997-54, §2; amended by P.L. 1998-65, §2; amended by P.L. 2000-14, §2.][ss16 inserted by P.L. 2017-52.]
+(vi) holds meetings of its directors, shareholders, partnership or members within the Republic;
+
+(vii) holds a lease or rental of property in the Republic, solely for the conduct of any activity specified in this subsection;
+
+(viii) maintains an office in the Republic, solely for the conduct of any activities allowed in this subsection;
+
+(ix) holds or owns shares, debt obligations or other securities in a corporation, partnership, trust, unincorporated association or other entity incorporated or organized in the Republic;
+
+(x) maintains a registered business agent as required by any applicable provision of the laws of the Republic: and
+
+(xi) secures and maintains registry in the Republic of any vessel, or conducts other activities in the Republic, solely related to the operation, chartering or disposition of any vessel outside of the Republic.
+
+Notwithstanding the foregoing, nothing herein shall be deemed to exempt any entity described in this Act from the jurisdiction of the High Court of the Republic in respect to activities or transactions within the Republic. A non-resident domestic or foreign corporation, partnership, trust, unincorporated association or other entity shall not engage in:
+
+(i) retailing, wholesaling, trading or importing goods or services for or with residents of the Republic; or
+
+(ii) any extractive industry in the Republic; or
+
+(iii) any regulated professional service activity in the Republic; or
+
+(iv) the export of any commodity or goods manufactured, processed, mined or made in the Republic; or
+
+(v) the ownership of real property located in the Republic. [P.L. 1990-91, §1.2; Paragraphs renumbered correctly, amended by “International” P.L. 1990-93, §2(2), deleting the word in Paragraph (n).][amended by P.L. 2017-52.]

@@ -1,11 +1,7 @@
-# §4. Reservation of name.
+# §4. Registrars of Corporations; establishment and duties.
 
-The exclusive right to the use of a name may be reserved by:
+(1) There are herewith established two Registrars of Corporations: a Registrar of Corporations responsible for resident domestic and authorized foreign corporations, and a Registrar of Corporations responsible for non-resident corporations, partnerships, limited partnerships, limited liability companies, unincorporated associations, foreign maritime entities and other entities and the name index required by section 27 of this Act, which shall be appointed by the Cabinet.
 
-(1) any person intending to organize a limited liability company under this Act and to adopt that name;
+(2) The Registrars shall be responsible for the filing and maintenance of all instruments required or permitted to be filed under this Act, such additional instruments as the Government may from time to time require, and the issuance of certificates and certified copies with respect to such filings and records, for the entities for which they are responsible.
 
-(2) any domestic limited liability company or any foreign limited liability company registered in the Republic of the Marshall Islands which, in either case, proposes to change its name;
-
-(3) any foreign limited liability company intending to register in the Republic of the Marshall Islands and adopt that name; and
-
-(4) any person intending to organize a foreign limited company and intending to have it registered in the Republic of the Marshall Islands and adopt that name.[P.L. 1996-14, §4.]; amended by P.L.2017-52.]
+(3) The Registrar of Corporations responsible for resident domestic and qualified foreign corporations shall be appointed by the Cabinet. The Registrar of Corporations responsible for non-resident corporations, foreign maritime entities and the name index shall be the Trust Company. The Trust Company shall appoint such deputy registrars outside of the Republic as it deems appropriate. [P.L. 1990-91, §1.4, paragraphs were numbered as subsections to conform to format of the Code; amended by P.L. 1997-52, §4.][subsection (1) amended by P.L. 2005-27]
