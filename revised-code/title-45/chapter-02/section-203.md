@@ -6,13 +6,13 @@ In this Chapter, unless the context otherwise requires:
 
 (b) “Artifact” means any object related to, derived from, or contained in a cultural and historic property that is important in the study, interpretation or public appreciation of such property;
 
-(c) “Council” means the Advisory Council for Historic Preservation created by Section 209 of this Chapter;
+(c) “Council” means the Council for Cultural and Historic Preservation created by Section 209 of this Chapter;
 
 (d) “Cultural and historic property” means any site, structure, district, landmark, building, object, or combination thereof, that:
 
 (i) is included in the Republic of the Marshall Islands National Register of Historic Places;
 
-(ii) is determined by the Historic Preservation Office to be eligible for the National Register; or
+(ii) is determined by the Cultural and Historic Preservation Office to be eligible for the National Register; or
 
 (iii) meets any of the criteria set forth in regulations promulgated in accordance with Section 207(e) of this Chapter.
 
@@ -20,7 +20,7 @@ In this Chapter, unless the context otherwise requires:
 
 (f) “Cultural heritage” means any aspect of the culture of the Republic as expressed in the oral traditions;
 
-(g) “Cultural Resource Officer” means the Local Government liaison between the Historic Preservation Office and a Local Government, appointed pursuant to Section 227 of this Chapter;
+(g) “Cultural Resource Officer” means the Local Government liaison between the Cultural and Historic Preservation Office and a Local Government, appointed pursuant to Section 227 of this Chapter;
 
 (h) “Culture” means the traditions, beliefs, traditional practices, arts, crafts and other social institutions of the people of the Republic, or of a particular community within the Republic;
 
@@ -28,13 +28,13 @@ In this Chapter, unless the context otherwise requires:
 
 (j) “Development” means the placement or erection of any solid material or structure; discharge or disposal of any dredged material or of any gaseous, liquid, solid, or thermal waste; grading, removing, dredging, mining or extraction of any materials, change in the density or intensity of use of land including, but not limited to, subdivision of land and any other division of land including lot parceling; change in the intensity of use of water, ecology related thereto, or alteration of the size of any structure, including any facility of any private, public, or municipal government or utility, and the removal of any significant vegetation;
 
-(k) “Donation” means the provision of artifacts or other material derived from or related to a cultural and historic property, either permanently or for a fixed period of time, to a nonprofit organization recognized by the Historic Preservation Office on the basis of its cultural significance to the Republic of the Marshall Islands;
+(k) “Donation” means the provision of artifacts or other material derived from or related to a cultural and historic property, either permanently or for a fixed period of time, to a nonprofit organization recognized by the Cultural and Historic Preservation Office on the basis of its cultural significance to the Republic of the Marshall Islands;
 
-(l) “Fund” means the Historic Preservation Fund established under Section 214 of this Chapter;
+(l) “Fund” means the Fund established under Section 214 of this Chapter;
 
 (m) “Historic sites” means those cultural resources and terrestrial, intertidal and submarine sites and landscapes that were produced since the advent of written records in the Marshall Islands and that are of archaeological or historical interest;
 
-(n) “HPO” or “Office” means the Historic Preservation Office established under Section 204 of this Chapter;
+(n) “HPO” or “Office” means the Cultural and Historic Preservation Office established under Section 204 of this Chapter;
 
 (o) “Human remains” means any part of the human body which has been part of a burial site, or any other site, and which has been encountered or uncovered in the process of scientific investigations or construction work or otherwise;
 
@@ -64,7 +64,7 @@ In this Chapter, unless the context otherwise requires:
 
 (y) “Preservation” means the identification, evaluation, recording, documentation, curation, acquisition, protection, management, rehabilitation, restoration, stabilization, maintenance, or reconstruction of a cultural and historic property, or any combination of the foregoing activities;
 
-(z) “Private domestic use” includes the construction of a privately owned restaurant or take-out eating establishment in which food is served for consumption off the premises with less than five hundred (500) square meters of ground space;
+(z) “Private domestic use” includes the space designated for the construction and establishment of a privately-owned residential house (including an extension of that structure), privately-owned seawall;
 
 (aa) “Rehabilitation” means the process of returning a property to a state of utility, through repair or alteration, which makes possible an efficient contemporary use, while preserving or restoring the property’s significant historical or cultural elements;
 
@@ -80,4 +80,6 @@ In this Chapter, unless the context otherwise requires:
 
 (gg) “Traditional sites” means those sites, landmarks and locations to which oral traditions of the indigenous people of the Marshall Islands are attached; and
 
-(hh) “Use” of a cultural and historic property means its use for traditional cultural purposes, for scientific or humanistic study, or for productive contemporary purposes. [P.L. 1991-111, §3. Paragraphs and clauses were renumbered to be consistent with the format and style of the Code.]
+(hh) “Use” of a cultural and historic property means its use for traditional cultural purposes, for scientific or humanistic study, or for productive contemporary purposes.
+
+(ii) “Director” means the Director of Cultural and Historic Preservation Office directing, managing and promoting the preservation of the cultural and historic heritage of the Republic of the Marshall Islands (RMI) and providing quality anthropological and archaeological services to the people of the RMI, he/she directs the RMI Cultural and Historical Preservation Office (RMICHPO) and is responsible for the development of policy and programs under this Chapter. [P.L. 1991-111, §3. Paragraphs and clauses were renumbered to be consistent with the format and style of the Code.][(ii) is hereby inserted as new by P.L. 2022-53].

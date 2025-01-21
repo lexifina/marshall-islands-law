@@ -1,10 +1,10 @@
-# §206. Powers and Duties of the Historic Preservation Office.
+# §206. Powers and Duties of the Cultural and Historic Preservation Office.
 
-The Historic Preservation Office shall:
+The Cultural and Historic Preservation Office shall, as necessary, through cooperation:
 
 (a) be responsible for the implementation of this Chapter, and carry out all laws of the Republic of the Marshall Islands pertaining to cultural and historic preservation and all other applicable laws of the Republic;
 
-(b) issue or deny permits, after review by the Council, for use, access, and development of land containing cultural and historic properties, and for the taking of any artifact of cultural or historical significance from the Republic of the Marshall Islands for cultural exchange, scientific identification, or donation to the bona fide non-profit organization recognized on the basis of its cultural significance to the Republic;
+(b) issue or deny permits, after approval by the Council, for use, access, and development of land containing cultural and historic properties, and for the taking of any artifact of cultural or historical significance from the Republic of the Marshall Islands for cultural exchange, scientific identification, or donation to the bona fide non-profit organization recognized on the basis of its cultural significance to the Republic;
 
 (c) be responsible for the identification and recording of cultural and historic properties throughout the Republic;
 
@@ -34,4 +34,4 @@ The Historic Preservation Office shall:
 
 (p) take such measures as are necessary to control the export of artifacts from the Republic in cooperation with other applicable government agencies, and cooperate with authorized officials of other governments in the control of such exportation; and
 
-(q) upon notification by the Historic Preservation Officer of comparable position from another country, take such measures as are necessary to secure and confiscate those artifacts which have been exported illegally from other countries and have been imported to the Republic in cooperation with other applicable government agencies, and cooperate with authorized officials of other governments in the control of such exportation. [P.L. 1991-111, §6. Paragraphs were renumbered to be consistent with the format and style of the Code.]
+(q) upon notification by the Cultural and Historic Preservation Office r of comparable position from another country, take such measures as are necessary to secure and confiscate those artifacts which have been exported illegally from other countries and have been imported to the Republic in cooperation with other applicable government agencies, and cooperate with authorized officials of other governments in the control of such exportation. [P.L. 1991-111, §6. Paragraphs were renumbered to be consistent with the format and style of the Code.][Amended by P.L. 2022- 53].
