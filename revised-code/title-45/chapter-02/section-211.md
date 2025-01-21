@@ -6,6 +6,8 @@ Subject to this Chapter and any other law, the Council shall determine its own b
 
 (b) the quorum at and the conduct of meetings of the Council;
 
-(c) the appointment and duties of a Secretary of the Council; and
+(c) the appointment and duties of a Secretary of the Council;
 
-(d) any other matters relating to the Council and its operations and procedures which it deems appropriate. [P.L. 1991-111, §11.]
+(d) sitting fees; and
+
+(e) any other matters relating to the Council and its operations and procedures which it deems appropriate. [P.L. 1991-111, §11.][Amended by P.L. 2022-53].

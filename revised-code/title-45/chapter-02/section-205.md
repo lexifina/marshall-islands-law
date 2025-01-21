@@ -1,11 +1,9 @@
-# §205. Historic Preservation Officer and Staff.
+# §205. Director and Staff.
 
-(1) The HPO shall consist of the following persons:
+(1) The CHPO shall consist of the following persons:
 
-(a) a Historic Preservation Officer, who shall be the head of the HPO, and who shall be the Secretary of Internal Affairs; and
+(a) Director who is the State Cultural and Historic Preservation Officer, who shall be the head of the CHPO;
 
-(b) a Deputy Historic Preservation Officer who shall be appointed by the Historic Preservation Officer, and who shall be a member of the public service and qualified either by training, experience or education to carry out the purposes of this Chapter.
+(2) The Director is responsible for hiring of staff through the Public Service Commission.
 
-(2) The Historic Preservation Officer may hire such staff, including technical or other advisors, as may be necessary to assist in the performance of the functions of the Office.
-
-(3) The Historic Preservation Officer may divide the Office into such divisions as may be necessary to perform the functions of the Office. [P.L. 1991-111, §5.]
+(3) The Director from time to time may engage or recruit technical, legal, financial, etc assistance as deemed required to carry out and complete the function of the Office through the Public Service Commission. [P.L. 1991-111, §5.][Amended by P.L. 2022-53].

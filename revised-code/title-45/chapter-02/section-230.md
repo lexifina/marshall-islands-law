@@ -1,6 +1,6 @@
 # §230. Land Use.
 
-(1) Before engaging in any land use activities as authorized under this Chapter, or any regulations, by-laws, permits, requirements or orders issued or made under this Chapter, the HPO and/or the Council, as appropriate, shall obtain the written approval of the Iroijlaplap, Iroijedrik where necessary, Alap and the Senior Dri Jerbal of such land, who shall be deemed to represent all persons having an interest in that land.
+(1) Before engaging in any land use activities as authorized under this Chapter, or any regulations, by-laws, permits, requirements or orders issued or made under this Chapter, the HPO and/or the Council, as appropriate, shall obtain the written approval of the Iroijlaplap, Iroijedrik where necessary, Alap and the Senior DriJerbal of such land, who shall be deemed to represent all persons having an interest in that land.
 
 (2) The HPO and/or the Council, as appropriate, shall work in cooperation and coordination with the following authorities and agencies with respect to any activities affecting the land or sea of the Republic:
 
@@ -14,7 +14,7 @@
 
 (e) any other National or Local Government ministry or agency, statutory authority or public corporation having been delegated any powers to control or otherwise manage land use or the use of resources within the territorial sea of the Republic and any other waters in which the Republic, either through the National Government or a Local Government, has jurisdiction.
 
-(3) Before the alienation or disposition of any land in the Republic to or by the HPO and/or the Council, as appropriate, whether by way of sale, mortgage, lease, license or otherwise, the approval of the Iroijlaplap, Iroijedrik where necessary, Alap and the Senior Dri Jerbal of such land shall be obtained in accordance with Article X, Section 1(2) of the Constitution of the Republic of the Marshall Islands.
+(3) Before the alienation or disposition of any land in the Republic to or by the HPO and/or the Council, as appropriate, whether by way of sale, mortgage, lease, license or otherwise, the approval of the Iroijlaplap, Iroijedrik where necessary, Alap and the Senior DriJerbal of such land shall be obtained in accordance with Article X, Section 1(2) of the Constitution of the Republic of the Marshall Islands.
 
 (4) In addition to any other requirements of this Chapter and any other law, no land right or other private property may be taken by the HPO or the Council for public use except as provided under Article II, Section 5, of the Constitution of the Republic of the Marshall Islands, and in accordance with the Land Acquisition Act 1986, 9 MIRC 2.
 
