@@ -14,6 +14,8 @@
 
 (f) a Committee on Public Accounts; and
 
-(g) a Committee on Foreign Affairs and Trade
+(g) a Committee on Foreign Affairs and Trade; and
 
-(2) The Nitijela may, by Act or Resolution, make provision in respect of other Standing Committees. [Committee on Foreign Affairs and Trade established by Resolution No. 7, 1996.]
+(f) a Committee on Nuclear, Environment and Climate Change.
+
+(2) The Nitijela may, by Act or Resolution, make provision in respect of other Standing Committees. [Committee on Foreign Affairs and Trade established by Resolution No. 7, 1996.][Committee on Nuclear, Environment, and Climate Change was established by Resolution 1, 2024].
