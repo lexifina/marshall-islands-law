@@ -12,7 +12,7 @@
 
 (d) for continued intoxication or willful disobedience to any lawful command or continued willful neglect of duty being placed in restraint until such intoxication, disobedience or neglect shall cease, and by forfeiture, for every 24 hours’ continuance of such intoxication, disobedience or neglect, of a sum of not more than twelve (12) days wages;
 
-(e) for willfully damaging the vessel or embezzling or willfully damaging any part of the stores or cargo, whether on board the vessel, in boats or ashore, by forfeiture out his wages of a sum equal in amount to the loss thereby sustained;
+(e) forwillfully damaging the vessel or embezzling or willfully damaging any part of the stores or cargo, whether on board the vessel, in boats or ashore, by forfeiture out his wages of a sum equal in amount to the loss thereby sustained;
 
 (f) for any act of smuggling, whereby loss or damage is occasioned to the Master or shipowner, by payment to such Master or shipowner of such a sum is sufficient to reimburse the Master or shipowner for such loss or damage, and the whole or any part of his wages may be retained in satisfaction or on account of such liability;
 
