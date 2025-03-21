@@ -22,4 +22,4 @@ For the purpose of this Chapter, the following expressions have the meaning here
 
 (j) “overriding operational conditions”, in the context of hours of rest, means essential shipboard work which cannot be delayed for safety reasons and which could not reasonably have been anticipated at the commencement of a voyage; and
 
-(k) “accommodations” means sleeping rooms; mess rooms; sanitary, hospital, recreation, store room and catering accommodations provided for the use of seafarers and the Master but does not include any accommodation which is also used by or provided for the use of passengers. [P.L. 1990-92, §151; P.L. 2001-27, §803. Additional definitions for clarification.]
+(k) “accommodations” means sleeping rooms; mess rooms; sanitary, hospital, recreation, store room and catering accommodations provided for the use of seafarers and the Master but does not include any accommodation which is also used by or provided for the use of passengers. [P.L. 1990-92, §151; P.L. 2001-27, §803.Additional definitions for clarification.]
