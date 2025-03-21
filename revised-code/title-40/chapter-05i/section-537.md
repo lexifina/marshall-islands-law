@@ -1,0 +1,3 @@
+# §537. Right and Obligation to Interconnect.
+
+Authorized providers of public telecommunications networks or services have a right and, when requested by other authorized providers of such networks or services, an obligation to negotiate in good faith with each other an interconnection agreement to ensure provision and interoperability of services in the Republic, where such interconnection is technically feasible. The Minister may make regulations describing the process to negotiate interconnection agreements, the conditions under which the Regulator may intervene to resolve interconnection disputes, and the powers the Regulator may have, including the power to determine the interconnections terms for an interconnection agreement.
