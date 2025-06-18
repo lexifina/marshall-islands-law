@@ -6,4 +6,4 @@ For the purposes of this Chapter, dealing with property held by any person inclu
 
 (2) making or receiving a gift of the property; or
 
-(3) removing the property from Republic of the Marshall Islands. [P.L. 2002-68, §10]
+(3) removing the property from Republic of the Marshall Islands.[P.L. 2002-68, §10]

@@ -28,4 +28,4 @@ to be property that came into the possession or under the control of the person 
 
 (5) If evidence is given at the hearing of the application that the value of the defendant’s property at any time after the commission of the serious offense exceeded the value of the defendant’s property before the commission of the offense, then the High Court shall, subject to subsection (6) treat the value of the benefit as being not less than the amount of that excess.
 
-(6) Subsection (5) shall not apply to the excess or part of the defendant’s property if, after evidence of the kind referred to in that subsection is given, the defendant satisfies the High Court beyond a reasonable doubt that the whole or part of the excess was due to causes unrelated to the commission of the serious offense. [P.L. 2002-68, §30]
+(6) Subsection (5) shall not apply to the excess or part of the defendant’s property if, after evidence of the kind referred to in that subsection is given, the defendant satisfies the High Court beyond a reasonable doubt that the whole or part of the excess was due to causes unrelated to the commission of the serious offense.[P.L. 2002-68, §30]

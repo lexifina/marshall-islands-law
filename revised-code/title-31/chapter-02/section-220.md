@@ -14,4 +14,4 @@ the Attorney-General may apply to the High Court for a confiscation order in res
 
 (a) require notice of the application to be given to any person who, in the opinion of the High Court, appears to have an interest in the property;
 
-(b) direct that notice of the application be announced on public radio, and published in a newspaper published and circulating in the Republic of the Marshall Islands, containing such particulars and for so long as the High Court may require. [P.L. 2002-68, §20]
+(b) direct that notice of the application be announced on public radio, and published in a newspaper published and circulating in the Republic of the Marshall Islands, containing such particulars and for so long as the High Court may require.[P.L. 2002-68, §20]

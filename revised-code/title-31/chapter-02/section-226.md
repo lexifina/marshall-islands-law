@@ -10,4 +10,4 @@
 
 (a) if the interest is vested in the Republic of the Marshall Islands give directions that the property or part thereof to which the interest of the applicant relates be transferred to the person; or
 
-(b) in any other case, direct that there be payable to the person an amount equal to the value of the interest as at the time the order is made. [P.L. 2002-68, §26]
+(b) in any other case, direct that there be payable to the person an amount equal to the value of the interest as at the time the order is made.[P.L. 2002-68, §26]

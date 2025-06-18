@@ -14,6 +14,6 @@ Where the High Court orders a person to pay an amount under section 227, that am
 
 (2) direct that the term of imprisonment imposed pursuant to subsection (1) be served consecutively to any other form of imprisonment imposed on that person, or that the person is then serving;
 
-(3) direct that other provisions of the Marshall Islands Revised Code regarding the disposition of offenders serving a term of imprisonment shall not apply in relation to a term of imprisonment imposed on a person pursuant to subsection (1). [P.L. 2002-68, §28]
+(3) direct that other provisions of the Marshall Islands Revised Code regarding the disposition of offenders serving a term of imprisonment shall not apply in relation to a term of imprisonment imposed on a person pursuant to subsection (1).[P.L. 2002-68, §28]
 
 DIVISION 3 - PECUNIARY PENALTY ORDERS

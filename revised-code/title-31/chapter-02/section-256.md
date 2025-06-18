@@ -8,4 +8,4 @@
 
 (b) the property is not tainted property; and
 
-(c) the defendant has no interest in the property, the High Court shall order the return of the property to the person making the application. [P.L. 2002-68, §56]
+(c) the defendant has no interest in the property, the High Court shall order the return of the property to the person making the application.[P.L. 2002-68, §56]

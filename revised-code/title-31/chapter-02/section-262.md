@@ -10,4 +10,4 @@ A police officer may:
 
 (4) with the consent of the occupier of the land or the premises; or
 
-(5) under a warrant issued under section 263 or 252 of this Chapter. [P.L. 2002-68, §62]
+(5) under a warrant issued under section 263 or 252 of thisChapter.[P.L. 2002-68, §62]

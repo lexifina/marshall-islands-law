@@ -58,15 +58,15 @@
 
 (ii) capable of being detected, located, found, discovered, and converted into cash through payment of the amount or value of defendant’s interest therein;
 
-(o) “serious offense” means a violation of:
+(o) “serious offense” means an offense against a provision of:
 
-(i) any law of Republic of the Marshall Islands, which is a criminal offense punishable by imprisonment for a term of more than one year;
+(i) any law of Republic of the Marshall Islands, which the maximum penalty is imprisonment or other deprivation of liberty for a period of not less than 12 months or imposition of a fine of $5,000 or more; or
 
-(ii) a law of a foreign country, in relation to acts or omissions, which had they occurred in Republic of the Marshall, would have constituted a serious offense;
+(ii) a law of a foreign country, in relation to acts or omissions, which had they occurred in Republic of the Marshall Islands, would have constituted an offense for which the maximum penalty is imprisonment or other deprivation of liberty for a period of not less than 12 months or imposition of a fine of $5,000 or more;
 
 (p) “tainted property” means:
 
-(i) property used, or intended to be used, in the commission for a serious offense, or in connection with the commission of a serious offense;
+(i) property used, or intended to be used, in the commission of a serious offense, or in connection with the commission of a serious offense;
 
 (ii) proceeds of crime, as defined in paragraph (k) of this section; or
 
@@ -76,4 +76,6 @@
 
 (a) the Republic of the Marshall Islands; or
 
-(b) any foreign country, include a reference to a written or unwritten law of, or in force in, any part of the Republic of the Marshall Islands, or any part of that foreign country, as the case may be. [P.L. 2002-68, §5][Amended by P.L. 2011-51, §205(1)(c)(iii) and (p)]
+(b) any foreign country, include a reference to a written or unwritten law of, or in force in, any part of the Republic of the Marshall Islands, or any part of that foreign country, as the case may be.[P.L. 2002-68, §5][Amended by P.L. 2011-51, §205(1)(c)(iii) and (p)][para (o)
+
+(p) amended by P.L.2020-04]

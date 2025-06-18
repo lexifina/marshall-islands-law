@@ -10,4 +10,4 @@ For the purposes of this Chapter:
 
 (b) any pecuniary advantage derived by the person at any time from the commission of the offense;
 
-(3) the value of a person’s proceeds of a serious offense is the aggregate of the values of all payments, rewards or pecuniary advantages received by that person in connection with, or derived by the person from, the commission of the offense. [P.L. 2002-68, §13]
+(3) the value of a person’s proceeds of a serious offense is the aggregate of the values of all payments, rewards or pecuniary advantages received by that person in connection with, or derived by the person from, the commission of the offense.[P.L. 2002-68, §13]

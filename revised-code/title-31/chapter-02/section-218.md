@@ -10,4 +10,4 @@
 
 (3) Any person who claims an interest in the property to be included in the application of a confiscation order may appear and adduce evidence at the hearing of the application to amend.
 
-(4) Where the Attorney-General applies to amend an application for a pecuniary penalty order against a defendant and the effect of the amendment would be to include an additional benefit in the application the Attorney -General must give the defendant no less than 14 days written notice of the application to amend. [P.L. 2002-68, §18]
+(4) Where the Attorney-General applies to amend an application for a pecuniary penalty order against a defendant and the effect of the amendment would be to include an additional benefit in the application the Attorney -General must give the defendant no less than 14 days written notice of the application to amend.[P.L. 2002-68, §18]

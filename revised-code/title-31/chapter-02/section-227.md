@@ -12,4 +12,4 @@ Where the High Court is satisfied that a confiscation order should be made in re
 
 (5) has been commingled with other property that cannot be divided without difficulty;
 
-the High Court may, instead of ordering the property or part thereof or interest therein to be confiscated, order the person to pay to the Republic of the Marshall Islands an amount equal to the value of the property, part or interest, taking account of section 209 of this Chapter. [P.L. 2002-68, §27]
+the High Court may, instead of ordering the property or part thereof or interest therein to be confiscated, order the person to pay to the Republic of the Marshall Islands an amount equal to the value of the property, part or interest, taking account of section 209 of this Chapter.[P.L. 2002-68, §27]

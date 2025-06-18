@@ -8,7 +8,7 @@
 
 shall not be considered as property of the bankrupt person or the estate for the purposes of the applicable Bankruptcy Act or any civil attachment proceedings.
 
-(2) Subject to subsection (1), where a person has been adjudged bankrupt, the powers conferred on the High Court by sections 259 and 267 or on a person appointed under paragraph 238 (1) (g) or subsection 246(2) shall not be exercised in relation to property comprised as property of the bankrupt person for the purposes of the applicable Bankruptcy Act.
+(2) Subject to subsection (1), where a person has been adjudged bankrupt, the powers conferred on the High Court by sections 259 and 267 or on a person appointed under paragraph 238(1)(g) or subsection 246(2) shall not be exercised in relation to property comprised as property of the bankrupt person for the purposes of the applicable Bankruptcy Act.
 
 (3) Where a receiver stands appointed under an applicable Bankruptcy Act, and property of the debtor is subject to a restraining order under or for the purposes of the bankruptcy act, the powers conferred on the receiver by virtue of the Bankruptcy Act do not apply to tainted property or proceeds of crime which are subject to forfeiture or confiscation under this Chapter until such time as the period of time for bringing an action for forfeiture or confiscation under this Chapter is exhausted.
 

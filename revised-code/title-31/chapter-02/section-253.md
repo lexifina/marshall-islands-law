@@ -6,4 +6,4 @@
 
 (3) The police officer executing the warrant shall inform any person subject to and present at the time of the search of the terms of the warrant.
 
-(4) The police officer to whom a warrant is granted by telephone or other means of communication shall, not later than three working days following issuance of the warrant, provide the judge with a duly sworn application for a warrant completed by the officer, together with the officer’s sworn affidavit in support of the warrant. [P.L. 2002-68, §53]
+(4) The police officer to whom a warrant is granted by telephone or othermeans of communication shall, not later than three working days following issuance of the warrant, provide the judge with a duly sworn application for a warrant completed by the officer, together with the officer’s sworn affidavit in support of the warrant.[P.L. 2002-68, §53]

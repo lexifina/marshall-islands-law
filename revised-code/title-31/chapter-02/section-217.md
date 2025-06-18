@@ -14,6 +14,6 @@
 
 (2) Where the Attorney-General applies for a pecuniary penalty order against a defendant:
 
-(a) the Attorney-General shall give the defendant no less than 14 days notice of the application; and
+(a) the Attorney-Generals hall give the defendant no less than 14 days notice of the application; and
 
 (b) the defendant may appear and adduce evidence at the hearing of the application. [P.L. 2002-68, §17]

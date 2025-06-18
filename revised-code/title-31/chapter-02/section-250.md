@@ -14,4 +14,4 @@
 
 (3) Subsection (2) does not affect the enforcement of a restraining order or confiscation order made before the order or resolution for winding up.
 
-(4) Nothing in any other law of the Republic of the Marshall Islands relating to corporations, companies, or other commercial enterprises or entities shall be taken as restricting, or enabling the restriction of, the exercise of the powers conferred on the High Court by section 238 or 246, and in case of conflict, this Chapter shall take precedence. [P.L. 2002-68, §50]
+(4) Nothing in any other law of the Republic of the Marshall Islands relating to corporations, companies, or other commercial enterprises or entities shall be taken as restricting, or enabling the restriction of, the exercise of the powers conferred on the High Court by section 238 or 246, and in case of conflict, this Chapter shall take precedence.[P.L. 2002-68, §50]

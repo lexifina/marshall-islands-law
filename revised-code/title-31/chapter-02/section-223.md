@@ -24,4 +24,4 @@
 
 (i) the date on which the period allowed by rules of court for the lodging of an appeal against a person’s conviction or for the lodging of an appeal against the making of a confiscation order expires without an appeal having been lodged, whichever is the later; or
 
-(ii) where an appeal against a person’s conviction or against the making of a confiscation order is lodged, the date on which the appeal is finally determined. [P.L. 2002-68, §23]
+(ii) where an appeal against a person’s conviction or against the making of a confiscation order is lodged, the date on which the appeal is finally determined.[P.L. 2002-68, §23]
