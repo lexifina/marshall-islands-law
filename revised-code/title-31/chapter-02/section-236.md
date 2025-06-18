@@ -6,6 +6,6 @@ A pecuniary penalty order is discharged:
 
 (2) if the order is rescinded; or
 
-(3) on the satisfaction of the order by payment of the amount due under the order. [P.L. 2002-68, §36]
+(3) on the satisfaction of the order by payment of the amount due under the order.[P.L. 2002-68, §36]
 
 DIVISION 4 - RESTRAINING ORDERS

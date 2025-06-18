@@ -28,4 +28,4 @@
 
 (b) provides false or misleading information in purported compliance with the order;
 
-the institution commits an offense, punishable by a maximum of up to $250,000. [P.L. 2002-68, §65]
+the institution commits an offense, punishable by a maximum of up to $250,000.[P.L. 2002-68, §65]

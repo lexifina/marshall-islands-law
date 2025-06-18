@@ -20,4 +20,4 @@
 
 (d) the use that is ordinarily made of the property, or the use to which the property was intended to be put.
 
-(5) Where the High Court makes a confiscation order, the High Court may give such directions as are necessary or convenient for giving effect to the order. [P.L. 2002-68, §22]
+(5) Where the High Court makes a confiscation order, the High Court may give such directions as are necessary or convenient for giving effect to the order.[P.L. 2002-68, §22]

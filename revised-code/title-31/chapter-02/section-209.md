@@ -10,4 +10,4 @@
 
 (ii) less the amount required to discharge any valid liens or encumbrances.
 
-(2) References in this Chapter to the value of a gift, or the value of any payment or reward, means the value of the gift, payment or reward to the recipient when it was received, adjusted to account for any subsequent changes in the value of money. [P.L. 2002-68, §9]
+(2) References in this Chapter to the value of a gift, or the value of any payment or reward, means the value of the gift, payment or reward to the recipient when it was received, adjusted to account for any subsequent changes in the value of money.[P.L. 2002-68, §9]

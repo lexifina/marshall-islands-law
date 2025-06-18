@@ -18,4 +18,4 @@
 
 (g) where the application seeks a restraining order against property of a person other than the defendant, the grounds for the belief that the property is tainted property in relation to the offense and is subject to the effective control of the defendant; and
 
-(h) the grounds for the belief that a confiscation order or a pecuniary penalty order may be or is likely to be made under this chapter in respect of the property. [P.L. 2002-68, §37]
+(h) the grounds for the belief that a confiscation order or a pecuniary penalty order may be or is likely to be made under this chapter in respect of the property.[P.L. 2002-68, §37]

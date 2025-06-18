@@ -10,4 +10,4 @@ For the purposes of this Chapter, a person’s conviction for a serious offense 
 
 (a) the person’s conviction for the other offense referred to in that section, is reversed or set aside; or
 
-(b) the decision of High Court to take the offense into account in passing sentence for that other offense is reversed or set aside. [P.L. 2002-68, §8]
+(b) the decision of High Court to take the offense into account in passing sentence for that other offense is reversed or set aside.[P.L. 2002-68, §8]

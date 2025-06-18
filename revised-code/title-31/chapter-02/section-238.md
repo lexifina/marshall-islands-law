@@ -28,8 +28,8 @@
 
 (5) An application under section 237 shall be served on all persons interested in the application or such of them as the Court thinks expedient and all such persons shall have the right to appear at the hearing and be heard.
 
-(6) When the application is made under section 237 on the basis that a person is about to be charged, any order made by the High Court shall lapse if the person is not charged:
+(6) When the application is made under section 237 on the basis that a person isabout to be charged, any order made by the High Court shall lapse if the person is not charged:
 
 (a) where the offense is an offense against the law of the Republic of the Marshall Islands, within five working days; and
 
-(b) where the offense is an offense against the law of a foreign State, within 150 working days. [P.L. 2002-68, §38][Amended by P.L. 2011-51, §238(1)(a)]
+(b) where the offense is an offense against the law of a foreign State, within 150 working days.[P.L. 2002-68, §38][Amended by P.L. 2011-51, §238(1)(a)]

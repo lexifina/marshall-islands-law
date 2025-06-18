@@ -8,4 +8,4 @@
 
 (a) until the period allowed by the rules of court for the lodging of an appeal against the conviction has expired without such appeal having been lodged; or
 
-(b) where an appeal against the conviction has been lodged, until the appeal is dismissed in accordance with the rules of court or is finally determined, whichever is the later date. [P.L. 2002-68, §29]
+(b) where an appeal against the conviction has been lodged, until the appeal is dismissed in accordance with the rules of court or is finally determined, whichever is the later date.[P.L. 2002-68, §29]

@@ -12,4 +12,4 @@
 
 (6) An order may be made or other action taken in respect of costs arising from the case.
 
-(7) In exercising the powers granted under this section, no account shall be taken of any obligations of the defendant or of the recipient of any such gift which conflict with the obligation to satisfy the pecuniary penalty order or any confiscation order issued in the case. [P.L. 2002-68, §48]
+(7) In exercising the powers granted under this section, no account shall betaken of any obligations of the defendant or of the recipient of any such gift which conflict with the obligation to satisfy the pecuniary penalty order or any confiscation order issued in the case.[P.L. 2002-68, §48]

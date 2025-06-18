@@ -18,4 +18,4 @@
 
 (a) the clothing that is being worn by the person; and
 
-(b) any property in, or apparently in, the person’s immediate control. [P.L. 2002-68, §51]
+(b) any property in, or apparently in, the person’s immediate control.[P.L. 2002-68, §51]

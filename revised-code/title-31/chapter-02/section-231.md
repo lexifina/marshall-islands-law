@@ -18,7 +18,7 @@
 
 the High Court may require the defendant to indicate to what extent the defendant admits each allegation in the statement and, so far as the defendant does not admit any allegation, to indicate any matters the defendant proposes to deny or reply on.
 
-(3) Where the defendant fails in any respect to comply with a requirement under subsection (2) , the defendant may be treated for the purposes of this section as having admitted every allegation in the statement, except for any allegation in respect of which the defendant complied with the requirements of subsection (2).
+(3) Where the defendant fails in any respect to comply with a requirement under subsection(2), the defendant may be treated for the purposes of this section as having admitted every allegation in the statement, except for any allegation in respect of which the defendant complied with the requirements of subsection (2).
 
 (4) Where:
 
@@ -34,4 +34,4 @@ the High Court may, for the purposes of that determination, treat the admission 
 
 (b) in writing, in accordance with the rules of court.
 
-(6) An admission by a defendant under this section that the defendant received any benefits from the commission of a serious offense is admissible in any proceedings for any offense. [P.L. 2002-68, §31]
+(6) An admission by a defendant under this section that the defendant received any benefits from the commission of a serious offense is admissible in any proceedings for any offense.[P.L. 2002-68, §31]

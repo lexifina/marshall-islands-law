@@ -16,4 +16,4 @@
 
 (5) The High Court may order any person holding an interest in covered property to make such payment to the receiver in respect of any interest held by the defendant or, as the case may be, the recipient of a gift caught by this Act as the High Court may direct, and the High Court may, on the payment being made, by order transfer, grant or extinguish any interest in the property.
 
-(6) The High Court shall not, in respect of any property, exercise the powers conferred by subsections (2), (3), (4) or (5), unless a reasonable opportunity has been given for persons holding any interest in the property to make representations to the High Court. [P.L. 2002-68, §46][Amended by 2011-51, §246(1)]
+(6) The High Court shall not, in respect of any property, exercise the powers conferred by subsections (2), (3), (4) or (5), unless a reasonable opportunity has been given for persons holding any interest in the property to make representations to the High Court.[P.L. 2002-68, §46][Amended by 2011-51, §246(1)]

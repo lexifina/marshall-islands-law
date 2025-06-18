@@ -1,6 +1,6 @@
 # §252. Search warrants in relation to tainted property.
 
-(1) Where a police officer has probable cause to believe that there is, or may be within the next 72 hours, tainted property of a particular kind:
+(1) Where a police officer has probable cause to believe that there is, or maybe within the next 72 hours, tainted property of a particular kind:
 
 (a) on a person;
 
@@ -10,7 +10,7 @@
 
 (d) upon land or upon or in any premises, the police officer may lay before a judge, a sworn affidavit setting out those grounds and apply for the issuance of a warrant under this section, to search the person, the land or the premises of the person as the case may be, for tainted property of that kind.
 
-(2) Where an application is made under subsection (1) for a warrant to search a person, land or premises, the judge may, subject to subsection (4) issue a warrant authorizing a police officer (whether or not named in the warrant) with such assistance and by such force as is necessary and reasonable:
+(2) Where an application is made under subsection (1) for a warrant to search a person, land or premises, the judge may, subject to subsection (4) issue a warrant authorizing a police officer(whether or not named in the warrant) with such assistance and by such force as is necessary and reasonable:
 
 (a) to search the person for tainted property of that kind;
 
@@ -38,4 +38,4 @@
 
 (b) any thing the police officer has probable cause to believe will afford evidence of the commission of a serious offense (whether or not such offense is the same as that described in the warrant);
 
-the police officer may seize that property or thing and the warrant shall be deemed to authorize such seizure. [P.L. 2002-68, §52]
+the police officer may seize that property or thing and the warrant shall be deemed to authorize such seizure.[P.L. 2002-68, §52]

@@ -24,6 +24,6 @@
 
 (5) Where the Attorney-General makes an application for an order under subsection (3) that property is available to satisfy a pecuniary penalty order against a defendant:
 
-(a) the Attorney- General shall give written notice of the application to the defendant and to any person who the Attorney-General has reason to believe may have an interest in the property; and
+(a) the Attorney- General shall give written notice of the application tothe defendant and to any person who the Attorney-General has reason to believe may have an interest in the property; and
 
-(b) the defendant and any person who claims an interest in the property may appear and adduce evidence at the hearing. [P.L. 2002-68, §34]
+(b) the defendant and any person who claims an interest in the property may appear and adduce evidence at the hearing.[P.L. 2002-68, §34]

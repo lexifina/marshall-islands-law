@@ -18,4 +18,4 @@
 
 (4) Where a police officer retains the documents produced, the officer shall make a copy of the documents available to the person who produced them.
 
-(5) A person is not entitled to refuse to produce documents ordered to be produced under this section on the ground that the document might tend to incriminate that person or make such person liable to a penalty. [P.L. 2002-68, §58][Amended by P.L. 2011-51, §258(1)(a)(b)]
+(5) A person is not entitled to refuse to produce documents ordered to be produced under this section on the ground that the document might tend to incriminate that person or make such person liable to a penalty.[P.L. 2002-68, §58][Amended by P.L. 2011-51, §258(1)(a)(b)]

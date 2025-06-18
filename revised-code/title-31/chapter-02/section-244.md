@@ -16,4 +16,4 @@
 
 (a) applicant is the lawful owner of the property or is entitled to lawful possession thereof, and appears to be innocent of any complicity in the commission of a serious offense or of any collusion in relation to such offense; and
 
-(b) that the property will no longer be required for the purposes of any investigation or as evidence in any proceedings. [P.L. 2002-68, §44]
+(b) that the property will no longer be required for the purposes of any investigation or as evidence in any proceedings.[P.L. 2002-68, §44]

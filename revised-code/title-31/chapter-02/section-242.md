@@ -10,4 +10,4 @@
 
 (a) set aside the disposition or dealing as from the day on which the disposition or dealing took place; or
 
-(b) set aside the disposition or dealing as from the day of the order under this section and declare the respective rights of any persons who acquired interests in the property on, or after the day on which the disposition or dealing took place, and before the day of the order under this section. [P.L. 2002-68, §42]
+(b) set aside the disposition or dealing as from the day of the order under this section and declare the respective rights of any persons who acquired interests in the property on, or after the day on which the disposition or dealing took place, and before the day of the order under this section.[P.L. 2002-68, §42]

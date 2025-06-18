@@ -28,6 +28,6 @@ the High Court shall make an order declaring the nature, extent and value (at th
 
 (7) Any person appointed by the High Court under section 248 shall, on application by any person who has obtained an order under subsection (2), and where the period allowed by the rules of court with respect to the making of a claim has expired and any appeal from that order has been determined:
 
-(a) direct that the property or part thereof to which the interest of the applicant relates, be returned to the applicant; or
+(a) direct that the property or part thereof to which the interest of theapplicant relates, be returned to the applicant; or
 
-(b) direct that an amount equal to the value of the interest of the applicant, as declared in the order, be paid to the applicant. [P.L. 2002-68, §25]
+(b) direct that an amount equal to the value of the interest of the applicant, as declared in the order, be paid to the applicant.[P.L. 2002-68, §25]

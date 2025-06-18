@@ -14,6 +14,6 @@
 
 (3) Property received by the Clerk of the High Court on account of an amount payable under a confiscation order shall be applied as follows:
 
-(a) if received by the Clerk from a receiver under subsection (1), it shall first be applied in payment of the receiver’s remuneration and expenses; and
+(a) if received by the Clerk from a receiver under subsection (1), its hall first be applied in payment of the receiver’s remuneration and expenses; and
 
-(b) the balance shall be paid or, as the case may be, transferred, to the Republic of the Marshall Islands General Fund. [P.L. 2002-68, §47]
+(b) the balance shall be paid or, as the case may be, transferred, to the Republic of the Marshall Islands General Fund.[P.L. 2002-68, §47]

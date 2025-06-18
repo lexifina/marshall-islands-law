@@ -14,4 +14,4 @@
 
 (b) necessary evidence became available after the previous application was determined and could not reasonably have been discovered before such determination; or
 
-(c) it is in the interest of justice that the new application be made. [P.L. 2002-68, §16][Amended by P.L. 2011-51, §216(1)(b)]
+(c) it is in the interest of justice that the new application be made.[P.L. 2002-68, §16][Amended by P.L. 2011-51, §216(1)(b)]

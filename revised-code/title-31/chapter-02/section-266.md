@@ -16,4 +16,4 @@
 
 (b) if the person is a corporation, company, commercial enterprise, commercial entity or other legal person, the maximum fine shall be increased to $250,000.
 
-(4) Nothing in this section shall prevent the disclosure of information concerning a monitoring order for the purposes of, or in connection with legal proceedings; or in the course of proceedings before a court, and nothing in this section shall be construed as compelling a police officer to disclose to any court the existence or operation of a monitoring order. [P.L. 2002-68, §66]
+(4) Nothing in this section shall prevent the disclosure of information concerning a monitoring order for the purposes of, or in connection with legal proceedings; or in the course of proceedings before a court, and nothing in this section shall be construed as compelling a police officer to disclose to any court the existence or operation of a monitoring order.[P.L. 2002-68, §66]
