@@ -8,4 +8,6 @@
 
 (4) Budget estimates of capital expenditure shall be accompanied by an analysis showing the estimated future cost of maintaining the asset created or acquired.
 
-(5) The program areas categorized in the budget estimates for that financial year (other than items charged on the General Fund by this Constitution or by Act or payable under continuing appropriation) shall be included in a single Bill, to be known as the Appropriation Bill, which shall be introduced into the Nitijela to provide for the issue from the General Fund of the sums necessary to meet the expenditure incurred in those program areas and the appropriation of those sums for the purposes specified in the Bill. [By way of Constitutional Amendment #1, the term “Marshall Islands” as that term is first used herein, was replaced with the term “Republic of the Marshall Islands”]
+(5) The program areas categorized in the budget estimates for that financial year (other than items charged on the General Fund by this Constitution or by Act or payable under continuing appropriation) shall be included in a single Bill, to be known as the Appropriation Bill, which shall be introduced into the Nitijela to provide for the issue from the General Fund of the sums necessary to meet the expenditure incurred in those program areas and the appropriation of those sums for the purposes specified in the Bill.
+
+[By way of Constitutional Amendment #1, the term “Marshall Islands” as that term is first used herein, was replaced with the term “Republic of the Marshall Islands”]

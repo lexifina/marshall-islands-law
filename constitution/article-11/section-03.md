@@ -10,4 +10,6 @@ The Nitijela may make provision by Act:
 
 (d) for depriving of citizenship of the Republic any class of persons who are citizens of the Republic and are or have become citizens of another country otherwise than by marriage; or
 
-(e) for the express renunciation by any person of citizenship of the Republic. [By way of Constitutional Amendment #1, the term “Marshall Islands” as that term is first used herein, was replaced with the term “Republic of the Marshall Islands”; that Amendment also replaced the term “Marshall Islands” as it appears subsequently herein, with the term “Republic”]
+(e) for the express renunciation by any person of citizenship of the Republic.
+
+[By way of Constitutional Amendment #1, the term “Marshall Islands” as that term is first used herein, was replaced with the term “Republic of the Marshall Islands”; that Amendment also replaced the term “Marshall Islands” as it appears subsequently herein, with the term “Republic”]

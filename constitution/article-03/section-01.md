@@ -2,7 +2,7 @@
 
 (1) There shall be a Council of Iroij of the Republic of the Marshall Islands.
 
-(2) The Council of Iroij shall consist of 5 eligible persons from districts of the Ralik Chain and 7 eligible persons from districts of the Ratak Chain of the Republic selected as follows: from the Ralik Chain excluding Ujelang 4 Iroijlaplaps from Ujelang 1 Iroijlaplap from Mili 1 Iroijlaplap from Arno 1 Iroijlaplap from Mejit 1 Iroijlaplap from Majuro 1 Iroijlaplap from Airok (Maloelap) 1 Iroijlaplap from Aur, Maloelap (excluding Airok), Wotje, 1 Iroijlaplap Utrik and Ailuk from Likiep 1 Owner
+(2) The Council of Iroij shall consist of 5 eligible persons from districts of the Ralik Chain and 7 eligible persons from districts of the Ratak Chain of the Republic selected as follows: from the Ralik Chain excluding Enewetak and 4 Iroijlaplaps Ujelang from Enewetak and Ujelang 1 Iroijlaplap from Mili 1 Iroijlaplap from Arno 1 Iroijlaplap from Mejit 1 Iroijlaplap from Majuro 1 Iroijlaplap from Airok (Maloelap) 1 Iroijlaplap from Aur, Maloelap (excluding Airok), Wotje, 1 Iroijlaplap Utrik and Ailuk from Likiep 1 Owner
 
 (3) If, in any district, a person or group of persons becomes recognized, pursuant to the customary law or to any traditional practice, as having rights and obligations analogous to those of Iroijlaplap, that person, or a member of that group nominated by the group, shall be deemed to be eligible to be a member of the Council of Iroij as though he were an Iroijlaplap.
 
@@ -28,4 +28,6 @@
 
 (b) he is a member of the Nitijela
 
-(8) Any question that arises concerning the right of any person to be or to remain a member, or the deputy of a member, of the Council of Iroij, or to exercise the rights of a member, shall be referred to and determined by the High Court. [By way of Constitutional Amendment #1, the term “Marshall Islands” as that term is first used herein, was replaced with the term “Republic of the Marshall islands” that Amendment also replaced the term “Marshall Islands” as it appears subsequently herein, with the term “Republic”]
+(8) Any question that arises concerning the right of any person to be or to remain a member, or the deputy of a member, of the Council of Iroij, or to exercise the rights of a member, shall be referred to and determined by the High Court.
+
+[By way of Constitutional Amendment #1, the term “Marshall Islands” as that term is first used herein, was replaced with the term “Republic of the Marshall islands” that Amendment also replaced the term “Marshall Islands” as it appears subsequently herein, with the term “Republic”][ By way of Constitutional Amendment #24, approved by referendum on April 2025, the inclusion of references of “Enewetak” was inserted before “Ujelang”]

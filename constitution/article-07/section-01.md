@@ -8,4 +8,6 @@
 
 (4) Nothing in this Section shall apply to any person whose compensation is required to be specifically prescribed by Act, or any person required by this Constitution to be appointed to office otherwise than by the Public Service Commission, or any member of a naval, military or air force, a police force, or a fire, coastguard or prisons service established by law, or any officer or employee of a local government, or to honorary service, or consultancy service remunerated only by fees or commission.
 
-(5) Unless otherwise provided by law, an employee of the Public Service may be granted leave without pay in order to serve the Republic in any other capacity not involving a conflict of interest. [By way of Constitutional Amendment #1, the term “Marshall Islands” as that term is first used herein, was replaced with the term “Republic of the Marshall Islands” that Amendment also replaced the term “Marshall Islands” as it appears subsequently herein, with the term “Republic”]
+(5) Unless otherwise provided by law, an employee of the Public Service may be granted leave without pay in order to serve the Republic in any other capacity not involving a conflict of interest.
+
+[By way of Constitutional Amendment #1, the term “Marshall Islands” as that term is first used herein, was replaced with the term “Republic of the Marshall Islands” that Amendment also replaced the term “Marshall Islands” as it appears subsequently herein, with the term “Republic”]

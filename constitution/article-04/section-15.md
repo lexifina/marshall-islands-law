@@ -1,6 +1,6 @@
 # §15. Procedure of the Nitijela.
 
-(1) Subject to this Section and to any Act, the Nitijela may from time to time make Rules for the regulation and orderly conduct of its proceedings and the dispatch of its official business.
+(1) Subject to this Section and to any Act, the Nitijela may from time to time make Rules for the regulation and orderly conduct of its proceedings and the despatch of its official business.
 
 (2) The Rules of the Nitijela shall ensure that, in the conduct of its official business, there is an opportunity for all points of view represented in the Nitijela to be fairly heard.
 
@@ -16,7 +16,9 @@
 
 (8) No business shall be transacted at any meeting of the Nitijela if the number of members then present is less than half of the total membership of the Nitijela.
 
-(9) The powers of the Nitijela shall not be affected by any vacancy in its membership. (10) No Bill shall be passed unless it has been read three (3) times in the Nitijela.
+(9) The powers of the Nitijela shall not be affected by any vacancy in its membership.
+
+(10) No Bill shall be passed unless it has been read three (3) times in the Nitijela.
 
 (11) Any Bill or other business before the Nitijela at its dissolution shall lapse.
 

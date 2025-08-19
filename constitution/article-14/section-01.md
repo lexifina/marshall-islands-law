@@ -32,4 +32,14 @@ In this Constitution, unless the context otherwise requires:
 
 “Qualified voter” means a person having the right to vote in any electoral district at an election of a member or members of the Nitijela;
 
-“Total membership,” in relation to the Nitijela, means the total number of members of the Nitijela provided for in or pursuant to Section 2 of Article IV; “Vote of no confidence” means a motion of no confidence in the Cabinet made, voted upon and carried by a majority of the total membership of the Nitijela. [By way of Constitutional Amendment #1, the term “Marshall Islands” as that term is first used herein, was replaced with the term “Republic” of the Marshall Islands”; that Amendment also replaced the term “Marshall Islands” as it appears subsequently herein, with the term “Republic” However, Amendment #1 specifically exempted from its terms reference to the Marshall Islands in defining the term “Existing Law”]
+“Total membership,” in relation to the Nitijela, means the total number of members of the Nitijela provided for in or pursuant to Section 2 of Article IV; “Vote of no confidence” means a motion of no confidence in the Cabinet made, voted upon and carried by a majority of the total membership of the Nitijela.
+
+“Married” for the purposes of subparagraph (b) of paragraph (1) of Section 2 of Article XI, means a marriage between a non-citizen and a citizen of the Republic solemnized pursuant to law but does not include a customary marriage.
+
+“High Officials” means any public officials who, because of his official status, is under special obligations than an ordinary person is not, and include any person in position of authority in public statutory or corporate bodies, entities, authorities who have fiduciary duties with respect to public property or monies.
+
+“Natural born citizen” means a person who, at the time of birth, has a jowi from his mother or father and is a citizen pursuant to subparagraph
+
+(b) of paragraph 2 of Section 1 of Article XI.
+
+[By way of Constitutional Amendment #1, the term “Marshall Islands” as that term is first used herein, was replaced with the term “Republic” of the Marshall Islands”; that Amendment also replaced the term “Marshall Islands” as it appears subsequently herein, with the term “Republic” However, Amendment #1 specifically exempted from its terms reference to the Marshall Islands in defining the term “Existing Law”][By way of Constitutional Amendment, the terms “Married”, “High Officials, “Natural Born Citizen” were defined by Constitutional Amendment # 1 and 22D2, 17D3, and 19D2, approved by Referendum on April 25, 2025]

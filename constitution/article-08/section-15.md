@@ -10,4 +10,6 @@
 
 (5) In the exercise of his functions, the Auditor-General shall not receive any direction from the Cabinet or from any other authority or person, but shall act independently.
 
-(6) Nothing in this Section shall prevent the Auditor-General from offering any technical advice and assistance to any person or authority having a responsibility in relation to the public revenues and expenditure of the Republic. [By way of Constitutional Amendment #1, the term “Marshall Islands” as that term is first used herein, was replaced with the term “Republic of the Marshall Islands”; that Amendment also replaced the term “Marshall Islands” as it appears subsequently herein, with the term “Republic”]
+(6) Nothing in this Section shall prevent the Auditor-General from offering any technical advice and assistance to any person or authority having a responsibility in relation to the public revenues and expenditure of the Republic.
+
+[By way of Constitutional Amendment #1, the term “Marshall Islands” as that term is first used herein, was replaced with the term “Republic of the Marshall Islands”; that Amendment also replaced the term “Marshall Islands” as it appears subsequently herein, with the term “Republic”]

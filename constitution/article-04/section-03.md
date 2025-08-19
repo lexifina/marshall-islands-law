@@ -8,4 +8,6 @@
 
 (b) in respect of his conviction for a felony, he is serving a sentence of imprisonment or is released on parole or probation.
 
-(3) Every person otherwise qualified to be a voter shall have the right to vote in one and one only electoral district, being an electoral district in which he either resides or has land rights; but a person who has a choice of electoral districts pursuant to this paragraph shall exercise that choice in any manner prescribed by law. [By war of Constitutional Amendment #1 the term “Marshall Islands” as that term is first used herein, was replaced with the term “Republic of the Marshall Islands”]
+(3) Every person otherwise qualified to be a voter shall have the right to vote in one and one only electoral district, being an electoral district in which he either resides or has land rights; but a person who has a choice of electoral districts pursuant to this paragraph shall exercise that choice in any manner prescribed by law.
+
+[By war of Constitutional Amendment #1 the term “Marshall Islands” as that term is first used herein, was replaced with the term “Republic of the Marshall Islands”]
