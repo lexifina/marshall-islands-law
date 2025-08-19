@@ -12,4 +12,6 @@
 
 (6) A member of the Public Service Commission shall be appointed to hold office for a term of not more than 3 years, but shall be eligible for reappointment.
 
-(7) In making appointments under Section 5 of this Article, and in fixing the terms of office of appointees, account shall be taken of the need to ensure that there is reasonable continuity in the membership of the Public Service Commission and that the terms of individual members will not expire at the same time. [By way of Constitutional Amendment #1, the term “Marshall Islands” as that term is first used herein, was replaced with the term “Republic of the Marshall Islands” that Amendment also replaced the term “Marshall Islands” as it appears subsequent/v herein, with the term “Republic”]
+(7) In making appointments under Section 5 of this Article, and in fixing the terms of office of appointees, account shall be taken of the need to ensure that there is reasonable continuity in the membership of the Public Service Commission and that the terms of individual members will not expire at the same time.
+
+[By way of Constitutional Amendment #1, the term “Marshall Islands” as that term is first used herein, was replaced with the term “Republic of the Marshall Islands” that Amendment also replaced the term “Marshall Islands” as it appears subsequent/v herein, with the term “Republic”]

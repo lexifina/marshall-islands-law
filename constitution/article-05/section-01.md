@@ -26,4 +26,6 @@
 
 (j) in the exercise of its responsibilities, the Cabinet may make such contracts and other instruments on behalf of the Government of the Republic as it considers necessary
 
-(4) No treaty or other international agreement which is finally accepted by or on behalf of the Republic on or after the effective date of this Constitution shall, of itself, have the force of law in the Republic. [By way of Constitutional Amendment #1 the term “Marshall Islands” as that term is first used herein, was replaced with the term “Republic of the Marshall Islands” that Amendment also replaced the term “Marshall Islands” as it xxii appears subsequently herein, with the term “Republic”]
+(4) No treaty or other international agreement which is finally accepted by or on behalf of the Republic on or after the effective date of this Constitution shall, of itself, have the force of law in the Republic.
+
+[By way of Constitutional Amendment #1 the term “Marshall Islands” as that term is first used herein, was replaced with the term “Republic of the Marshall Islands” that Amendment also replaced the term “Marshall Islands” as it xxii appears subsequently herein, with the term “Republic”]

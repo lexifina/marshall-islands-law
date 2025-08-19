@@ -26,10 +26,14 @@
 
 (k) the Auditor-General:
 
-(l) the Chief Secretary;
+(l) the Ombudsman
 
-(m) the Attorney-General; and
+(m) the Chief Secretary;
 
-(n) the Secretary of Finance.
+(n) the Attorney-General; and
+
+(o) the Secretary of Finance.
 
 (3) Any amendment not governed by paragraph (1) of this Section may become law pursuant to Section 3 or Section 4 of this Article, and Section 2 of Article IV may also be amended in accord with its provisions.
+
+[By way of Constitutional Amendment No. 18D3, Section (2)(2)(l) was inserted anew and approved by Referendum on April 25, 2025, to include the Office of Ombudsman among the institutions requiring approval by referendum].

@@ -20,4 +20,6 @@
 
 (d) exercise such other functions and powers as may be conferred by law.
 
-(4) In the exercise of its functions and powers, the Judicial Service Commission shall not receive any direction from the Cabinet or from any other authority or person, but shall act independently. [By way of Constitutional Amendment #1, the term “Marshall Islands” as that term is first used herein, was replaced with the term “Republic of the Marshall Islands”]
+(4) In the exercise of its functions and powers, the Judicial Service Commission shall not receive any direction from the Cabinet or from any other authority or person, but shall act independently.
+
+[By way of Constitutional Amendment #1, the term “Marshall Islands” as that term is first used herein, was replaced with the term “Republic of the Marshall Islands”]

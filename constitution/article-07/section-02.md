@@ -6,4 +6,6 @@
 
 (3) Notwithstanding anything in paragraph (2) of Section 10 of this Article, the Public Service Commission shall consult the President and shall obtain the concurrence of the Cabinet before it appoints any person to be the Chief Secretary.
 
-(4) No appeal by any employee of the Public Service shall lie against the promotion or appointment of any person to the office of Chief Secretary. [By way of Constitutional Amendment #1, the term “Marshall Islands” as that term is first used herein, was replaced with the term “Republic of the Marshall Islands”]
+(4) No appeal by any employee of the Public Service shall lie against the promotion or appointment of any person to the office of Chief Secretary.
+
+[By way of Constitutional Amendment #1, the term “Marshall Islands” as that term is first used herein, was replaced with the term “Republic of the Marshall Islands”]
