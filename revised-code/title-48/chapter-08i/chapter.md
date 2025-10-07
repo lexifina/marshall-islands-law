@@ -1,0 +1,21 @@
+# Excise Tax Act 2025
+
+TITLE 48 - TAXATION
+
+CHAPTER 8 - EXCISE TAX ACT 2025
+
+AN ACT to create a new Chapter under Title 48 of the MIRC in order to provide for the imposition of the Excise Tax and for matters connected therewith.
+
+Commencement: October 7, 2025 Source: P.L. 2025-46
+
+## Parts
+
+- PART II - IMPOSITION OF TAX
+- PART III - REGISTRATION OF MANUFACTURERS AND APPROVAL
+- PART IV–EXCISE STAMPS
+- PART V – CUSTOMS CONTROL
+- PART VI - PROCEDURE
+- PART VII – POWERS OF AUTHORIZED OFFICERS
+- PART VIII – ADMINISTRATIVE PENALTIES, OFFENCES, AND
+- PART IX – MISCELLANEOUS PROVISIONS
+- PART X – FINAL PROVISIONS
