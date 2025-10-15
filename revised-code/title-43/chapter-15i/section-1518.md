@@ -1,0 +1,3 @@
+# §1518. Warrants and Consent for Entry:
+
+Pursuant to §121(3)(j) of the National Environmental Protection Act of 1984, whenever it is necessary for the purposes of this Chapter or any regulation made thereunder, the Authority, or any member, servant, or agent duly authorized in that behalf, may, at reasonable times, enter any establishment, building, or other premises or land, public or private, for the purposes set out in §121(3)(j). The Authority shall first seek the consent of the owner, operator, occupant, or agent in charge of the premises; if consent is withheld, the Authority, through the Office of the Attorney General, shall apply to the court for a warrant authorizing the entry or inspection.
