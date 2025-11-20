@@ -44,7 +44,9 @@
 
 (9) As soon as practicable after seizure of property, notice in writing shall be given by the Secretary to the owner of the property (or, in the case of personal property, the possessor thereof), or shall be left at his usual place of abode or business. If the owner cannot be readily located, or has no dwelling or place of business within the Republic, the notice may be mailed to his last known address. Such notice shall specify the sum demanded and shall contain, m the case of personal property, an account of the property seized and, in the case of real property, a description with reasonable certainty of the property seized.
 
-(10) The time of sale shall not be less than ten (10) days nor more than forty (40) days from the time of giving public notice under subsection (9). The sale shall be conducted according to regulations adopted by the Secretary.
+(10) The time of sale shall not be less than ten (10) days nor more than forty
+
+(40) days from the time of giving public notice under subsection (9). The sale shall be conducted according to regulations adopted by the Secretary.
 
 (11) Any person whose property has been levied upon shall have the right to pay the amount due, together with the expenses of the proceeding, if any, to the Secretary at any time prior to the sale thereof, and upon such payment the Secretary shall restore such property to him, and all further proceedings in connection with the levy on such property shall cease from the time of such payment.
 

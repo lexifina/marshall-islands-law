@@ -16,9 +16,7 @@
 
 (4) Any business qualifying under paragraphs (1) through (3) of this Section prior to April 1, 1992 may make an application to the Secretary for a certificate evidencing its status under this Section.
 
-(5) Any business qualifying, or intending to qualify, under paragraphs
-
-(1) through (3) of this Section after April 1, 1992 may make an application to the Minister of Finance for a contract of tax exemption on the terms and conditions of paragraphs (1) through (3). Such a contract, if entered into with the approval of the Attorney-General, may be enforced according to its terms.
+(5) Any business qualifying, or intending to qualify, under paragraphs (1) through (3) of this Section after April 1, 1992 may make an application to the Minister of Finance for a contract of tax exemption on the terms and conditions of paragraphs (1) through (3). Such a contract, if entered into with the approval of the Attorney-General, may be enforced according to its terms.
 
 (6) Because it is the intent of the Nitijela to encourage new investment in the Republic, companies in existence as of 1 October 1989 will not be allowed to qualify for a tax holiday through re-incorporation, reorganization, or other manipulation of assets.
 
