@@ -14,9 +14,7 @@
 
 (b) to produce or make available for inspection all such goods.
 
-(3) When in his or her opinion, it is necessary to do so in order to carry out the provisions of this Chapter or of any regulations made pursuant hereto, a Customs Officer may examine any luggage, package or goods entering or leaving the Republic and may require it or them to be opened or otherwise made available for inspection.
-
-This Subsection also applies to any goods carried by any person whom a Customs Officer has reasonable suspicion to believe may have disembarked from a vessel or aircraft in the Republic.
+(3) When in his or her opinion, it is necessary to do so in order to carry out the provisions of this Chapter or of any regulations made pursuant hereto, a Customs Officer may examine any luggage, package or goods entering or leaving the Republic and may require it or them to be opened or otherwise made available for inspection. This Subsection also applies to any goods carried by any person whom a Customs Officer has reasonable suspicion to believe may have disembarked from a vessel or aircraft in the Republic.
 
 (4) If on examination or inspection under this Section or otherwise a Customs Officer discovers any Controlled Substances, he or she may in addition to any other remedy:
 
