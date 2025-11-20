@@ -8,4 +8,4 @@ Except as prescribed by this Chapter, no person shall:
 
 (c) prescribe or administer on himself or on another or compound;
 
-(d) import, export or transport in any way be concerned with the importation, exportation or transportation, of any prohibited drug.[P.L. 1987 11, §3.][Amended by P.L.2020-12]
+(d) import, export or transport in any way be concerned with the importation, exportation or transportation, of any prohibited drug. [P.L. 1987 11, §3.] [Amended by P.L.2020-12]

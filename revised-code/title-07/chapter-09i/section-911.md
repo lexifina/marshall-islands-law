@@ -12,4 +12,4 @@ The Secretary of Health may make regulations with regard to the:
 
 (e) method and conditions of cancellation of licenses;
 
-(f) matters connected with or incidental to the provisions of this Chapter.[P.L. 1987 11, §11.]
+(f) matters connected with or incidental to the provisions of this Chapter. [P.L. 1987 11, §11.]

@@ -12,4 +12,4 @@
 
 (b) dispensing of any narcotic drug pursuant to a valid prescription or to a person who is lawfully entitled under the law to be in possession of it.
 
-(3) The provisions of Section 903 of this Chapter shall not apply to the Government of the Marshall Islands which shall be the sole importer and distributor of narcotic drugs.[P.L. 1987 11, §4.][Amended by P.L.2020-12]
+(3) The provisions of Section 903 of this Chapter shall not apply to the Government of the Marshall Islands which shall be the sole importer and distributor of narcotic drugs. [P.L. 1987 11, §4.] [Amended by P.L.2020-12]
