@@ -6,7 +6,9 @@ The criminal penalties imposed by Section 140 of this Chapter for violation of p
 
 (b) any employer required to furnish a written statement prescribed in Section 105(2) of this Chapter who willfully fails to file such statements on the date prescribed therein, shall pay a penalty of five dollars fifty dollars ($50.00) for each such failure;
 
-(c) after demand, in any case where the Secretary of Finance makes a return and assesses a tax after a taxpayer’s failure or refusal to make and file a return and pay the tax required by this Chapter, the taxpayer shall pay a penalty of twenty-five percent (25%) of the tax assessed, in addition to the penalty in Paragraphs (a) and (b) of this Section;
+(c) after demand, in any case where the Secretary of Finance makes a return and assesses a tax after a taxpayer’s failure or refusal to make and file a return and pay the tax required by this Chapter, the taxpayer shall pay a penalty of twenty-five percent (25%) of the tax assessed, in addition to the penalty in Paragraphs (a) and
+
+(b) of this Section;
 
 (d) if any part of any deficiency is due to fraud, with intent to evade the tax or any portion thereof, fifty percent (50%) of the total amount of such deficiency, in addition to the penalties provided in Paragraphs (a), (b) and (c) of this Section and in Section 144 below, shall be assessed and added to the deficiency amount; and
 
