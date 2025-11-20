@@ -6,4 +6,4 @@
 
 (3) The license issued under Subsection (2) of this Section shall specify the name of the drug or drugs and the exact quantity, and shall be valid for a period of one year.
 
-(4) The Marshall Islands Board of Health Professions may, at any time, revoke the license granted, if it is found by the Board, after inquiry, that the medical practitioner has violated the provisions of this Chapter or the regulations made under Section 911 of this Chapter, or the terms and conditions of the license.[P.L. 1987 11, §7.][Amended by P.L.2020-12]
+(4) The Marshall Islands Board of Health Professions may, at any time, revoke the license granted, if it is found by the Board, after inquiry, that the medical practitioner has violated the provisions of this Chapter or the regulations made under Section 911 of this Chapter, or the terms and conditions of the license. [P.L. 1987 11, §7.] [Amended by P.L.2020-12]

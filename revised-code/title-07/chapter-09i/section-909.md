@@ -16,4 +16,4 @@
 
 (c) upon any offense involving one-half ounce or more, a second or subsequent offense involving one-quarter ounce or more but less than one half ounce, or a third or subsequent offense involving less than one-quarter ounce, a fine of not less than $100,000 or a term of imprisonment of not less than twenty-five years, or both.
 
-(3) Any narcotic drug, marijuana concentrate, or marijuana seized under the provisions of this Chapter shall be forfeited.[P.L. 1987 11, §9 amended by P.L. 1992 6, §3.][Amended by P.L.2020-12]
+(3) Any narcotic drug, marijuana concentrate, or marijuana seized under the provisions of this Chapter shall be forfeited. [P.L. 1987 11, §9 amended by P.L. 1992 6, §3.][Amended by P.L.2020-12]
