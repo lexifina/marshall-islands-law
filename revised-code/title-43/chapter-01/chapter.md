@@ -6,7 +6,7 @@ CHAPTER 1 - IMMIGRATION
 
 AN ACT to reform the law relating to immigration, and in particular to streamline the requirements for the issuance of visas and permits, to clarify procedures for the removal of persons who are in the Republic unlawfully, and to allow for more effective enforcement of immigration laws, and thereby secure the Republic’s borders.
 
-Commencement: December 5, 2006 Source: P. L. 2006-62 P.L 2017-37
+Commencement: December 5, 2006 Source: P. L. 2006-62 P.L 2017-37 P.L. 2025-42
 
 PART I – PRELIMINARY
 
