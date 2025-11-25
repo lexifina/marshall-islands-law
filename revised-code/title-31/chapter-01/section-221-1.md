@@ -8,4 +8,4 @@
 
 (b) is armed with a deadly weapon.
 
-Otherwise, burglary is a felony of the third degree. An act shall be deemed ‚in the course of committing‛ an offense if it occurs in an attempt to commit the offense or in flight after the attempt or commission.
+Otherwise, burglary is a felony of the third degree. An act shall be deemed “in the course of committing” an offense if it occurs in an attempt to commit the offense or in flight after the attempt or commission.

@@ -8,4 +8,4 @@
 
 (2) Where a court is satisfied in proceedings for an offense under subsection (1)(b) that, having regard to the closeness of his/her relationship to the accused and to other circumstances, there is reason to believe that any person was holding pecuniary resources or property in trust for or otherwise on behalf of the accused or acquired such resources or property as a gift from the accused, such resources or property shall, in the absence of evidence to the contrary, be presumed to have been in the control of the accused.
 
-(3) In this section, ‚entitlements‛ includes any pension or gratuity payable under any statutory law.
+(3) In this section, “entitlements” includes any pension or gratuity payable under any statutory law.

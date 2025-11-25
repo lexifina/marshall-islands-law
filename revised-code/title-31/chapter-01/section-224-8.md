@@ -8,7 +8,7 @@ A person commits a misdemeanor if in the course of business the person:
 
 (3) takes or attempts to take more than the represented quantity of any commodity or service when as buyer the person furnishes the weight or measure; or
 
-(4) sells, offers or exposes for sale adulterated or mislabeled commodities, ‚Adulterated‛ means varying from the standard of composition or quality prescribed by or pursuant to any statute providing criminal penalties for such variance, or set by established commercial usage. ‚Mislabeled‛ means varying from the standard of truth or disclosure in labeling prescribed by or pursuant to any statute providing criminal penalties for such variance, or set by established commercial usage; or
+(4) sells, offers or exposes for sale adulterated or mislabeled commodities, “Adulterated” means varying from the standard of composition or quality prescribed by or pursuant to any statute providing criminal penalties for such variance, or set by established commercial usage. “Mislabeled” means varying from the standard of truth or disclosure in labeling prescribed by or pursuant to any statute providing criminal penalties for such variance, or set by established commercial usage; or
 
 (5) makes a false or misleading statement in any advertisement addressed to the public or to a substantial segment thereof for the purpose of promoting the purchase or sale of property or services.
 

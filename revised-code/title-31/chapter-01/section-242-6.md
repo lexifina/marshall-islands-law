@@ -1,6 +1,6 @@
 # §242.6. Escape.
 
-(1) Escape. A person commits an offense if the person unlawfully removes himself from official detention or fails to return to official detention following temporary leave granted for a specific purpose or limited period. ‚Official detention‛ means arrest, detention in any facility for custody of persons under charge or conviction of crime or alleged or found to be delinquent, detention for extradition or deportation, or any other detention for law enforcement purposes; but ‚official detention‛ does not include supervision of probation or parole, or constraint incidental to release on bail.
+(1) Escape. A person commits an offense if the person unlawfully removes himself from official detention or fails to return to official detention following temporary leave granted for a specific purpose or limited period. “Official detention” means arrest, detention in any facility for custody of persons under charge or conviction of crime or alleged or found to be delinquent, detention for extradition or deportation, or any other detention for law enforcement purposes; but “official detention” does not include supervision of probation or parole, or constraint incidental to release on bail.
 
 (2) Permitting or Facilitating Escape. A public servant concerned in detention commits an offense if the public servant knowingly or recklessly permits an escape. Any other person who knowingly causes or facilitates an escape commits an offense.
 

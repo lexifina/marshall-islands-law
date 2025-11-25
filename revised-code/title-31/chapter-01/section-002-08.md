@@ -10,6 +10,6 @@
 
 (5) Interpretations. In this Section unless a different meaning plainly is required:
 
-(a) ‚intoxication‛ means a disturbance of mental or physical capacities resulting from the introduction of substances into the body;
+(a) “intoxication” means a disturbance of mental or physical capacities resulting from the introduction of substances into the body;
 
-(b) ‚self-induced intoxication‛ means intoxication caused by substances that the actor knowingly introduces into his or her body, the tendency of which to cause intoxication the actor knows or ought to know, unless the actor introduces them pursuant to medical advice or under such circumstances as would afford a defense to a charge of crime.
+(b) “self-induced intoxication” means intoxication caused by substances that the actor knowingly introduces into his or her body, the tendency of which to cause intoxication the actor knows or ought to know, unless the actor introduces them pursuant to medical advice or under such circumstances as would afford a defense to a charge of crime.
