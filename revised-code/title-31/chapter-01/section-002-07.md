@@ -20,11 +20,11 @@
 
 (4) As used in this Section:
 
-(a) ‚corporation‛ does not include an entity organized as or by a governmental agency for the execution of a governmental program;
+(a) “corporation” does not include an entity organized as or by a governmental agency for the execution of a governmental program;
 
-(b) ‚agent‛ means any director, officer, servant, employee or other person authorized to act in behalf of the corporation or association and, in the case of an unincorporated association, a member of such association;
+(b) “agent” means any director, officer, servant, employee or other person authorized to act in behalf of the corporation or association and, in the case of an unincorporated association, a member of such association;
 
-(c) ‚high managerial agent‛ means an officer of a corporation or an unincorporated association, or, in the case of a partnership, a partner, or any other agent of a corporation or association having duties of such responsibility that his or her conduct may fairly be assumed to represent the policy of the corporation or association.
+(c) “high managerial agent” means an officer of a corporation or an unincorporated association, or, in the case of a partnership, a partner, or any other agent of a corporation or association having duties of such responsibility that his or her conduct may fairly be assumed to represent the policy of the corporation or association.
 
 (5) In any prosecution of a corporation or an unincorporated association for the commission of an offense included within the terms of Subsection (1)(a) or (3)(a) of this Section, other than an offense for which absolute liability has been imposed, it shall be a defense if the defendant proves by a preponderance of evidence that the high managerial agent having supervisory responsibility over the subject matter of the offense employed due diligence to prevent its commission. This paragraph shall not apply if it is plainly inconsistent with the legislative purpose in defining the particular offense.
 

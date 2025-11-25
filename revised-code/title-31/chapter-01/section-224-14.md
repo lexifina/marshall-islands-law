@@ -4,4 +4,4 @@
 
 (2) The offense established by this Section is a misdemeanor.
 
-(3) ‚Fiduciary‛ includes trustee, guardian, executor, administrator, receiver and any person carrying on fiduciary functions on behalf of a corporation or other organization which is a fiduciary.
+(3) “Fiduciary” includes trustee, guardian, executor, administrator, receiver and any person carrying on fiduciary functions on behalf of a corporation or other organization which is a fiduciary.

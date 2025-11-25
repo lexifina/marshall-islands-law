@@ -1,6 +1,6 @@
 # §1.03. Territorial Applicability.
 
-(1) A person may be convicted under the law of the Republic of the Marshall Islands (‚Republic‛) for an offense committed by the person’s own conduct or the conduct of another for which that person is legally accountable if:
+(1) A person may be convicted under the law of the Republic of the Marshall Islands (“Republic”) for an offense committed by the person’s own conduct or the conduct of another for which that person is legally accountable if:
 
 (a) either the conduct that is an element of the offense or the result is that is such an element occurs within the Republic; or
 
@@ -22,6 +22,6 @@
 
 (3) Subsection (1)(a) does not apply when causing a particular result is an element of an offense and the result is caused by conduct occurring outside the Republic that would not constitute and offense if the result had occurred outside the Republic, unless the actor intentionally or knowing caused the result within the Republic.
 
-(4) When the offense is homicide, either the death or the victim, or the cause of death constitute a ‚result‛ within the meaning of Subsection (1)(a), and if the body of a homicide victim is found within the Republic, it is presumed that such result occurred within the Republic.
+(4) When the offense is homicide, either the death or the victim, or the cause of death constitute a “result” within the meaning of Subsection (1)(a), and if the body of a homicide victim is found within the Republic, it is presumed that such result occurred within the Republic.
 
 (5) Territorial applicability of this Code includes the land and water and the air space above such land and water with respect to which the Republic has legislative jurisdiction.

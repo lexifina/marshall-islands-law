@@ -10,4 +10,4 @@ A person is guilty of theft if the person intentionally obtains or exercises con
 
 (4) fails to disclose a known lien, adverse claim or other legal impediment to the enjoyment of property which the person transfers or encumbers in consideration for the property obtained, whether such impediment is or is not valid, or is or is not a matter of official record.
 
-The term ‚deceive‛ does not include falsity as to matters having no pecuniary significance, or exaggerated commendation of wares or services unlikely to deceive ordinary persons in the group addressed.
+The term “deceive” does not include falsity as to matters having no pecuniary significance, or exaggerated commendation of wares or services unlikely to deceive ordinary persons in the group addressed.
