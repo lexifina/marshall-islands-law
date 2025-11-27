@@ -9,7 +9,3 @@
 (d) Minister shall mean the Minister of Finance, Banking and Postal Services.
 
 (e) Secretary shall mean the Secretary of Finance, Banking and Postal Services.
-
-PART B
-
-GOVERNMENT RETIREMENT PLAN
