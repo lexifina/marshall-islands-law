@@ -1,6 +1,6 @@
 # §1707. Government Ethics Board.
 
-(1) There is hereby created a Government Ethics Board to oversee general compliance with this Chapter, consisting of three (3) members which shall include the Attorney-General, the Auditor- General and the Chief Secretary or his or her respective designee.
+(1) There is hereby created a Government Ethics Board to oversee general compliance with this Chapter, consisting of three (3) members which shall include the Ombudsman, the Auditor-General and the Chief Secretary or his or her respective designee.
 
 (2) The Government Ethics Board shall promulgate regulations to implement this Chapter in accordance with the relevant provisions of the Administrative Procedure Act. Without limiting the generality of Subsection (2), the Government Ethics Board may make regulations for the purposes of this Chapter to specify additional ethical restrictions and requirements for public officials and Government employees, which may include the following:
 
@@ -28,4 +28,4 @@
 
 (e) to exclude the public and/or the press from the inquiry or any part thereof.
 
-(5) The Government Ethics Board shall work closely with, and provide all necessary assistance to, the Office of Attorney-General in connection with all matters under its investigation which may constitute criminal offenses under the Criminal Code, as amended, or otherwise. [P.L. 1993-63, §7.]
+(5) The Government Ethics Board shall work closely with, and provide all necessary assistance to, the Office of Attorney-General in connection with all matters under its investigation which may constitute criminal offenses under the Criminal Code, as amended, or otherwise. [P.L. 1993-63, §7.][Amended subsection (1) to replace Attorney-General with Ombudsman as a member]
