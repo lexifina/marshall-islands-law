@@ -6,7 +6,7 @@ CHAPTER 17 - ETHICS IN GOVERNMENT
 
 AN ACT to provide for a comprehensive code of ethics for government officials and employees, and to establish the Government Ethics Board to oversee compliance therewith.
 
-Commencement: September 21, 1993 Source: P.L. 1993-63
+Commencement: September 21, 1993 Source: P.L. 1993-63 P.L. 2025-54
 
 PART I - PRELIMINARY
 
