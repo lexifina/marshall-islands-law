@@ -16,4 +16,4 @@ The Minister may make regulations to give effect to this Act, including but not 
 
 (g) regulating drilling on the continental shelf; and
 
-(h) providing for such other matters as are necessary or expedient to give effect to the rights and obligations of the Republic in relation to its internal waters, local government waters, archipelagic waters, territorial sea, contiguous zone, exclusive economic zone and continental shelf, or as are necessary to give full effect to the provisions of this Act..
+(h) providing for such other matters as are necessary or expedient to give effect to the rights and obligations of the Republic in relation to its internal waters, local government waters, archipelagic waters, territorial sea, contiguous zone, exclusive economic zone and continental shelf, or as are necessary to give full effect to the provisions of this Act.
