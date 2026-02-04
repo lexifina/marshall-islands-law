@@ -6,7 +6,7 @@
 
 (b) “local government waters” means the waters lying within the jurisdiction of a local government pursuant to Article IX, subsections 1(2) and (3) of the Constitution of the Republic of the Marshall Islands;
 
-(c) “conservation and management” includes all rules, regulations methods and measures that:
+(c) “conservation and management” include all rules, regulations methods and measures that:
 
 (i) are required to build, restore or maintain, or are useful in building, restoring or maintaining, any fishery resources or the marine environment.
 
