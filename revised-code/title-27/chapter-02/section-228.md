@@ -12,7 +12,7 @@
 
 (iv) any other matters where by any Act the District Court has no jurisdiction;
 
-(b) in all criminal cases involving offenses against any law of the Republic, for which the maximum penalty does not exceed a fine of $4,000 or imprisonment for a term three (3) years, or both; and
+(b) in all criminal cases involving offenses against any law of the Republic, for which the maximum penalty does not exceed a fine of $5,000 or imprisonment for a term three (3) years, or both; and
 
 (c) in any other case in which jurisdiction is conferred on the District Court by or under any law of the Republic.
 
@@ -24,4 +24,6 @@
 
 (3) Notwithstanding anything in Subsections (1) and (2) of this Section, the presiding judge may exercise and perform all the powers and functions of a judge of the High Court in any case or matter assigned to him by the Chief Justice of the High Court.
 
-(4) Each judge shall have jurisdiction over the entire Republic. The Chief Justice of the High Court may assign judges to different geographical areas whenever he deems it expedient so to do, and may, in like manner, change them as he may deem necessary. Any judge so assigned shall travel to such area and hold court therein as directed by the Chief Justice of the High Court. [P.L. 1983-18, §28; amended by P.L. 1986-30, §4, increasing civil jurisdiction to $5,000 and by inserting new subsections (3) and(4).][Subsections (1)(a) (b) and (2)(a) amended by P.L. 2003-90]
+(4) Each judge shall have jurisdiction over the entire Republic. The Chief Justice of the High Court may assign judges to different geographical areas whenever he deems it expedient so to do, and may, in like manner, change them as he may deem necessary. Any judge so assigned shall travel to such area and hold court therein as directed by the Chief Justice of the High Court. [P.L. 1983-18, §28; amended by P.L. 1986-30, §4, increasing civil jurisdiction to $5,000 and by inserting new subsections (3) and(4).][Subsections (1)(a)
+
+(b) and (2)(a) amended by P.L. 2003-90][increase of fine is amended by P.L.2020-22.]

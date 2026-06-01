@@ -6,7 +6,7 @@ CHAPTER 2 - THE JUDICIARY
 
 AN ACT to make provision with respect to the judiciary of the Republic, as established by Article VI of the Constitution of the Marshall Islands.
 
-Commencement: February 11, 1983 Source: P. L. 1983-18 Amended By: P. L. 1984-16 P. L. 1984-21 P. L. 1984-29 P. L. 1986-30 P. L. 1989-58 P. L. 1991-112 P. L. 1992-17 P. L. 1995-117 P. L. 1995-135 P. L. 1997-44 P. L. 1998-78 P. L. 2000-13 P. L. 2003-90 P. L. 2005-22 P. L. 2006-72 P. L. 2010-47 P. L. 2013-18 P. L. 2014-33 P.L. 2014-35 P.L2015-37 P.L. 2015-41 P.L. 2016-03 P.L. 2018-71 P.L 2018-76
+Commencement: February 11, 1983 Source: P. L. 1983-18 Amended By: P. L. 1984-16 P. L. 1984-21 P. L. 1984-29 P. L. 1986-30 P. L. 1989-58 P. L. 1991-112 P. L. 1992-17 P. L. 1995-117 P. L. 1995-135 P. L. 1997-44 P. L. 1998-78 P. L. 2000-13 P. L. 2003-90 P. L. 2005-22 P. L. 2006-72 P. L. 2010-47 P. L. 2013-18 P. L. 2014-33 P.L. 2014-35 P.L2015-37 P.L. 2015-41 P.L. 2016-03 P.L. 2018-71 P.L 2018-76 P.L. 2020-22
 
 PART I - PRELIMINARY
 
