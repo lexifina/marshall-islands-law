@@ -1,4 +1,4 @@
-# §104. Result of the Referendum.
+# §504. Result of the Referendum.
 
 (1) In addition to making the official declaration of the results of the Referendum in accordance with Sections 185 and 189 of the Elections and Referenda Act, 1980 (2 MIRC Chapter 1), the Chief Electoral Officer shall also transmit the results to the Speaker of the Nitijela as soon as practicable.
 

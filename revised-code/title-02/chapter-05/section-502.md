@@ -1,4 +1,4 @@
-# §102. Referendum.
+# §502. Referendum.
 
 (1)There shall be conducted throughout the Republic of the Marshall
 
