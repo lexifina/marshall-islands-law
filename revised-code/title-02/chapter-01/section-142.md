@@ -16,6 +16,8 @@
 
 (3) In the case of a referendum, the Chief Electoral Officer shall give as much notice as is reasonably practicable of its subject and date, in the manner provided for in Subsection (1) of this Section.
 
-(4) Members of the applicable Board of Elections shall take any further action that seems to them desirable, or that is directed by the Chief Electoral Officer, to publicize the matters referred to in Subsections (1), (2) and (3) of this Section. [P.L. 1980-20, §42.]
+(4) Members of the applicable Board of Elections shall take any further action that seems to them desirable, or that is directed by the Chief Electoral Officer, to publicize the matters referred to in Subsections (1),
+
+(2) and (3) of this Section. [P.L. 1980-20, §42.]
 
 DIVISION 1- APPLICATIONS OF PART VIII
