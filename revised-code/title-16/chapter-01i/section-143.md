@@ -1,6 +1,6 @@
 # §143. Power to require information.
 
-(1) Where a Labor Officer has good cause to suspect that any person has or is committing an offence against this Chapter, a Labor Officer may require the person to do all or any of the following things:
+(1) Where a Labor Officer has good cause to suspect that any person has or is committing an offense against this Chapter, a Labor Officer may require the person to do all or any of the following things:
 
 (a) supply the person’s name and address;
 

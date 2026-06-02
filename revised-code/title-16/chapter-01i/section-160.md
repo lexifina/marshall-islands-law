@@ -8,7 +8,7 @@ PROVISIONS RELATION TO THE EMPLOYMENT OF THIRD COUNTRY NATIONALS UNDER THE FEDER
 
 GENERAL GUIDLINES
 
-In providing services and related programs and related programs in the Republic of the Marshall Islands pursuant to Article II of Title Two of the Compact, As Amended, any other other provision of the Compact, As Amended or pursuant to any other provision of United States law, the Federal Agencies, United States contractors and local contractors shall give employment preferences to citizens of the Republic of the Marshall islands and citizens, national and lawful permanent residents of the United States.
+In providing services and related programs and related programs in the Republic of the Marshall Islands pursuant to Article II of Title Two of the Compact, As Amended, any other provision of the Compact, As Amended or pursuant to any other provision of United States law, the Federal Agencies, United States contractors and local contractors shall give employment preferences to citizens of the Republic of the Marshall islands and citizens, national and lawful permanent residents of the United States.
 
 Notification of intent to hire third country national.
 

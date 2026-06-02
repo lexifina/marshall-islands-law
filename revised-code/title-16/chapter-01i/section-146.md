@@ -1,6 +1,6 @@
 # §146. Complaints against officers performing functions under the Act
 
-(1) Anypersonwishingtomakeacomplaintinrelationtoanyofficerexercising functions or duties under this Chapter shall make that complaint, in writing, to the Attorney General.
+(1) Any person wishing to make a complaint in relation to any officer exercising functions or duties under this Chapter shall make that complaint, in writing, to the Attorney General.
 
 (2) The Attorney General may discipline or request the Public Service Commission to discipline, or initiate any legal proceedings against any officer, after being presented with evidence that the officer:
 

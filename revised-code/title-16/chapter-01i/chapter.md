@@ -6,7 +6,7 @@ CHAPTER 1 - LABOR (NON-RESIDENT WORKERS) ACT 2018
 
 AN ACT to repeal the Labor (Non-Resident Workers) Act 2006 and insert provisions for the transfer of the Division of Labor from the Ministry of Foreign Affairs & Trade to the Ministry of Justice, Immigration & Labor and matters related thereto.
 
-Commencement: March 15, 2018 Source: P.L. 2018-68
+Commencement: March 15, 2018 Source: P.L. 2018-68 P.L. 2025-42
 
 ## Parts
 
@@ -18,7 +18,7 @@ Commencement: March 15, 2018 Source: P.L. 2018-68
 - PART VII - REVOCATION OF WORK PERMITS
 - PART VIII – QUOTA FOR THE RECRUITMENT OF NON-
 - PART IX – DEPORTATION OF PERSONS UNLAWFULLY IN THE
-- PART X – OFFENCES AND PENALTIES
+- PART X – OFFENSES AND PENALTIES
 - PART XI – FUNCTIONS AND POWERS OF LABOR OFFICERS
 - PART XII – TRANSITIONAL PROVISIONS
 - PART XIII – LABOR (GENERAL) FUND

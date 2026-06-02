@@ -14,8 +14,6 @@ is a matter for the decision of the Director, in accordance with the provisions 
 
 (2) The Director shall not grant a work permit to any person:
 
-(a) under section 109; or
+(a) under section 109.
 
-(b) within a period of three (3) years from the date at which a person has been repatriated, deported or removed from the Republic.
-
-(3) A person may, in writing, appeal a decision of the Director under subsections (1) and (2) to the Attorney General. Procedures relating to appeals shall be set out in regulations under the Chapter.
+(3) A person may, in writing, appeal a decision of the Director under subsections (1) and (2) to the Attorney General. Procedures relating to appeals shall be set out in regulations under the Chapter. [Amended by P.L. 2025-42]

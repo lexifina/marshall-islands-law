@@ -8,7 +8,7 @@
 
 (c) not in breach of any visa or permit issued under the Immigration Act 2006; and
 
-(d) not convicted of any criminal offence; and
+(d) not convicted of any criminal offense; and
 
 (e) there is sufficient justification for the application not being submitted prior to the person’s arrival in the Republic.
 
