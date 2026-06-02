@@ -1,6 +1,6 @@
 # §140. Deportation following conviction.
 
-(1) Every non-resident worker who is convicted of an offence under this Chapters hall
+(1) Every non-resident worker who is convicted of an offense under this Chapter shall
 
 (in addition to any penalty imposed) be deported from the Republic in accordance with deportation proceedings under the Immigration Act 2006.
 

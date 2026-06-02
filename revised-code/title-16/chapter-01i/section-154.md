@@ -10,7 +10,7 @@
 
 (b) breached the conditions of his or her work permit; or
 
-(c) been convicted of any offence under this Chapter; or
+(c) been convicted of any offense under this Chapter; or
 
 (d) whose employer has breached any of the conditions required by this Chapter or regulations.
 

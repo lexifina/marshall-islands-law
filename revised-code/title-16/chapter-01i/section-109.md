@@ -2,7 +2,7 @@
 
 (1) No exemption shall apply, and no work permit shall be issued to any person who at any time (whether before or after the commencement of this Chapter):
 
-(a) has been convicted of any offence; or
+(a) has been convicted of any offense; or
 
 (b) against whom a removal or deportation order under this Chapter or the Immigration Act 2006 is in force; or
 
@@ -14,6 +14,6 @@
 
 (ii) is a member of or adheres to any organization that has engaged in, or has claimed responsibility for, an act of terrorism in the Republic or any other country; or
 
-(iii) is likely to engage in, or facilitate the commission of an offence under this Chapter or any other Act; or
+(iii) is likely to engage in, or facilitate the commission of an offense under this Chapter or any other Act; or
 
 (iv) is a member of or adheres to any organization which has criminal objectives or which has engaged in criminal activities, and whose presence in the Republic would, in the opinion of the Minister or the Attorney General, constitute a threat to the public interest.

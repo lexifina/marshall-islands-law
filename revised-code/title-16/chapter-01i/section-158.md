@@ -12,6 +12,6 @@ The Minister shall, with the approval of Cabinet, promulgate regulations as nece
 
 (e) prescribing Government work permit policy;
 
-(f) prescribing regulatory offences and penalties;
+(f) prescribing regulatory offenses and penalties;
 
 (g) providing for such other matters as is contemplated by or necessary for giving full effect to the provisions of the Chapter and for its due administration.
