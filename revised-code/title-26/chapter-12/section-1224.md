@@ -1,5 +1,11 @@
-# §1224. Regulations.
+# §1224. Protection from liability.
 
-(1) The Minister, with the approval of Cabinet, may make regulations necessary or expedient for giving full effect to this Act and its administration.
+No action lies against the following in respect of an act or omission done in good faith in the performance of a function under this Act:
 
-(2) The Minister must consult with the Committee before making regulations.
+(a) the Committee;
+
+(b) the Working Group;
+
+(c) any other sub-committee;
+
+(d) a person acting under an authority conferred by the Committee.

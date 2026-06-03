@@ -6,9 +6,7 @@ In this Chapter, unless the context otherwise requires:
 
 “CEDAW” means the Convention on the Elimination of All Forms of Discrimination against Women as adopted by the United Nations on 18 December 1979 and entering into force on 3 September 1981;
 
-“Committee” means the Human Rights Committee established Section 1204;
-
-“complainant” means a person who submits a complaint to the Committee under this Act;
+“Committee” means the Human Rights Committee established under Section 1204;
 
 “CRC” means the Convention on the Rights of the Child as adopted by the United Nations on 20 November 1989 and entering into force on 2 September 1990;
 
@@ -20,7 +18,7 @@ In this Chapter, unless the context otherwise requires:
 
 “international human rights treaties” means the CEDAW, CRC and CRPD, to which the Marshall Islands is a State Party, and any other core or other international human rights treaties to which the Marshall Islands may become a State Party;
 
-“Minister” means the Minister in assistance;
+“Minister” means the Minister responsible for internal affairs matters;
 
 “respondent” means the person against whom a complaint is made under this Act;
 
@@ -28,4 +26,4 @@ In this Chapter, unless the context otherwise requires:
 
 “UPR” means the Universal Periodic Review;
 
-“Working Group” means the Working Group established under Section 1209.
+“Working Group” means the Working Group established under Section 1209. [Amended by P.L. 2026-61]

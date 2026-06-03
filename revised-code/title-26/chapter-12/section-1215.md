@@ -1,3 +1,5 @@
-# §1215. Confidentiality.
+# §1215. Regulations.
 
-Unless otherwise authorized by this Act or any other Act, all information obtained through the Committee, Working Group, complaints sub-committee, or other sub-committee, must be kept confidential.
+(1) The Minister, with the approval of Cabinet, may make regulations necessary or expedient for giving full effect to this Act and its administration.
+
+(2) The Minister must consult with the Committee before making regulations.

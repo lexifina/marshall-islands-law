@@ -10,17 +10,17 @@
 
 (c) Secretary of Foreign Affairs;
 
-(d) Secretary of Resources and Development;
+(d) Secretary of Natural Resources and Commerce;
 
 (e) Secretary of Health;
 
-(f) Secretary of Education;
+(f) Commissioner of Education;
 
 (g) Secretary of Finance;
 
 (h) Attorney-General;
 
-(i) Public Defender;
+(i) Auditor-General;
 
 (j) Police Commissioner;
 
@@ -28,15 +28,13 @@
 
 (l) Director, Economic Planning Policy and Statistics Office;
 
-(m) Director, National Training Council;
+(m) Director, Women United Together Marshall Islands;
 
-(n) Director, Women United Together Marshall Islands;
+(n) Director, Youth to Youth in Health;
 
-(o) Director, Youth to Youth in Health;
+(o) President, Marshall Islands Persons with Disabilities Organization;
 
-(p) President, Marshall Islands Persons with Disabilities Organization;
-
-(q) President, Chamber of Commerce.
+(p) President, Chamber of Commerce.
 
 (3) In addition, the Committee may invite representatives of in-country development partners, members of professional organizations or academia, or other persons with specialist knowledge or experience in human rights to:
 
@@ -44,4 +42,4 @@
 
 (b) attend meetings of the Committee.
 
-(4) In inviting persons under subsection (3), the Committee must ensure gender balance and adequate representation of persons with disabilities and other Civil Society Organizations.
+(4) In inviting persons under subsection (3), the Committee must ensure gender balance and adequate representation of persons with disabilities and other Civil Society Organizations. [Amended by P.L. 2026-61]
