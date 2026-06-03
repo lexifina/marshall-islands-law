@@ -6,4 +6,4 @@
 
 (3) The owner of any foreign vehicle shall exhibit such evidence as will satisfy the Commissioner that the applicant is the lawful owner of the vehicle.
 
-(4) No application for registration shall be accepted unless accompanied by a certificate of insurance as provided under Part VIII of this Chapter.[P.L. 1986-5, §3 amended by P.L. 1990-104, §1), repealing Subsection (4) and enacting a new Subsection (4).]
+(4) No application for registration shall be accepted unless accompanied by a certificate of insurance as provided under Part VIII of this Chapter. [P.L. 1986-5, §3 amended by P.L. 1990-104, §1), repealing Subsection (4) and enacting a new Subsection (4).]
