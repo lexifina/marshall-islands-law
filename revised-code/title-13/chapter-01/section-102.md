@@ -44,7 +44,7 @@ In this Chapter, unless the context otherwise requires:
 
 (ii) any motor vehicle in use as a passenger-carrying conveyance for hire or for a fare.
 
-(r) “right of way”means the privilege of the immediate use of the highway;
+(r) “right of way” means the privilege of the immediate use of the highway;
 
 (s) “street” or highway” means any way or place of whatever nature open to the use of the public, as a matter of right, for purposes of vehicular travel;
 
@@ -52,4 +52,4 @@ In this Chapter, unless the context otherwise requires:
 
 (u) “vehicle” means any device in, upon or by which any person or property is or may be transported or drawn upon a public highway, except devices moved by human power or used exclusively upon stationary rails or tracks.
 
-(v) “you” includes a natural person, firm, partnership, corporation, association, or any legal entity.[P.L. 1986-5, §2, amended by P.L. 1993-46, §1.][new paragraphs (o) and (p) inserted by P.L. 2004-18,+*“new (l) operators license” inserted by P.L. 2005-32, subsequent paragraphs re-lettered][referenced of Chief of Police is now changed to Commissioner by P.L.2023-82].
+(v) “you” includes a natural person, firm, partnership, corporation, association, or any legal entity.[P.L. 1986-5, §2, amended by P.L. 1993-46, §1.][new paragraphs (o) and (p) inserted by P.L. 2004-18,][“new (l) operators license” inserted by P.L. 2005-32, subsequent paragraphs re-lettered][referenced of Chief of Police is now changed to Commissioner by P.L.2023-82].

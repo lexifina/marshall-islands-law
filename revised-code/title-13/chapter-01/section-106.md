@@ -18,4 +18,4 @@
 
 (v) 7,500 pounds and over, $150.
 
-(2) Registration fees are to be paid annually; if paid for less than 12 months they will be prorated by the month.[P.L. 1986-5, §6, amended &v P.L.1 993-46, §2 replacing previous section.]
+(2) Registration fees are to be paid annually; if paid for less than 12 months they will be prorated by the month. [P.L. 1986-5, §6, amended &v P.L.1 993-46, §2 replacing previous section.]
