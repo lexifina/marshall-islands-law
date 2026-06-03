@@ -8,6 +8,4 @@ The purpose of this Act is to:
 
 (c) promote an inclusive and coordinated cross-sectoral approach to the implementation of human rights reporting and programs;
 
-(d) promote understanding of and compliance with the Bill of Rights and legislation promoting human rights, including the Domestic Violence Protection and Prevention Act 2011, the Child Protection Act 2015, and the Rights of Persons with Disabilities Act 2015; and
-
-(e) establish a complaints mechanism for the redress of human rights violations.
+(d) promote understanding of and compliance with the Bill of Rights and legislation promoting human rights, including the Domestic Violence Protection and Prevention Act 2011, the Child Protection Act 2015, and the Rights of Persons with Disabilities Act 2015. [Amended by P.L. 2026-61]
