@@ -4,4 +4,4 @@
 
 (2) The Secretary, in consultation with the Public Service Commission, will be primarily responsible for the establishment and maintenance of a career foreign service.
 
-OVERSEAS MISSIONS
+ANDOVERSEAS MISSIONS

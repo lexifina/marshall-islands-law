@@ -1,6 +1,6 @@
 # §606. Secretary of Foreign Affairs.
 
-(1) The Public Service Commission shall, in consultation with the Minister, appoint a suitably qualified person to the position of Secretary of the Ministry of Foreign Affairs.
+(1) The Public Service Commission shall, in consultation with the Minister, appoint a suitably qualified person to the position of Secretary of the Ministry of Foreign Affairs and Trade.
 
 (2) The Secretary, shall be responsible to the Minister, and is charged with the following functions:
 
@@ -34,4 +34,6 @@
 
 (e) perform any other functions as delegated by the Minister in accordance with section 605(5), or as directed by the Public Service Commission from time to time.
 
-(5) The Secretary of Foreign Affairs shall report directly to the Minister.
+(f) The Secretary shall be responsible for overseeing the recruitment of all staff of the Ministry including foreign missions and may consult with the Minister if necessary.
+
+(5) The Secretary of Foreign Affairs shall report directly to the Minister. [Amended by P.L. 21026-67].

@@ -6,7 +6,7 @@ CHAPTER 6 - MINISTRY OF FOREIGN AFFAIRS
 
 AN ACT to generally to provide for the establishment of the Ministry of Foreign Affairs, in particular to designate its functions and those of its officers, and to provide for the conduct of relations between the Republic of the Marshall Islands and foreign states.
 
-Commencement: October 29, 2007 Source: P. L. 2007-88 Amended By: P. L. 2009-22
+Commencement : October 29, 2007 Source : P. L. 2007-88 Amended By: P. L. 2009-22 P.L. 2026-67
 
 PART I – PRELIMINARY
 
@@ -14,7 +14,7 @@ PART I – PRELIMINARY
 
 - PART II – GOVERNMENT FOREIGN POLICY
 - PART III – POWERS AND FUNCTIONS
-- PART IV – STRUCTURE OF MINISTRY HEADQUARTERS AND
+- PART IV – STRUCTURE OF MINISTRY HEADQUARTERS
 - PART V – REPORTING, NOTIFICATIONS AND
 - PART VI – APPOINTMENT AND RECALL OF HEAD OF MISSION
 - PART VII - HONORARY CONSULS OF THE REPUBLIC

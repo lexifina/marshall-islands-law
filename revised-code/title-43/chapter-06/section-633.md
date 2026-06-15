@@ -4,7 +4,7 @@
 
 (a) prescribing matters of procedure in relation to any application under this Chapter;
 
-(b) prescribing conditions of employment, allowances and entitlements for overseas staff;
+(b) prescribing conditions of employment, allowances and entitlements for overseas staff including Head of Missions;
 
 (c) prescribing Government foreign policy;
 

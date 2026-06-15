@@ -1,6 +1,6 @@
-# §603. Functions of the Ministry of Foreign Affairs.
+# §603. Functions of the Ministry of Foreign Affairs and Trade.
 
-There is hereby established a Ministry of Foreign Affairs, to be responsible for the following functions:
+There is hereby established a Ministry of Foreign Affairs and Trade, to be responsible for the following functions:
 
 (a) pursuing the foreign policy objectives of the Government promulgated under section 604;
 
@@ -18,4 +18,4 @@ There is hereby established a Ministry of Foreign Affairs, to be responsible for
 
 (h) ensuring that the Nitijela, as far as is applicable to local circumstances, enacts domestic legislation to give effect to the Republic’s obligations under international treaties and conventions which it has ratified;
 
-(i) acting as the national and political focal point of the Republic in all organizations, agreements and conventions in which the Republic has membership.
+(i) acting as the national and political focal point of the Republic in all organizations, agreements and conventions in which the Republic has membership. [Amended by P.L. 2026-67].

@@ -6,7 +6,7 @@
 
 (a) participation in training programs in and around the Pacific region;
 
-(b) specialized diplomatic training programs which may include short term courses in diplomatic practice, medium term detailed programs and longer term post graduate initiatives;
+(b) specialized diplomatic training programs which may include short term courses in diplomatic practice, medium term detailed programs and longer-term post graduate initiatives;
 
 (c) attachments or postings to selected regional organizations;
 
