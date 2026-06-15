@@ -14,11 +14,11 @@ To: Hon. _________________
 
 Minister for Foreign Affairs
 
-PURSUANT to the powers conferred upon me by section 5 of the Constitution of the Republic of the Marshall Islands and section 605(1) of the Ministry of Foreign Affairs Act 2007, you are hereby appointed Minister for Foreign Affairs with effect from [ DATE ].
+PURSUANT to the powers conferred upon me by section 5 of the Constitution of the Republic of the Marshall Islands and section 605(1) of the Ministry of Foreign Affairs and Trade Act 2007, you are hereby appointed Minister for Foreign Affairs and Trade with effect from [ DATE ].
 
 NOW THEREFORE in exercise of the powers conferred on me, I hereby assign to you the responsibility for the conduct of the foreign affairs of the Republic of the Marshall Islands and the administration of the following written laws and conventions:
 
-Ministry of Foreign Affairs Act 2007
+Ministry of Foreign Affairs Act and Trade 2007
 
 Labor (Non-Resident Workers) Act 2007
 
@@ -48,15 +48,15 @@ To: ________________
 
 Majuro
 
-PURSUANT to the powers conferred upon me by section 613(1)(a)] or [613(1)(b) of the Ministry of Foreign Affairs Act 2007, you are hereby appointed as Head of Mission and the Republic of the Marshall Island’s Ambassador Extraordinary Plenipotentiary to [COUNTRY] with effect from [ DATE ].
+PURSUANT to the powers conferred upon me by section 613(1)(a)] or [613(1)(b) of the Ministry of Foreign Affairs and Trade Act 2007, you are hereby appointed as Head of Mission and the Republic of the Marshall Island’s Ambassador Extraordinary Plenipotentiary to [COUNTRY] with effect from [ DATE ].
 
 NOW THEREFORE in exercise of the powers conferred on me by the Act, I hereby assign to you the responsibility for the conduct of the foreign affairs of the Republic of the Marshall Islands in [COUNTRY] and the administration of the Republic of the Marshall Island’s Mission to [COUNTRY].
 
 In executing the duties and functions of your office, you shall adhere to the following written laws and conventions:
 
-Ministry of Foreign Affairs Act 2007
+Ministry of Foreign Affairs and Trade Act 2007
 
-Ministry of Foreign Affairs Regulations 2007
+Ministry of Foreign Affairs and Trade Regulations 2007
 
 Republic of the Marshall Island’s Foreign Policy Manual
 
@@ -88,15 +88,15 @@ To: ________________
 
 Majuro
 
-PURSUANT to the powers conferred upon me by section [613(1)(a)] or [613(1)(b)]* of the Ministry of Foreign Affairs Act 2007, you are hereby appointed as Head of Mission and the Republic of the Marshall Island’s Ambassador Extraordinary Plenipotentiary to [COUNTRY] with effect from [ DATE ].
+PURSUANT to the powers conferred upon me by section [613(1)(a)] or [613(1)(b)]* of the Ministry of Foreign Affairs and Trade Act 2007, you are hereby appointed as Head of Mission and the Republic of the Marshall Island’s Ambassador Extraordinary Plenipotentiary to [COUNTRY] with effect from [ DATE ].
 
 NOW THEREFORE in exercise of the powers conferred on me by the Act, I hereby assign to you the responsibility for the conduct of the foreign affairs of the Republic of the Marshall Islands in [COUNTRY] and the administration of the Republic of the Marshall Island’s Mission to [COUNTRY].
 
 In executing the duties and functions of your office, you shall adhere to the following written laws and conventions:
 
-Ministry of Foreign Affairs Act 2007
+Ministry of Foreign Affairs and Trade Act 2007
 
-Ministry of Foreign Affairs Regulations 2007
+Ministry of Foreign Affairs and Trade Regulations 2007
 
 Republic of the Marshall Island’s Foreign Policy Manual
 
@@ -128,7 +128,7 @@ To: ___________________
 
 Ambassador to [ ]
 
-PURSUANT to the powers conferred upon me by section 615(1) of the Ministry of Foreign Affairs Act 2007, you are hereby recalled from duties as Head of Mission and the Republic of the Marshall Island’s Ambassador Extraordinary Plenipotentiary to [COUNTRY] with effect from [DATE ].
+PURSUANT to the powers conferred upon me by section 615(1) of the Ministry of Foreign Affairs and Trade Act 2007, you are hereby recalled from duties as Head of Mission and the Republic of the Marshall Island’s Ambassador Extraordinary Plenipotentiary to [COUNTRY] with effect from [DATE ].
 
 NOW THEREFORE in exercise of the powers conferred on me by section 615(1) of the Act, the responsibility for the conduct of the foreign affairs of the Republic of the Marshall Islands in [COUNTRY] and the administration of the Republic of the Marshall Island’s Mission to [COUNTRY] is hereby terminated.
 

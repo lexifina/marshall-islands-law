@@ -16,4 +16,6 @@
 
 (3) Each Honorary Consul shall report directly to the Head of Mission responsible for that country, listed under Schedule 2 of the Regulations.
 
-(4) The Secretary shall establish and maintain a list of all appointed Honorary Consuls. The list shall be annexed to Regulations.
+(4) Appointed Honorary Consuls shall serve in an unpaid capacity and shall not receive remuneration or compensation of any kind, except for pre-approved expenses authorized by the Minister.
+
+(5) The Secretary shall establish and maintain a list of all appointed Honorary Consuls. The list shall be annexed to Regulations. [Amended by P.L. 2026-67].

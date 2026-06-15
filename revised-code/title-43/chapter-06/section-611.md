@@ -16,6 +16,6 @@
 
 (f) any other functions as directed by the President and Cabinet.
 
-(3) A list of current Missions and their jurisdictional areas of responsibility shall be established and maintained by the Secretary. The list will be annexed to Regulations under this Chapter .
+(3) A list of current Missions and their jurisdictional areas of responsibility shall be established and maintained by the Secretary. The list will be annexed to Regulations under this Chapter.
 
 COMMUNICATIONS

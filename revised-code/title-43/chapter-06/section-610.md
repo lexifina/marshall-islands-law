@@ -8,14 +8,18 @@
 
 (c) Office of the Legal Advisor;
 
-(d) Policy advisor, planning and research;
+(d) Office of Trade;
 
-(e) Bureau of Management;
+(e) Office of Policy advisor, planning and research;
 
-(f) Bureau of multilateral affairs;
+(f) Bureau of Management;
 
-(g) Bureau of bilateral affairs;
+(g) Bureau of multilateral affairs;
 
-(h) Bureau of US affairs; and
+(h) Bureau of Regional Affairs;
 
-(i) Office of Compact Implementation. [office of Deputy Secretary removed by P.L.2009-22]
+(i) Bureau of bilateral affairs;
+
+(j) Bureau of US affairs; and
+
+(k) Office of Compact Implementation. [office of Deputy Secretary removed by P.L.2009-22] [Amended by P.L. 2026-67].

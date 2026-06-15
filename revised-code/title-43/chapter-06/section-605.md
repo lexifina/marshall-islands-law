@@ -1,8 +1,8 @@
-# §605. Minister of Foreign Affairs.
+# §605. Minister of Foreign Affairs and Trade.
 
-(1) Pursuant to article V, section (4)(1) of the Constitution, the President may appoint a Minister to be responsible for Foreign Affairs, or alternatively, may choose to retain in his charge the responsibility.
+(1) Pursuant to Article V, section (5) of the Constitution, the President may appoint a Minister to be responsible for Foreign Affairs, or alternatively, may choose to retain in his charge the responsibility.
 
-(2) The Minister of Foreign Affairs is charged with the following functions:
+(2) The Minister of Foreign Affairs and Trade is charged with the following functions:
 
 (a) conducting the foreign affairs of the Republic, including the following:
 
@@ -20,7 +20,7 @@
 
 (vii) overseeing and implementing directives by the President and Cabinet related to the appointment or recalling of Heads of Missions and other diplomatic appointees;
 
-(viii) administering, managing and developing the capacity of the Foreign service of the Republic of the Marshall Islands;
+(viii) administering, managing and developing the capacity of the foreign service of the Republic of the Marshall Islands;
 
 (ix) approving the cross-accreditation of Ambassadors to jurisdictional areas of responsibility;
 
@@ -36,4 +36,4 @@
 
 (7) Any delegation may be made subject to such restrictions and conditions as the Minister thinks fit and shall be revocable in writing at will. No such delegation shall prevent the exercise of any power by the Minister.
 
-(8) A delegation of the Minister’s powers will continue in force until revoked in writing, notwithstanding that the Minister by whom it was made has ceased to hold office, and such delegation will continue to have effect as if made by the successor in office of the Minister.
+(8) A delegation of the Minister’s powers will continue in force until revoked in writing, notwithstanding that the Minister by whom it was made has ceased to hold office, and such delegation will continue to have effect as if made by the successor in office of the Minister. [Amended by P.L. 2026-67].

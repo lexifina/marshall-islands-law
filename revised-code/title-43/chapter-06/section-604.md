@@ -6,7 +6,7 @@
 
 (a) the Government Gazette;
 
-(b) a document available to the public at offices of the Ministry of Foreign Affairs;
+(b) a document available to the public at offices of the Ministry of Foreign Affairs and Trade;
 
 (c) official Government websites.
 
@@ -24,4 +24,4 @@
 
 (f) determination of technical and or financial assistance required for national development priorities in the Republic;
 
-(g) any other matters relevant to the overall objectives of Government.
+(g) any other matters relevant to the overall objectives of Government. [Amended by P.L. 2026-67].
