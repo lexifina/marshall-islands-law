@@ -10,6 +10,8 @@
 
 (c) To serve as a general information and liaison center for senior citizens;
 
-(d) To monitor compliance of the provisions of this Act and to report to the Office of the Attorney-General, in consultation with the Secretary of Culture and Internal Affairs, any person violating this Act; and
+(d) To monitor compliance of the provisions of this Act and to report to the Office of the Attorney-General, in consultation with the Secretary of Culture and Internal Affairs, any person violating this Act;
 
-(e) Any other duties assigned by the Minister of Culture and Internal Affairs.
+(e) Any other duties assigned by the Minister of Culture and Internal Affairs; and
+
+(f) to issue Senior Citizen Identification Cards with a validity period of ten (10) years, to provide for renewal upon expiration, and to cancel or revoke such cards where misuse, fraud, or abuse is established. [Amended by P.L. 2026-65].
