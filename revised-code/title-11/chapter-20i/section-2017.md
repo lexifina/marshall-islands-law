@@ -6,7 +6,7 @@
 
 (3) The Advisory Committee shall not include any elected officials of the Republic.
 
-(4) The Advisory Committee shall consist of three members, consisting of a Chair and two regular members.
+(4) The Advisory Committee shall consist of up to five members, consisting of a Chair and four regular members.
 
 (5) The functions of the Advisory Committee shall be to:
 
@@ -29,3 +29,5 @@
 (8) The remuneration fee for the members shall be decided by the President unless a member works for the Government, including State- Owned Enterprises.
 
 (9) The committee shall establish its own Rules of Procedure.
+
+[Amended by P.L. 2026-72]
