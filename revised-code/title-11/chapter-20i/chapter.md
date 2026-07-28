@@ -6,7 +6,7 @@ CHAPTER 20 - MARSHALL ISLANDS RESILIENCE AND ADAPTATION
 
 AN ACT to create and provide the governance, management, legal, and financial provisions for a Marshall Islands Resilience and Adaptation Trust Fund.
 
-Commencement: December 25, 2022 Source: P.L. 2022-56
+Commencement: December 25, 2022 Source: P.L. 2022-56 P.L. 2026-72
 
 ## Parts
 
