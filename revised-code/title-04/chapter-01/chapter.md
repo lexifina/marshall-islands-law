@@ -6,7 +6,7 @@ CHAPTER 1 - LOCAL GOVERNMENTS
 
 AN ACT to provide for the implementation of Article IX, and Article XIII, Section 2 of the Constitution of the Marshall Islands by providing for the manner of operation of the system of local government.
 
-Commencement: 18 February, 1981 Source: M.I. Code (1975) Amended By: P. L. 1981-2 P. L. 1981-16 P. L. 1986-37 P. L. 1991-114 P. L. 1994-99 P. L. 2003- 80 P. L. 2006-67 P.L. 2013-12 P.L 2017-32
+Commencement: 18 February, 1981 Source: M.I. Code (1975) Amended By: P. L. 1981-2 P. L. 1981-16 P. L. 1986-37 P. L. 1991-114 P. L. 1994-99 P. L. 2003- 80 P. L. 2006-67 P.L. 2013-12 P.L 2017-32 P.L. 2022-48
 
 PART I - PRELIMINARY
 
