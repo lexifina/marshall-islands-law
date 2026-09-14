@@ -1,27 +1,29 @@
-# §78. Preemptive rights.
+# §78. Conversion of other entities to a limited liability company.
 
-(1) When shares are subject to preemptive rights. Except as otherwise provided in the articles of incorporation or in this section, in the event of:
+(1) As used in this section, the term, “other entity” means a corporation, trust or association or any other unincorporated business, including a partnership (whether general or limited) of the Marshall Islands.
 
-(a) the proposed issuance by the corporation of shares, whether or not of the same class as those previously held, which would adversely affect the voting rights or rights to current and liquidating dividends of such holders; or
+(2) Any other entity may convert to a domestic limited liability company by complying with subsection (8) of this section and filing in the office of the Registrar of Corporations in accordance with section 14 of this Act:
 
-(b) the proposed issuance by the corporation of securities convertible into or carrying an option to purchase shares referred to in subsection 1(a) of this section; or
+(a) a certificate of conversion to limited liability company that has been executed by one (1) or more authorized persons in accordance with section 12 of this Act; and
 
-(c) the granting by the corporation of any options or rights to purchase shares or securities referred to in subsections 1(a) or
+(b) a certificate of formation that complies with section 9 of this Act and has been executed by one (1) or more authorized persons in accordance with section 12 of this Act.
 
-(b) of this section, the holders of shares of any class shall have the right, during a reasonable time and on reasonable terms, to be determined by the board, to purchase such shares or other securities, as nearly as practicable, in such proportion as would, if such preemptive right were exercised, preserve the relative rights to current and liquidating dividends and voting rights of such holders and at a price or prices no less favorable than the price at which such shares. securities, options or rights are to be offered to other holders. The holders of shares entitled to preemptive right, and the number of shares for which they have a preemptive right, shall be determined by fixing a record date in accordance with section 68 of this Act.
+(3) The certificate of conversion to limited liability company shall state:
 
-(2) When shares are not subject to preemptive rights. Except as otherwise provided in the articles of incorporation, shareholders shall have no preemptive right to purchase:
+(a) the date on which the other entity was first created, formed or otherwise came into being;
 
-(a) shares or other securities issued to effect a merger or consolidation; or
+(a) the name of the other entity immediately prior to the filing of the certificate of conversion to limited liability company;
 
-(b) shares or other securities issued or optioned to directors, officers, or employees of the corporation as an incentive to service or continued service with the corporation pursuant to an authorization given by the shareholders, and by the vote of the holders of the shares entitled to exercise preemptive rights with respect to such shares; or
+(b) the name of the limited liability company as set forth in its certificate of formation filed in accordance with subsection (2) of this section; and
 
-(c) shares issued to satisfy conversion or option rights previously granted by the corporation; or
+(c) the future effective date or time (which shall be a date or time certain) of the conversion to a limited liability company if it is not to be effective upon the filing of the certificate of conversion to limited liability company and the certificate of formation.
 
-(d) treasury shares; or
+(4) Upon the filing in the office of the Registrar of Corporations of the certificate of conversion to limited liability company and the certificate of formation or upon the future effective date or time of the certificate of conversion to limited liability company and the certificate of formation, the other entity shall be converted into a domestic limited liability company and the limited liability company shall thereafter be subject to all of the provisions of this division, except that notwithstanding section 9 of this Act, the existence of the limited liability company shall be deemed to have commenced on the date the other entity commenced its existence.
 
-(e) shares or securities which are part of the shares or securities of the corporation authorized in the original articles of incorporation and are issued, sold or optioned within two (2) years from the date of filing such articles.
+(5) The conversion of any other entity into a domestic limited liability company shall not be deemed to affect any obligations or liabilities of the other entity incurred prior to its conversion to a domestic limited liability company or the personal liability of any person incurred prior to such conversion.
 
-(3) Notice to shareholders of rights. The holders of shares entitled to the preemptive right shall be given prompt notice setting forth the period within which and the terms and conditions upon which such shareholders may exercise their preemptive right. Such notice shall be given personally or by mail at least fifteen (15) days prior to the expiration of the period during which the right may be exercised.
+(6) When any conversion shall have become effective under this section, for all purposes of the laws of the Marshall Islands, all of the rights, privileges and powers of the other entity that has converted, and all property, real, personal and mixed, and all debts due to such other entity, as well as all other things and causes of action belonging to such other entity, shall be vested in the domestic limited liability company and shall thereafter be the property of the domestic limited liability company as they were of the other entity that has converted, and the title to any real property vested by deed or otherwise in such other entity shall not revert or be in any way impaired by reason of this division, but all rights of creditors and all liens upon any property of such entity shall be preserved unimpaired, and all debts, liabilities and duties of the other entity that has converted shall thenceforth attach to the domestic limited liability company and may be enforced against it to the same extent as if said debts, liabilities and duties had been incurred or contracted by it.
 
-(4) Exception. Except as otherwise provided in the articles of incorporation, this section does not apply to any corporation whose common shares are listed on a securities exchange or admitted for trading on an interdealer quotation system.[P.L. 1990-91, §7.15.][P.L. 2006-52.]
+(7) Unless otherwise agreed, the converting other entity shall not be required to wind up its affairs or pay its liabilities and distribute its assets, and the conversion shall not be deemed to constitute a dissolution of such other entity and shall constitute a continuation of the existence of the converting other entity in the form of a domestic limited liability company.
+
+(8) Prior to filing a certificate of conversion to limited liability company with the office ofthe Registrar of Corporations, the conversion shall be approved in the manner provided for by the document, instrument, agreement or other writing, as the case may be, governing the internal affairs of the other entity and the conduct of its business, and a limited liability company agreement shall be approved by the same authorization required to approve the conversion. [P.L. 2000-14, §78, adding new section; amended by P.L. 2000-19, §78.][Subsection(6) amended by P.L. 2005-29]

@@ -1,9 +1,9 @@
-# §50. Number of directors.
+# §50. Law governing.
 
-(1) Number required. The number of directors constituting the board of directors shall be one (1) or more. The number of directors of the corporation may be fixed by the bylaws, by the shareholders, or by action of the board under the specific provisions of a bylaw.
+(1) Subject to the Constitution and laws of the Republic of the Marshall Islands:
 
-(2) Increase or decrease. The number of directors may be increased or decreased by amendment of the bylaws, by the shareholders, or by action of the board under the specific provisions of a bylaw, subject to the following limitations:
+(a) the laws of the jurisdiction or country under which a foreign limited liability company is organized govern its organization and internal affairs and the liability of its members and managers;
 
-(a) if the board is authorized by the bylaws to change the number of directors, whether by amending the bylaws or by taking action under the specific provisions of a bylaw, such amendment or action shall require the vote of a majority of the entire board;
+(b) a foreign limited liability company may not be denied registration by reason of any difference between those laws and the laws of the Republic of the Marshall Islands and can function in the same fashion as a resident domestic limited liability company; and
 
-(b) no decrease shall shorten the term of any incumbent director.[P.L. 1990-91, §6.3.)
+(c) a foreign limited liability company shall be subject to section 5 of this Act. [P.L. 1996-14, §50.]
