@@ -4,4 +4,4 @@
 
 (2) The electoral instructions may make additional provision in relation to absentee voters, with respect to the conduct of elections. [P.L. 1983-25, §3, introducing new §59, which has been renumbered to as §160.]
 
-SUBDIVISION C - POSTAL VOTERS
+SUBDIVISION C - POSTAL AND CONFINED VOTERS

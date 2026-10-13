@@ -6,7 +6,7 @@ In this Division:
 
 (b) “absentee voter” means a person who, under Subdivision B of this Division, may vote at a special polling place;
 
-(c) “confined voter” means a person who, pursuant to section 161 may vote before the day of election due to prevention by illness or physical disability from attending a polling place in order to vote in an election;
+(c) “confined voter” means a person who, pursuant to section 161A may vote before the day of election due to prevention by illness or physical disability from attending a polling place in order to vote in an election;
 
 (d) “postal ballot paper” means an official ballot paper which, under Subdivision C, may be used outside polling places before the day of an election for the purpose of voting;
 
