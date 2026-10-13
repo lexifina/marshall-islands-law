@@ -24,4 +24,16 @@
 
 (d) enclose the ballot envelope and the affidavit in the covering reply envelope.
 
-(3) The covering reply envelope must be placed in the mail and be postmarked on or before the date of the election; provided, however, that in no event will a covering reply envelope that is received through the mail be accepted on or after fourteen (14) days after the date of the election. [P.L. 1983-25, §3, introducing new §59C which has been renumbered to §162; amended by P.L. 1992-9, §9.][§162(3) amended by P.L. 2016-28.][Amended by P.L.2021-31.]
+(3) The covering reply envelope must be:
+
+(a) placed in the mail and be postmarked; or
+
+(b)before the date of the election; provided, however, that in no event will a covering reply envelope that is received through the mail be accepted on or after fourteen (14) days after the date of the election.
+
+[P.L. 1983-25, §3, introducing new §59C which has been renumbered to §162; amended by P.L. 1992-9, §9.][§162(3) amended by P.L. 2016-28.][Amended by P.L.2021-31.][Amended by P.L. 2023- 80].
+
+# §162. Provision and use of mobile ballot papers.
+
+(1) Regulations may be made or instructions issued by the Chief Electoral Officer on any matter relating to the subject of mobile voting procedures, including but not limited to the applicability of the provisions included in SUBDIVISION B and DIVISON 5 of this Chapter.
+
+(2) Provision of mobile advanced voting services for confined voters will, as far as practicable, be administered, supervised, and controlled as though voting were taking place in a polling place, with necessary modifications to ensure the voter’s privacy in the home is respect and secrecy of the vote in maintained. [Inserted by P.L. 2023-80].

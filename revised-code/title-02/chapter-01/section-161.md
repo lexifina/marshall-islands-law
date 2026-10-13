@@ -1,4 +1,4 @@
-# §161. Application for postal ballot papers by confined voter.
+# §161. Application for postal ballot papers by postal voter.
 
 (1) A registered voter who:
 
@@ -14,9 +14,7 @@
 
 (1) if the applicant, who is usually resident of the Republic but will be outside of the Republic on the day of the election; or
 
-(2) if the applicant is prevented by illness or due to physical disability from attending a polling place in order to vote in an election, and will be within the Republic on the day of the election.
-
-(ii) postmarked fourteen (14) days before the election if the applicant resides outside of the Republic; provided, however, that in no event will an application for a postal ballot received through the mail be accepted on or after the date three days prior to the date of the election.
+(ii) fourteen (14) days before the election if the applicant resides outside of the Republic; provided, however, that in no event will an application for a postal ballot received through the mail be accepted on or after the date three days prior to the date of the election.
 
 (3) The application shall include:
 
