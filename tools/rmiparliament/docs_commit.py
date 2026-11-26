@@ -12,6 +12,9 @@ files = {
     'tools/rmiparliament/index.py': 'tools/index.py', 'tools/rmiparliament/fetch.py': 'tools/fetch.py',
     'tools/rmiparliament/parse.py': 'tools/parse.py', 'tools/rmiparliament/build.py': 'tools/build.py',
     'tools/rmiparliament/launch.py': 'tools/launch.py', 'tools/rmiparliament/docs_commit.py': 'tools/docs_commit.py',
+    'tools/rmiparliament/pl_index.py': 'tools/pl_index.py', 'tools/rmiparliament/fetch_pl.py': 'tools/fetch_pl.py',
+    'tools/rmiparliament/pl_build.py': 'tools/pl_build.py', 'tools/rmiparliament/caselaw_build.py': 'tools/caselaw_build.py',
+    'data/public-laws-index.json': 'pl_index.json',
 }
 when = int(datetime.fromisoformat('2026-11-26T12:00:00+12:00').timestamp())
 out = open(OUT, 'wb')

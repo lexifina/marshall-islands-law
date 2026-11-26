@@ -8,6 +8,7 @@ How the Marshall Islands law is laid out in this repository. Names are in Englis
 | `revised-code/` | The Marshall Islands Revised Code (MIRC): each principal Act in the title and chapter the Code gives it | `revised-code/title-NN/chapter-NN/chapter.md` (title, long title, commencement, source note, parts), `revised-code/title-NN/chapter-NN/section-NNN.md`, `.../endnotes.md` | `revised-code/title-31/chapter-01/section-001-02.md` (Criminal Code, 31 MIRC Ch. 1, §1.02) |
 | `acts/` | Principal Acts the Nitijela publishes without a MIRC title and chapter | `acts/<title>/chapter.md`, `acts/<title>/section-NNN.md` | `acts/rules-of-procedures-of-the-nitijela/` |
 | `subsidiary/` | Regulations and rules listed under their parent Act | `subsidiary/<legislation number>-<title>/text.md` or `section-NNN.md` | `subsidiary/2002-0001-anti-money-laundering-regulations-2002/` |
+| `public-laws/` | Public Laws as enacted (the Nitijela's Public Laws by year), one file per law, dated by the certificate printed with it or else the date the Nitijela's page gives the file | `public-laws/<year>/pl-<year>-<NNN>.md` | `public-laws/2002/pl-2002-049.md` |
 | `repealed/` | Acts the Nitijela lists as repealed, in the last text it publishes | `repealed/<legislation number>-<title>/...` | `repealed/1975-0008-emergencies-act-1979/` |
 | `catalogue/`, `treaties/`, `legal-system/` | The earlier WIPO Lex and Wikidata records (titles, dates and treaty actions, no text) | unchanged | `treaties/treaty-19793.md` |
 

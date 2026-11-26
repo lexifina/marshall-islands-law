@@ -12,7 +12,6 @@ Written at the law-text build of 2026-11-26, the day the Nitijela's legislation 
 
 Checked and not used:
 - PacLII (paclii.org/countries/mh.html) answers every request with a Cloudflare challenge page ("Just a moment..."). It was not got round.
-- The Public Laws by year (as enacted, 2000 to 2026) on rmiparliament.org are a later step: they would give the amending laws' certification days (see Limits).
 
 The site's robots.txt answered 502 on 2026-11-26. The PDFs were fetched with the user agent `LexifinaLawArchive/1.0`, at most three requests at a time, backing off on 5xx; 538 PDFs in about 12 minutes.
 
@@ -33,6 +32,10 @@ No OCR: a PDF without a text layer is listed below and not built.
 - Other principal Acts: 1 (Rules of Procedure of the Nitijela, 3 versions).
 - Subsidiary legislation with a text layer: 12.
 - Repealed Acts, in their last published text: 15.
+
+## Public Laws as enacted
+
+`tools/rmiparliament/pl_index.py` reads the Public Laws by year pages (2000 to 2026, 26 year pages with their `?start=` pages): 542 files. `fetch_pl.py` downloads them (501 PDFs; 41 links return an HTML page instead of a file). `pl_build.py` keeps the 80 with a text layer, one file per law under `public-laws/<year>/`, one commit each, credited to the law itself. Date (`In-force-basis:`): the certificate date printed with the law where found (12), else the date the Nitijela's page gives the file, which is its upload day (68). These commits were appended after the Revised Code's, so they are not in date order with it. 421 are scanned images and are not built (no OCR): 2000 15, 2001 26, 2002 2, 2003 32, 2006 10, 2007 18, 2008 9, 2010 13, 2012 2, 2013 14, 2014 7, 2015 17, 2016 17, 2017 24, 2018 46, 2019 14, 2020 9, 2021 12, 2022 16, 2023 37, 2024 18, 2025 38, 2026 25.
 
 ## Held (not built)
 
