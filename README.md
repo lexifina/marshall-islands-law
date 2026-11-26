@@ -9,7 +9,7 @@ The law of the Marshall Islands as a git history: one file per section, one comm
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the Marshall Islands' national law, which global-law reads at `marshall-islands/national/acts/`.
 
-**What is in it now:** the Constitution as amended (3 published versions), the Revised Code (303 Acts in 51 titles, 496 versions), 12 regulations, 15 repealed Acts in their last text, and 80 Public Laws as enacted, all from the Nitijela's own PDFs; layout in [STRUCTURE.md](STRUCTURE.md), sources and held items in [REPRODUCE.md](REPRODUCE.md). Alongside, [`catalogue/`](catalogue/README.md) lists 6 laws as WIPO Lex records them (title, subject, date and link), among them the Constitution and the Business Corporations Act; [`treaties/`](treaties/README.md) records the Marshall Islands' part in 27 treaties WIPO Lex tracks, 26 of them ratified, acceded to or similar and one only signed, from 1988 to 2025; and [`legal-system/`](legal-system/README.md) holds five pages of facts on the legal system (constitution, legislature, courts, official languages, sources). [`data/laws.csv`](data/laws.csv) lists every dated entry.
+**What is in it now:** the Constitution as amended (3 published versions), the Revised Code (303 Acts in 51 titles, 496 versions), 15 repealed Acts in their last text and 80 Public Laws as enacted, all from the Nitijela's own PDFs; 38 more Public Laws as enacted (1983 to 2024) and 24 regulations, partly from FAOLEX and the Judiciary's site; the court rules (15 editions) and two local government constitutions from the Judiciary; layout in [STRUCTURE.md](STRUCTURE.md), sources and held items in [REPRODUCE.md](REPRODUCE.md). Alongside, [`catalogue/`](catalogue/README.md) lists 6 laws as WIPO Lex records them (title, subject, date and link), among them the Constitution and the Business Corporations Act; [`treaties/`](treaties/README.md) records the Marshall Islands' part in 27 treaties WIPO Lex tracks, 26 of them ratified, acceded to or similar and one only signed, from 1988 to 2025; and [`legal-system/`](legal-system/README.md) holds five pages of facts on the legal system (constitution, legislature, courts, official languages, sources). [`data/laws.csv`](data/laws.csv) lists every dated entry.
 
 **Source and terms.** The Nitijela's Office of the Legislative Counsel publishes the Marshall Islands Revised Code at [rmiparliament.org](https://rmiparliament.org/cms/), with this rights statement: "Legislation can be downloaded and printed for private use. Any commercial entity is required to obtain permission to reuse the data from the Marshall Islands Attorney General's Chambers." The text is reproduced unaltered and free of charge; Lexifina's decision on these terms is in [REPRODUCE.md](REPRODUCE.md).
 
@@ -53,6 +53,8 @@ Each commit is dated at noon, Pacific/Majuro, on the day recorded for the entry,
 
 - an Act not yet amended, by its commencement; a consolidation that includes amendments, by the day the Office of the Legislative Counsel produced it (its PDF's creation date), credited to the newest Public Law it cites that the version before did not (details in [STRUCTURE.md](STRUCTURE.md));
 
+- a Public Law, regulation or court rule added from FAOLEX or the Judiciary, by the date FAOLEX records for the text, the commencement in the Nitijela's acts-by-year list, the date printed in it, or the yymmdd date on the Judiciary's file name, in that order; items with none of these are held;
+
 - a treaty, by the Marshall Islands' own action: its ratification, accession or similar instrument, else the treaty's entry into force for it, else its signature (only the WIPO Treaty on Intellectual Property, Genetic Resources and Associated Traditional Knowledge, signed on 24 May 2024);
 - a law, by the date WIPO Lex records (promulgation, entry into force, commencement or adoption, in that order); its "January 1" dates are placeholders, not known days: two laws dated 1 January 1970 and one 1 January 1990;
 - the Unfair Business Practices Act, for which WIPO Lex records no date, and the legal-system pages, by 30 October 2026, the day they were read.
@@ -70,8 +72,9 @@ Each entry is credited to a key naming its record, with an e-mail address that c
 
 - **Exact days of amendments.** The Nitijela does not print when each amending law came into force, so a consolidation is dated by the day it was produced (`In-force-basis: reprint-date`); the amendment took effect on or before that day.
 - **History before the Nitijela's first published version.** Each Act starts at the oldest consolidation the site publishes, which already includes earlier amendments.
-- **Two Acts and 13 regulations.** The Limited Liability Company Act 1996 PDFs answer 404, and 13 regulations are scanned images without a text layer (not OCR'd); listed in REPRODUCE.md.
-- **Most Public Laws as enacted.** [`public-laws/`](public-laws/) holds the 80 the Nitijela publishes with a text layer (2002 to 2020); 421 are scanned images (not OCR'd) and 41 links give no file. Case law is in a separate repository.
+- **Two Acts and some regulations.** The Limited Liability Company Act 1996 PDFs answer 404; regulations that exist only as scanned images (not OCR'd) or carry no date are listed in REPRODUCE.md.
+- **Most Public Laws as enacted.** [`public-laws/`](public-laws/) holds the 80 the Nitijela publishes with a text layer (2002 to 2020) and 38 FAOLEX copies; the rest are scanned images (not OCR'd) or links that give no file. Case law is in a separate repository.
+- **Most local government constitutions.** The Judiciary's copies are scans whose text layer carries no adoption date; only Ailuk and Kili/Bikini/Ejit are dated and built.
 - **Treaties outside WIPO Lex's list**, and the reservations and declarations made on those in it.
 
 ## Sources
@@ -79,12 +82,14 @@ Each entry is credited to a key naming its record, with an e-mail address that c
 | Source | Kind | Past versions | Notes |
 | --- | --- | --- | --- |
 | [Nitijela legislation](https://rmiparliament.org/cms/legislation/acts-of-nitijela/by-title.html) (Office of the Legislative Counsel) | Constitution, Revised Code, regulations, repealed Acts | yes, each Act's published versions | PDFs with a text layer; read on 26 November 2026 |
+| [RMI Judiciary](https://rmicourts.org/selected-regulations/) | Court rules and orders; secondary copies of regulations and local government constitutions | yes, where editions differ | PDFs with a text layer; read on 26 November 2026 |
+| [FAOLEX](https://faolex.fao.org/) (Food and Agriculture Organization) | Secondary copies of Public Laws as enacted and regulations | no | PDFs, many with the publisher's OCR layer; read on 26 November 2026 |
 | [WIPO Lex](https://www.wipo.int/wipolex/en/members/profile/MH) (World Intellectual Property Organization) | Catalogue of laws; treaty actions | no, one record per law or treaty | Title, subject, dates and link; no text; read on 30 October 2026 |
 | [Wikidata](https://www.wikidata.org/) | Legal system: legislature, courts, official languages | no | Open facts; read on 30 October 2026 |
 
 ## Licence
 
-See [`LICENSE`](LICENSE). The law text is the Nitijela's, reproduced unaltered under its terms (see REPRODUCE.md). From WIPO Lex and Wikidata only facts are copied: WIPO Lex content is published under CC BY 4.0 and credited to WIPO, which does not endorse this repository; Wikidata's facts are CC0. The history, commit messages, tables and tools are CC0 1.0.
+See [`LICENSE`](LICENSE). The law text is the Nitijela's, reproduced unaltered under its terms (see REPRODUCE.md); copies taken from FAOLEX and the Judiciary's site say so in a `Source-status:` trailer, and FAOLEX is credited as its terms ask. From WIPO Lex and Wikidata only facts are copied: WIPO Lex content is published under CC BY 4.0 and credited to WIPO, which does not endorse this repository; Wikidata's facts are CC0. The history, commit messages, tables and tools are CC0 1.0.
 
 No AI model wrote, translated or corrected legal text, and none runs when the history is built; the scripts were written by an AI model (see [`REPRODUCE.md`](REPRODUCE.md)).
 
