@@ -10,9 +10,6 @@ Written at the law-text build of 2026-11-26, the day the Nitijela's legislation 
 | WIPO Lex member profile (earlier catalogue and treaty records) | <https://www.wipo.int/wipolex/en/members/profile/MH> | 2026-10-30 | CC BY 4.0; facts only |
 | Wikidata (legal-system pages) | <https://www.wikidata.org/> | 2026-10-30 | CC0 |
 
-Checked and not used:
-- The Public Laws by year (as enacted, 2000 to 2026) on rmiparliament.org are a later step: they would give the amending laws' certification days (see Limits).
-
 538 PDFs in about 12 minutes.
 
 ## Lexifina's decision on the terms
@@ -32,6 +29,10 @@ No OCR: a PDF without a text layer is listed below and not built.
 - Other principal Acts: 1 (Rules of Procedure of the Nitijela, 3 versions).
 - Subsidiary legislation with a text layer: 12.
 - Repealed Acts, in their last published text: 15.
+
+## Public Laws as enacted
+
+`tools/rmiparliament/pl_index.py` reads the Public Laws by year pages (2000 to 2026, 26 year pages with their `?start=` pages): 542 files. `fetch_pl.py` downloads them (501 PDFs; 41 links return an HTML page instead of a file). `pl_build.py` keeps the 80 with a text layer, one file per law under `public-laws/<year>/`, one commit each, credited to the law itself. Date (`In-force-basis:`): the certificate date printed with the law where found (12), else the date the Nitijela's page gives the file, which is its upload day (68). These commits were appended after the Revised Code's, so they are not in date order with it. 421 are scanned images and are not built (no OCR): 2000 15, 2001 26, 2002 2, 2003 32, 2006 10, 2007 18, 2008 9, 2010 13, 2012 2, 2013 14, 2014 7, 2015 17, 2016 17, 2017 24, 2018 46, 2019 14, 2020 9, 2021 12, 2022 16, 2023 37, 2024 18, 2025 38, 2026 25.
 
 ## Held (not built)
 

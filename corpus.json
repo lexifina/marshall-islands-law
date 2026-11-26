@@ -12,7 +12,8 @@
   "in_force_trailer": "In-force",
   "baseline_trailer": "Consolidated",
   "has_future_branch": false,
-  "laws": {"constitution": 1, "revised_code": 303, "other_acts": 1, "subsidiary": 12, "repealed": 15},
+  "laws": {"constitution": 1, "revised_code": 303, "other_acts": 1, "subsidiary": 12, "repealed": 15,
+    "public_laws_as_enacted": 80},
   "dates": {
     "commit": "commencement of an unamended Act; else the consolidation's production day (In-force-basis trailer)",
     "baseline_trailer": "Consolidated",
