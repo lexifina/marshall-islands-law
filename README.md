@@ -5,22 +5,24 @@
 <img alt="Marshall Islands law in this repository: what it holds, changes by the year they took effect, completeness against the official sources, and the correctness of what is held" src="data/effort-light.svg" width="880">
 </picture>
 
-The law of the Marshall Islands as a git history, so far as a record of its laws and treaties without their text: one file per law or treaty, one commit per entry on the day recorded for it, and a key naming the record as the commit's author. `git log` lists every entry with its day; picking a date gives what the record held that day.
+The law of the Marshall Islands as a git history: one file per section, one commit per published version of each Act, and the amending law as the commit's author. `git blame` names the law behind each paragraph; `git log` lists every change; picking a date gives the text as published that day.
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the Marshall Islands' national law, which global-law reads at `marshall-islands/national/acts/`.
 
-**What is in it now:** no law text. [`catalogue/`](catalogue/README.md) lists 6 laws as WIPO Lex records them (title, subject, date and link), among them the Constitution and the Business Corporations Act; [`treaties/`](treaties/README.md) records the Marshall Islands' part in 27 treaties WIPO Lex tracks, 26 of them ratified, acceded to or similar and one only signed, from 1988 to 2025; and [`legal-system/`](legal-system/README.md) holds five pages of facts on the legal system (constitution, legislature, courts, official languages, sources). [`data/laws.csv`](data/laws.csv) lists every dated entry.
+**What is in it now:** the Constitution as amended (3 published versions), the Revised Code (303 Acts in 51 titles, 496 versions), 12 regulations, and 15 repealed Acts in their last text, all from the Nitijela's own PDFs; layout in [STRUCTURE.md](STRUCTURE.md), sources and held items in [REPRODUCE.md](REPRODUCE.md). Alongside, [`catalogue/`](catalogue/README.md) lists 6 laws as WIPO Lex records them (title, subject, date and link), among them the Constitution and the Business Corporations Act; [`treaties/`](treaties/README.md) records the Marshall Islands' part in 27 treaties WIPO Lex tracks, 26 of them ratified, acceded to or similar and one only signed, from 1988 to 2025; and [`legal-system/`](legal-system/README.md) holds five pages of facts on the legal system (constitution, legislature, courts, official languages, sources). [`data/laws.csv`](data/laws.csv) lists every dated entry.
 
-**Why there is no law text.** The Nitijela's Office of the Legislative Counsel publishes the Marshall Islands Revised Code at [rmiparliament.org](https://rmiparliament.org/cms/), with this rights statement: "Legislation can be downloaded and printed for private use. Any commercial entity is required to obtain permission to reuse the data from the Marshall Islands Attorney General's Chambers." Lexifina is a commercial entity, so only facts are taken until that permission is given.
+**Source and terms.** The Nitijela's Office of the Legislative Counsel publishes the Marshall Islands Revised Code at [rmiparliament.org](https://rmiparliament.org/cms/), with this rights statement: "Legislation can be downloaded and printed for private use. Any commercial entity is required to obtain permission to reuse the data from the Marshall Islands Attorney General's Chambers." The text is reproduced unaltered and free of charge; Lexifina's decision on these terms is in [REPRODUCE.md](REPRODUCE.md).
 
-Each entry is one file, named by its WIPO Lex record number: `catalogue/law-08131.md` is WIPO Lex's record of the Constitution of the Marshall Islands, `catalogue/law-11363.md` that of the Unauthorized Copies of Recorded Materials Act 1991, and `treaties/treaty-19793.md` the Paris Agreement.
+Each section is one file: `constitution/article-02/section-04.md` is Article II, Section 4 of the Constitution (Due Process and Fair Trial), and `revised-code/title-31/chapter-01/section-001-02.md` is §1.02 of the Criminal Code (31 MIRC Ch. 1). Each WIPO Lex record is one file, named by its record number: `catalogue/law-08131.md` is WIPO Lex's record of the Constitution of the Marshall Islands, `catalogue/law-11363.md` that of the Unauthorized Copies of Recorded Materials Act 1991, and `treaties/treaty-19793.md` the Paris Agreement.
 
-The record is in English, as WIPO Lex and Wikidata print it; the Revised Code itself is published in English.
+The law is in English, as the Nitijela publishes it.
 
 ## Questions as git commands
 
 | Question | Command |
 | --- | --- |
+| Every published version of the Constitution, and who made each change | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- constitution` |
+| Which law wrote each paragraph of the Criminal Code's §1.02 | `git blame revised-code/title-31/chapter-01/section-001-02.md` |
 | What has the Marshall Islands ratified or joined, and on what day? | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- treaties ':!*/README.md'` |
 | The record of one treaty (the Paris Agreement) and the commit that added it | `git log -p -- treaties/treaty-19793.md` |
 | Each law in the catalogue, under the date WIPO Lex records for it | `git log --reverse --format="%(trailers:key=In-force,valueonly,separator=)" --name-only -- 'catalogue/law-*'` |
@@ -49,6 +51,8 @@ Opened in Claude Code, Cursor, VS Code or Codex, the clone also starts a local M
 
 Each commit is dated at noon, Pacific/Majuro, on the day recorded for the entry, and carries it in its `In-force:` trailer:
 
+- an Act not yet amended, by its commencement; a consolidation that includes amendments, by the day the Office of the Legislative Counsel produced it (its PDF's creation date), credited to the newest Public Law it cites that the version before did not (details in [STRUCTURE.md](STRUCTURE.md));
+
 - a treaty, by the Marshall Islands' own action: its ratification, accession or similar instrument, else the treaty's entry into force for it, else its signature (only the WIPO Treaty on Intellectual Property, Genetic Resources and Associated Traditional Knowledge, signed on 24 May 2024);
 - a law, by the date WIPO Lex records (promulgation, entry into force, commencement or adoption, in that order); its "January 1" dates are placeholders, not known days: two laws dated 1 January 1970 and one 1 January 1990;
 - the Unfair Business Practices Act, for which WIPO Lex records no date, and the legal-system pages, by 30 October 2026, the day they were read.
@@ -64,21 +68,23 @@ Each entry is credited to a key naming its record, with an e-mail address that c
 
 ## What it does not show
 
-- **Any law or treaty text.** The Nitijela's site lists 306 principal acts of the Revised Code; none is here until the Attorney General's Chambers permits reuse.
-- **Most laws.** Only the six WIPO Lex records, a collection centred on intellectual property; no other act, no regulations and no case law.
-- **The Constitution's amendments.** The record dates the Constitution 1 May 1979, as WIPO Lex does, and does not follow later changes.
+- **Exact days of amendments.** The Nitijela does not print when each amending law came into force, so a consolidation is dated by the day it was produced (`In-force-basis: reprint-date`); the amendment took effect on or before that day.
+- **History before the Nitijela's first published version.** Each Act starts at the oldest consolidation the site publishes, which already includes earlier amendments.
+- **Two Acts and 13 regulations.** The Limited Liability Company Act 1996 PDFs answer 404, and 13 regulations are scanned images without a text layer (not OCR'd); listed in REPRODUCE.md.
+- **Public Laws as enacted, and case law.** Not yet here.
 - **Treaties outside WIPO Lex's list**, and the reservations and declarations made on those in it.
 
 ## Sources
 
 | Source | Kind | Past versions | Notes |
 | --- | --- | --- | --- |
+| [Nitijela legislation](https://rmiparliament.org/cms/legislation/acts-of-nitijela/by-title.html) (Office of the Legislative Counsel) | Constitution, Revised Code, regulations, repealed Acts | yes, each Act's published versions | PDFs with a text layer; read on 26 November 2026 |
 | [WIPO Lex](https://www.wipo.int/wipolex/en/members/profile/MH) (World Intellectual Property Organization) | Catalogue of laws; treaty actions | no, one record per law or treaty | Title, subject, dates and link; no text; read on 30 October 2026 |
 | [Wikidata](https://www.wikidata.org/) | Legal system: legislature, courts, official languages | no | Open facts; read on 30 October 2026 |
 
 ## Licence
 
-See [`LICENSE`](LICENSE). Only facts are copied (titles, numbers, dates, links), and no text of any law or treaty: WIPO Lex content is published under CC BY 4.0 and credited to WIPO, which does not endorse this repository; Wikidata's facts are CC0. The history, commit messages, tables and tools are CC0 1.0.
+See [`LICENSE`](LICENSE). The law text is the Nitijela's, reproduced unaltered under its terms (see REPRODUCE.md). From WIPO Lex and Wikidata only facts are copied: WIPO Lex content is published under CC BY 4.0 and credited to WIPO, which does not endorse this repository; Wikidata's facts are CC0. The history, commit messages, tables and tools are CC0 1.0.
 
 No AI model wrote, translated or corrected legal text, and none runs when the history is built; the scripts were written by an AI model (see [`REPRODUCE.md`](REPRODUCE.md)).
 

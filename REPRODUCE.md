@@ -1,72 +1,56 @@
 # How this repository was made (Marshall Islands)
 
-This file is written by the build on 2026-10-30, the day the source data was retrieved.
+Written at the law-text build of 2026-11-26, the day the Nitijela's legislation was read.
 
 ## Sources
 
-| Source | Address | Retrieved | Licence |
+| Source | Address | Retrieved | Terms |
 | --- | --- | --- | --- |
-| WIPO Lex member profile | <https://www.wipo.int/wipolex/en/members/profile/MH> | 2026-10-30 | WIPO content: CC BY 4.0 (https://www.wipo.int/web/terms-of-use); only facts copied |
-| Wikidata | <https://www.wikidata.org/> | 2026-10-30 | CC0 |
+| Nitijela of the Republic of the Marshall Islands, Office of the Legislative Counsel: Acts of the Nitijela by title, repealed Acts, and each Act's version PDFs | <https://rmiparliament.org/cms/legislation/acts-of-nitijela/by-title.html>, <https://rmiparliament.org/cms/legislation/repealed.html> | 2026-11-26 | "Legislation can be downloaded and printed for private use. Any commercial entity is required to obtain permission to reuse the data from the Marshall Islands Attorney General's Chambers." (page metadata `rights`) |
+| WIPO Lex member profile (earlier catalogue and treaty records) | <https://www.wipo.int/wipolex/en/members/profile/MH> | 2026-10-30 | CC BY 4.0; facts only |
+| Wikidata (legal-system pages) | <https://www.wikidata.org/> | 2026-10-30 | CC0 |
 
-Every word of law in this repository comes from these sources. Lexifina reads them and records each act's dated versions, and the laws that made each change, in one corpus file. This repository is built from that file.
+Checked and not used:
+- PacLII (paclii.org/countries/mh.html) answers every request with a Cloudflare challenge page ("Just a moment..."). It was not got round.
+- The Public Laws by year (as enacted, 2000 to 2026) on rmiparliament.org are a later step: they would give the amending laws' certification days (see Limits).
+
+The site's robots.txt answered 502 on 2026-11-26. The PDFs were fetched with the user agent `LexifinaLawArchive/1.0`, at most three requests at a time, backing off on 5xx; 538 PDFs in about 12 minutes.
+
+## Lexifina's decision on the terms
+
+The Nitijela's rights statement allows download for private use and asks commercial entities for permission to reuse. Under Lexifina's rule for official sources whose terms only restrict commercial use (2026-11-18), the text is taken: this repository is public and free, the text is kept as published, and every commit names its source PDF. The earlier version of this repository held metadata only for this reason; that hold is lifted. If the Attorney General's Chambers objects, the text will be withdrawn.
+
+## How the text is read
+
+`tools/fetch.py` reads the listings into `index.json` (each Act's legislation number, title, commencement, category, every version PDF, and child entries) and downloads every PDF. `tools/parse.py` reads each PDF's text layer with PyMuPDF: it drops the running header and footer (above 80 pt and below 728 pt), the Code's seal, and the arrangement of sections; it starts a section at each bold `§N.` heading and a paragraph at each subsection marker or vertical gap. `tools/build.py` writes one file per section and one commit per version with `git fast-import`, appended to the existing history.
+
+No OCR: a PDF without a text layer is listed below and not built.
 
 ## What is in it
 
-| Act | Title | Versions | Span |
-| --- | --- | ---: | --- |
-| `treaties` | Treaty actions of Marshall Islands recorded by WIPO Lex (facts only; no treaty text) | 22 | 1988-03-18 to 2025-03-12 |
-| `catalogue` | Catalogue of laws of Marshall Islands recorded by WIPO Lex (title, date, link only; no law text) | 5 | 1970-01-01 to 2026-10-30 |
-| `legal-system` | Legal system of Marshall Islands: open facts (Wikidata, WIPO Lex) | 1 | 2026-10-30 to 2026-10-30 |
+- Constitution: 3 versions (reprints of 2021-11-04, 2024-12-10 and 2025-08-19; the last records the referendum of 25 April 2025).
+- Revised Code: 303 Acts in 51 titles, 496 versions.
+- Other principal Acts: 1 (Rules of Procedure of the Nitijela, 3 versions).
+- Subsidiary legislation with a text layer: 12.
+- Repealed Acts, in their last published text: 15.
 
-The build made 33 commits:
+## Held (not built)
 
-| Commits | Kind |
-| ---: | --- |
-| 3 | first version of an act |
-| 30 | one law on its in-force day |
-| 0 | changes no amendment note explains, credited to the publisher |
-
-Other counts:
-- 0 commits on the branch `future`: laws not yet in force on 2026-10-30.
-- 0 commits dated 1 January 1970: in force before 1970, with the real day in their `In-force` trailer.
-- 32 laws in the record.
-- 60 tags.
+- No text layer (image-only PDFs; OCR not used): Earthmoving Regulations 1989; Solid Waste Regulations 1989; Election and Referenda Regulations 1993; Marshall Islands Fisheries Regulations 1998; Citizenship Regulations 2002; Sustainable Development Regulations 2006; Social Security Rule No. 2010-01; Sea Cucumber Regulations 2012; Aquarium Fishery Regulation 2015; Economic Substance Regulations 2018; Fish Harvest Regulations 2020; Anti-Money Laundering Regulations (Revised 2023); Decentralized Autonomous Organization Regulations 2024.
+- Not found (the site's links answer 404): Limited Liability Company Act of 1996, versions 1 to 4 (`1990-0091`); Sale of Tobacco to Minors Act 1966 (in-force listing `1966-013`; its repealed entry is built).
 
 ## Dates
 
-Each commit is dated at noon (Pacific/Majuro) on the day the change took effect. The other dates, enacted and published, are trailers.
+See [STRUCTURE.md](STRUCTURE.md). In short: an Act not yet amended is dated by its commencement; a consolidation that includes amendments is dated by the day the Office of the Legislative Counsel produced it (the PDF's creation date), because the Nitijela does not print when each amendment came into force. Commits are at noon, Pacific/Majuro.
 
-When a law gives no date of its own, the default rule applies: This repository holds metadata only, no law text. Each treaty is dated by the party's own action (ratification, accession or similar instrument; failing that its entry into force for the party, then signature); each catalogue entry by the date WIPO Lex records for the law. https://www.wipo.int/wipolex/en/members/profile/MH
+## Limits
 
-## How the history is built
-
-`tools/build.py` turns the corpus into this history in one pass: one commit per law, on the day it took effect. The same corpus always gives the same commit hashes. `tools/check_repo.py` reads every version back from git and compares it with the corpus. `tools/on.py` shows the law as it stood on any date. The corpus format is described in `tools/SCHEMA.md`.
-
-- Corpus: sha256 `abb88d9a7f5251edc72cd43b24c766888b68416e66a564eae7c4af09444d01cf` (47071 bytes).
-- Builder blob hashes (`git hash-object`): `build.py` `a4faa25af85facb64b956b372f6b528aafdd7ec1`, `check.py` `3e59cb6f05eccb94a9ec14431a7f6781221e83ef`, `on.py` `644a6c0857fbcc72562032b58d57aa113fee0641`.
-- Python 3.12.10; git version 2.46.0.windows.1.
-
-## Checks
-
-Not yet run for this build.
-
-No second build of this corpus has been compared yet.
-
-## Decisions made by hand
-
-- Metadata only, no law text: the Nitijela's site states rights that need permission for reuse, so no legal text is published here.
-- Treaty versions are dated by the party's instrument date (ratification, accession or similar), else its entry-into-force date for the party, else signature; treaties with none of these are left out.
-- Catalogue entries use the date WIPO Lex records (promulgation, entry into force, commencement or adoption, in that order); WIPO Lex gives some laws only "January 1" of a year, which is a placeholder, not a known date; a law with no date is added on the retrieval date.
-- No treaty or law text is included: titles, dates, administering organisation and links only.
+- The amending laws' own commencement days are not stated, so amendments are dated by their reprint, which can be later than the day they took effect.
+- A consolidation that picked up several amending laws at once is credited to the newest (`Kind: several-acts`, others in `Candidate:`).
+- The first published version of an amended Act already includes earlier amendments; it is credited to the newest law it cites.
+- The PDFs' text layer splits some words ("am ended", "GOVERNM ENT"); the text is kept as the layer gives it.
+- Tables and schedules are flattened to paragraphs.
 
 ## What AI did and did not do
 
-The scripts that read the sources and build this repository were written by Claude Code running Claude Opus 5.5 (`claude-opus-5-5`) under Lexifina's direction.
-
-No model wrote, translated or corrected legal text. No model runs at build time. Every word of law in this repository comes from the official sources above.
-
-The commit messages are written by `build.py` from the source data.
-
-Model use at data-build time:
-- none
+No model wrote, translated or corrected legal text, and none runs at build time. The scripts are in [`tools/rmiparliament/`](tools/rmiparliament/).
