@@ -30,7 +30,7 @@ No OCR: a PDF without a text layer is listed below and not built.
 - Constitution: 3 versions (reprints of 2021-11-04, 2024-12-10 and 2025-08-19; the last records the referendum of 25 April 2025).
 - Revised Code: 303 Acts in 51 titles, 496 versions.
 - Other principal Acts: 1 (Rules of Procedure of the Nitijela, 3 versions).
-- Subsidiary legislation with a text layer: 12.
+- Subsidiary legislation with a text layer: 12, of which 11 remain (the Anti-Money Laundering Regulations 2002 were removed by a correction; see Held).
 - Repealed Acts, in their last published text: 15.
 
 ## Public Laws as enacted
@@ -52,6 +52,7 @@ PacLII, CommonLII and WorldLII answer 403 behind Cloudflare and were not used.
 ## Held (not built)
 
 - No text layer (image-only PDFs; OCR not used): Earthmoving Regulations 1989; Solid Waste Regulations 1989; Election and Referenda Regulations 1993; Marshall Islands Fisheries Regulations 1998; Citizenship Regulations 2002; Sustainable Development Regulations 2006; Social Security Rule No. 2010-01; Sea Cucumber Regulations 2012; Aquarium Fishery Regulation 2015; Economic Substance Regulations 2018; Fish Harvest Regulations 2020; Anti-Money Laundering Regulations (Revised 2023); Decentralized Autonomous Organization Regulations 2024. Since built from secondary copies (second pass): Solid Waste Regulations 1989, Earthmoving Regulations (1994 text), Marshall Islands Fisheries Regulations 1998, Sea Cucumber Regulations 2012.
+- No reliable date: Anti-Money Laundering Regulations 2002 (`2002-0001`). The Nitijela's consolidation (adds CFT and FATF measures after 2002) prints no date, the listing gives no commencement, and its PDF is a Word file titled "FIRST DRAFT" created 2010-09-16. It was first committed under our retrieval day and then removed by a `Kind: correction` commit.
 - Not found (the site's links answer 404): Limited Liability Company Act of 1996, versions 1 to 4 (`1990-0091`); Sale of Tobacco to Minors Act 1966 (in-force listing `1966-013`; its repealed entry is built).
 
 ## Dates
