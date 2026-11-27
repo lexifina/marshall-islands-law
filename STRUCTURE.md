@@ -4,7 +4,7 @@ How the Marshall Islands law is laid out in this repository. Names are in Englis
 
 | Folder | What it holds | Path pattern | Example |
 | --- | --- | --- | --- |
-| `constitution/` | The Constitution of the Republic of the Marshall Islands, as amended | `constitution/preamble.md`, `constitution/article-NN/article.md`, `constitution/article-NN/section-NN.md`, `constitution/amendments.md` | `constitution/article-02/section-04.md` (Bill of Rights, Due Process and Fair Trial) |
+| `constitution/` | The Constitution of the Republic of the Marshall Islands, as amended | `constitution/preamble.md`, `constitution/article-NN/article.md`, `constitution/article-NN/section-NN.md`, `constitution/amendments.md`; the Marshallese text as adopted in 1979: `constitution/marshallese/constitution-1979.md` | `constitution/article-02/section-04.md` (Bill of Rights, Due Process and Fair Trial) |
 | `revised-code/` | The Marshall Islands Revised Code (MIRC): each principal Act in the title and chapter the Code gives it | `revised-code/title-NN/chapter-NN/chapter.md` (title, long title, commencement, source note, parts), `revised-code/title-NN/chapter-NN/section-NNN.md`, `.../endnotes.md` | `revised-code/title-31/chapter-01/section-001-02.md` (Criminal Code, 31 MIRC Ch. 1, §1.02) |
 | `acts/` | Principal Acts the Nitijela publishes without a MIRC title and chapter | `acts/<title>/chapter.md`, `acts/<title>/section-NNN.md` | `acts/rules-of-procedures-of-the-nitijela/` |
 | `subsidiary/` | Regulations and rules listed under their parent Act | `subsidiary/<legislation number>-<title>/text.md` or `section-NNN.md` | `subsidiary/2002-0001-anti-money-laundering-regulations-2002/` |

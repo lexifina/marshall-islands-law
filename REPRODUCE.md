@@ -9,6 +9,7 @@ Written at the law-text build of 2026-11-26, the day the Nitijela's legislation 
 | Nitijela of the Republic of the Marshall Islands, Office of the Legislative Counsel: Acts of the Nitijela by title, repealed Acts, and each Act's version PDFs | <https://rmiparliament.org/cms/legislation/acts-of-nitijela/by-title.html>, <https://rmiparliament.org/cms/legislation/repealed.html> | 2026-11-26 | "Legislation can be downloaded and printed for private use. Any commercial entity is required to obtain permission to reuse the data from the Marshall Islands Attorney General's Chambers." (page metadata `rights`) |
 | WIPO Lex member profile (earlier catalogue and treaty records) | <https://www.wipo.int/wipolex/en/members/profile/MH> | 2026-10-30 | CC BY 4.0; facts only |
 | Wikidata (legal-system pages) | <https://www.wikidata.org/> | 2026-10-30 | CC0 |
+| Internet Archive (Wayback Machine) captures of Nitijela and Judiciary files the live sites no longer serve | <https://web.archive.org/> | 2026-11-27 | the publisher's own terms apply to the text; each commit names its capture |
 
 Checked and not used:
 - PacLII (paclii.org/countries/mh.html) answers every request with a Cloudflare challenge page ("Just a moment..."). It was not got round.
@@ -49,6 +50,15 @@ Scripts in [`tools/second-pass/`](tools/second-pass/); one request at a time per
 
 PacLII, CommonLII and WorldLII answer 403 behind Cloudflare and were not used.
 
+## Third pass (2026-11-27): files the sites no longer link
+
+Scripts in [`tools/third-pass/`](tools/third-pass/): `fetch3.py` takes a list of file addresses from the Internet Archive's index of rmiparliament.org and rmicourts.org, tries the live site first (one request at a time, about a second apart) and uses the Archive's capture only where the live site answers 404 (`Source-status: secondary copy (Internet Archive capture ...)`); `build3.py` writes the commits.
+
+- Nitijela files no longer listed: 109 amending Acts, 161 Public Laws in the site's old download area, 25 regulations and 20 principal Acts; 302 still answered on rmiparliament.org, 11 came from the Archive. Most are scans without a text layer (257, not built) or consolidations of a principal Act already in `revised-code/` (24). Built: 1 amending Act and 1 Public Law as enacted, dated by the Nitijela's acts-by-year list.
+- Public Laws and regulations the Judiciary once posted (29 files): built 3 Public Laws as enacted (dated by the acts-by-year list, else the certification date printed in them) and the Prisoner Release Regulations 1993 (date printed in them). Undated: the Protected Areas Network Regulations 2020 and the Anti-Money Laundering Regulations in their 2002, 2010 and 2018 copies (the 2018 file name says approved 16 May 2018, the text says revised 16 May 2019), held.
+- The Constitution as adopted in 1979, in Marshallese, from the Judiciary's scan of the typed original (its own text layer, `Text-source: publisher OCR`, not corrected): `constitution/marshallese/constitution-1979.md`, dated 1 May 1979, the day its closing section sets.
+- Not used: the Maritime Administrator's Maritime Regulations (MI-108), published by International Registries, Inc. at register-iri.com, whose terms say "Reproduction of any material on the Site, other than for personal use, is prohibited without the prior written consent of IRI"; held until that consent is given. ILO NATLEX answers with a Cloudflare challenge and was not used. The Judiciary's MIRC 2014 edition (per-chapter PDFs linked from rmicourts.org) answers 404 and the Archive holds only its Constitution chapter.
+- The held list with reasons is written to `build3-held.json` beside the scratch files.
 ## Held (not built)
 
 - No text layer (image-only PDFs; OCR not used): Earthmoving Regulations 1989; Solid Waste Regulations 1989; Election and Referenda Regulations 1993; Marshall Islands Fisheries Regulations 1998; Citizenship Regulations 2002; Sustainable Development Regulations 2006; Social Security Rule No. 2010-01; Sea Cucumber Regulations 2012; Aquarium Fishery Regulation 2015; Economic Substance Regulations 2018; Fish Harvest Regulations 2020; Anti-Money Laundering Regulations (Revised 2023); Decentralized Autonomous Organization Regulations 2024. Since built from secondary copies (second pass): Solid Waste Regulations 1989, Earthmoving Regulations (1994 text), Marshall Islands Fisheries Regulations 1998, Sea Cucumber Regulations 2012.
