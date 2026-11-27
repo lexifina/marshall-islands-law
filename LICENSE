@@ -4,6 +4,8 @@ Court rules and orders, and copies of regulations and local government constitut
 
 Copies of Public Laws and regulations from FAOLEX, the legislative database of the Food and Agriculture Organization of the United Nations, https://faolex.fao.org/, retrieved 26 November 2026. Source: FAO, FAOLEX. FAO's terms allow non-commercial reuse with credit to FAO; FAO does not endorse this repository. Each such commit names its FAOLEX record.
 
+Some files the Nitijela and the Judiciary no longer serve were read from the Internet Archive's Wayback Machine, https://web.archive.org/, retrieved 27 November 2026; the publisher's terms above apply to their text, and each such commit names its capture.
+
 Metadata (titles, dates, numbers, links) taken from WIPO Lex, https://www.wipo.int/wipolex/, retrieved 30 October 2026. Source: World Intellectual Property Organization. WIPO content is published under CC BY 4.0 (https://www.wipo.int/web/terms-of-use); only facts are copied, with no descriptive text. WIPO does not endorse this repository. Open facts about the legal system come from Wikidata, https://www.wikidata.org/ (CC0 1.0).
 
 Changes made by Lexifina: the published PDFs were turned into one Markdown file per section, with each published version arranged as a git history; records were turned into one Markdown file per record.
