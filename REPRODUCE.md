@@ -11,8 +11,6 @@ Written at the law-text build of 2026-11-26, the day the Nitijela's legislation 
 | Wikidata (legal-system pages) | <https://www.wikidata.org/> | 2026-10-30 | CC0 |
 | Internet Archive (Wayback Machine) captures of Nitijela and Judiciary files the live sites no longer serve | <https://web.archive.org/> | 2026-11-27 | the publisher's own terms apply to the text; each commit names its capture |
 
-538 PDFs in about 12 minutes.
-
 ## Lexifina's decision on the terms
 
 The Nitijela's rights statement allows download for private use and asks commercial entities for permission to reuse. The earlier version of this repository held metadata only for this reason; that hold is lifted. If the Attorney General's Chambers objects, the text will be withdrawn.
